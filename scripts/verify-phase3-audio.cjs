@@ -1,0 +1,40 @@
+const {chromium,expect}=require('@playwright/test');const {pathToFileURL}=require('node:url');const path=require('node:path');const fs=require('node:fs');
+(async()=>{const browser=await chromium.launch();const page=await browser.newPage();const errors=[];page.on('pageerror',e=>errors.push(e.message));
+await page.addInitScript(()=>{const Original=window.Audio;window.__media=[];window.Audio=class extends Original{constructor(...args){super(...args);window.__media.push(this);}};localStorage.setItem('shuangjie_user',JSON.stringify({id:999999,department:'测试',name:'试听验收'}));});
+const base=pathToFileURL(path.resolve('dist-offline/index.html')).href;
+await page.goto(base+'#/voice-preview');await page.getByRole('button',{name:'第5章对白',exact:true}).click();
+await page.locator('[data-voice-id="dialogue-ch5-CP5-4B-n1"]').getByRole('button',{name:'试听',exact:true}).click();
+await expect.poll(()=>page.evaluate(()=>window.__media.filter(a=>a.src.includes('/dialogue/')).at(-1)?.currentTime)).toBeGreaterThan(0);
+await page.getByRole('button',{name:'环境与配乐',exact:true}).click();
+for(const name of ['办公室','家中','家宴','会所','夜间车内','纪检谈话室']){
+await page.getByRole('button',{name:'试听'+name,exact:true}).click();await expect.poll(()=>page.evaluate(()=>window.__media.at(-1).currentTime)).toBeGreaterThan(0);
+if(!await page.evaluate(()=>window.__media.filter(a=>!a.paused).length===1))throw Error('Environment overlap');}
+for(const name of ['谈话配乐','处分结局配乐']){await page.getByRole('button',{name:'试听'+name,exact:true}).click();await expect.poll(()=>page.evaluate(()=>window.__media.at(-1).currentTime)).toBeGreaterThan(0);}
+await page.goto(base+'#/chapter/1');await page.waitForTimeout(1500);await page.locator('.chapter-transition').click();
+await expect(page.locator('.chapter-transition')).toHaveCount(0);
+await page.locator('.chapter-view__narration').click();
+await expect.poll(()=>page.evaluate(()=>window.__media.filter(a=>a.src.includes('/dialogue/')).at(-1)?.src)).toContain('CP1-1-n1.wav');
+await expect.poll(()=>page.evaluate(()=>window.__media.filter(a=>a.src.includes('/dialogue/')).at(-1)?.currentTime)).toBeGreaterThan(0);
+await page.locator('.chapter-view__narration').click();
+if(!await page.evaluate(()=>window.__media.filter(a=>a.src.includes('/dialogue/')).every(a=>a.paused)))throw Error('Advance did not stop dialogue');
+await page.locator('.chapter-view__narration').click();await page.locator('.chapter-view__narration').click();
+await page.locator('.option-card').first().click();
+await expect(page.locator('.consequence-beat')).toBeVisible();
+await expect.poll(()=>page.evaluate(()=>window.__media.filter(a=>a.src.includes('/dialogue/')).at(-1)?.src)).toContain('CP1-1-o1-1.wav');
+await expect.poll(()=>page.evaluate(()=>window.__media.filter(a=>a.src.includes('/dialogue/')).at(-1)?.currentTime)).toBeGreaterThan(0);
+await page.locator('.consequence-beat').click();
+await expect(page.locator('.chapter-view__title')).toHaveText('妻子的电话');
+await page.locator('.chapter-view__narration').click();
+await expect.poll(()=>page.evaluate(()=>window.__media.filter(a=>a.src.includes('/dialogue/')).at(-1)?.src)).toContain('CP1-2-n1.wav');
+await page.locator('.chapter-view__narration').click();
+await expect.poll(()=>page.evaluate(()=>window.__media.filter(a=>a.src.includes('/dialogue/')).at(-1)?.src)).toContain('CP1-2-n2.wav');
+await page.getByRole('button',{name:'声音设置',exact:true}).click();await page.getByRole('checkbox',{name:'开启声音'}).uncheck();
+if(!await page.evaluate(()=>window.__media.every(a=>a.paused)))throw Error('Master mute left playing media');
+await page.getByRole('checkbox',{name:'开启声音'}).check();await page.getByRole('button',{name:'收起',exact:true}).click();
+await page.setViewportSize({width:390,height:844});
+if(await page.evaluate(()=>document.documentElement.scrollWidth>innerWidth))throw Error('Mobile overflow');
+if(errors.length)throw Error(errors.join('\n'));
+fs.mkdirSync('test-results/phase3',{recursive:true});
+fs.writeFileSync('test-results/phase3/report.json',JSON.stringify({passed:true,checks:['offline recorded dialogue','all 6 environments','2 scores','no track overlap','beat advance cancels speech','selected option voice','consecutive wife lines','master mute','mobile viewport'],errors},null,2));
+fs.mkdirSync('test-results/phase3',{recursive:true});await page.screenshot({path:'test-results/phase3/chapter-start.png'});
+console.log('Assets played, errors:',errors);await browser.close();})().catch(e=>{console.error(e);process.exitCode=1;});

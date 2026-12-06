@@ -1,0 +1,75 @@
+{
+  "version": "v3.1",
+  "note": "数值规则用于剧情分支，不是执纪量纪标准。结局文案与处理结果同源；法律依据核对日期2026-09-22。",
+  "endingMatrix": {
+    "E1": {
+      "name": "完美",
+      "integrityRange": [80, 100],
+      "condition": "无任何标志",
+      "title": "清正廉洁·平安度过双节",
+      "description": "双节期间守住纪律底线，没有触发违纪处理情境，平安回到工作与生活。",
+      "result": "未触发违纪处理",
+      "regulationRefs": []
+    },
+    "E2": {
+      "name": "轻微",
+      "integrityRange": [50, 79],
+      "condition": "无关键标志",
+      "title": "警钟长鸣·教育提醒",
+      "description": "出现苗头性、倾向性问题或违纪情节轻微，组织予以谈话提醒、批评教育、责令检查或者诫勉，不予党纪处分。应及时纠正，防止小错积累。",
+      "result": "谈话提醒、批评教育、责令检查或者诫勉（不予党纪处分）",
+      "regulationRefs": ["R-DS-19"]
+    },
+    "E3": {
+      "name": "警告",
+      "integrityRange": [30, 49],
+      "condition": "廉洁值30-49且无任何标志（有标志则按标志规则上调严重度：lifeStyle/collusion/defyInspect各加重一档，leak/gambling/receivedSevere封顶E4）；或廉洁值50-79但被加重类标志+1档落入本档",
+      "title": "违纪受处分·党内警告",
+      "description": "本结局模拟受到警告处分（党纪处分），应认真整改。警告与不予党纪处分的教育提醒、诫勉不同；具体处分须依据查明事实和适用条款认定。",
+      "result": "警告（党纪处分，剧情模拟）",
+      "regulationRefs": ["R-DS-8", "R-DS-97"]
+    },
+    "E4": {
+      "name": "严重",
+      "integrityRange": [10, 29],
+      "condition": "或leak/gambling任一标志",
+      "title": "违纪情节较重·撤销党内职务或留党察看",
+      "description": "本结局模拟受到撤销党内职务或者留党察看处分。撤销党内职务不等于行政撤职或降职；没有党内职务及兼有其他职务的，按《条例》第十一条等规定分别处理。",
+      "result": "撤销党内职务或者留党察看（党纪处分，剧情模拟）",
+      "regulationRefs": ["R-DS-8", "R-DS-11", "R-DS-12"]
+    },
+    "E5": {
+      "name": "开除",
+      "integrityRange": [0, 9],
+      "condition": "或多项标志+defyInspect",
+      "title": "严重违纪·开除党籍",
+      "description": "本结局模拟受到开除党籍处分。是否同时给予政务处分、组织处理或者追究刑事责任，须另依身份、行为、情节和法定程序认定。",
+      "result": "开除党籍（党纪处分，剧情模拟）",
+      "regulationRefs": ["R-DS-8", "R-DS-13", "R-DS-63"]
+    },
+    "E6": {
+      "name": "醉驾追责",
+      "integrityRange": null,
+      "condition": "drunkDriving一票否决",
+      "title": "醉驾违法·依法追责",
+      "description": "剧情中的血液酒精含量为128毫克/100毫升，达到醉酒驾驶标准。依法处理醉驾行为，并视具体情节决定是否追究刑事责任；不能仅凭这一数值直接认定必然判刑或开除党籍。",
+      "result": "依法处理醉驾：吊销机动车驾驶证，五年内不得重新取得；是否构罪、判刑及给予何种党纪处分，依具体情节和法定程序认定",
+      "regulationRefs": ["R-ROAD-91", "R-DRIVING-4-12", "R-DS-30", "R-DS-33-CURRENT", "R-DS-34"]
+    }
+  },
+  "flagRules": {
+    "drunkDriving": "一票否决→直接E6",
+    "leak": "封顶E4",
+    "gambling": "封顶E4",
+    "lifeStyle": "降一档（仅CP4-5单独赴约才置位）",
+    "collusion": "加重一档，不享受终局悔悟从轻",
+    "defyInspect": "加重一档，不享受终局悔悟从轻",
+    "repentance": "终局悔悟可提升一档（E5→E4），但不得抵消leak/gambling/drunkDriving"
+  },
+  "valueDesign": {
+    "initialIntegrity": 50,
+    "integrityRange": [0, 100],
+    "fullGreenMax": 125,
+    "note": "廉洁值为统称，涵盖廉洁纪律、生活纪律、法律法规三个维度。酒驾（-10）、赌博（-6）等非廉洁纪律行为以更高权重计入。"
+  }
+}

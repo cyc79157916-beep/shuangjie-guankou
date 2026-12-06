@@ -1,0 +1,195 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1920" height="1080" viewBox="0 0 1920 1080">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#2C3E50"/>
+      <stop offset="1" stop-color="#536273"/>
+    </linearGradient>
+    <linearGradient id="road" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#3C4A58"/>
+      <stop offset="1" stop-color="#202C36"/>
+    </linearGradient>
+    <linearGradient id="dashboard" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#34495E"/>
+      <stop offset="1" stop-color="#17232E"/>
+    </linearGradient>
+    <linearGradient id="wheel" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#455A6C"/>
+      <stop offset="1" stop-color="#1C2934"/>
+    </linearGradient>
+    <linearGradient id="phoneScreen" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#7299A4"/>
+      <stop offset="1" stop-color="#3E6974"/>
+    </linearGradient>
+    <radialGradient id="lampGlow">
+      <stop offset="0" stop-color="#F39C12" stop-opacity=".72"/>
+      <stop offset=".32" stop-color="#F39C12" stop-opacity=".25"/>
+      <stop offset="1" stop-color="#F39C12" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="coolGlow">
+      <stop offset="0" stop-color="#8FC4D1" stop-opacity=".45"/>
+      <stop offset="1" stop-color="#8FC4D1" stop-opacity="0"/>
+    </radialGradient>
+    <clipPath id="windshieldClip">
+      <path d="M260 105 L1660 105 L1810 690 L110 690 Z"/>
+    </clipPath>
+    <filter id="softGlow">
+      <feGaussianBlur stdDeviation="14"/>
+    </filter>
+  </defs>
+
+  <!-- Evening sky and windshield view -->
+  <path d="M260 105 L1660 105 L1810 690 L110 690 Z" fill="url(#sky)"/>
+  <g clip-path="url(#windshieldClip)">
+    <path d="M0 485 L230 420 L445 466 L650 384 L840 463 L1030 405 L1235 470 L1425 396 L1660 450 L1920 405 L1920 705 L0 705 Z" fill="#354757"/>
+    <rect x="25" y="450" width="245" height="230" fill="#314250"/>
+    <rect x="295" y="493" width="185" height="190" fill="#2F404E"/>
+    <rect x="505" y="427" width="255" height="258" fill="#334654"/>
+    <rect x="785" y="489" width="154" height="196" fill="#2B3B48"/>
+    <rect x="965" y="445" width="235" height="242" fill="#30424F"/>
+    <rect x="1228" y="488" width="170" height="200" fill="#2A3B47"/>
+    <rect x="1420" y="430" width="280" height="260" fill="#314451"/>
+    <rect x="1730" y="475" width="220" height="215" fill="#2D3E4B"/>
+
+    <!-- restrained building windows -->
+    <g fill="#C9862E" opacity=".42">
+      <rect x="90" y="495" width="18" height="26"/>
+      <rect x="142" y="520" width="18" height="26"/>
+      <rect x="350" y="535" width="17" height="23"/>
+      <rect x="557" y="472" width="18" height="25"/>
+      <rect x="620" y="518" width="18" height="25"/>
+      <rect x="1020" y="488" width="18" height="25"/>
+      <rect x="1080" y="533" width="18" height="25"/>
+      <rect x="1494" y="480" width="18" height="25"/>
+      <rect x="1560" y="526" width="18" height="25"/>
+      <rect x="1800" y="522" width="18" height="25"/>
+    </g>
+
+    <!-- road -->
+    <path d="M0 650 L1920 650 L1920 1080 L0 1080 Z" fill="url(#road)"/>
+    <path d="M790 650 L1130 650 L1450 1080 L470 1080 Z" fill="#283641" opacity=".7"/>
+    <path d="M936 690 L984 690 L1006 787 L914 787 Z" fill="#BBC0B7" opacity=".46"/>
+    <path d="M887 850 L1033 850 L1094 1080 L826 1080 Z" fill="#C7C3AE" opacity=".34"/>
+
+    <!-- sidewalks -->
+    <path d="M0 620 L660 620 L380 1080 L0 1080 Z" fill="#46535D"/>
+    <path d="M1260 620 L1920 620 L1920 1080 L1540 1080 Z" fill="#46535D"/>
+
+    <!-- street lamps -->
+    <g stroke="#263642" stroke-width="12" fill="none">
+      <path d="M315 660 L315 387 Q315 360 344 360 L385 360"/>
+      <path d="M690 650 L690 445 Q690 425 712 425 L743 425"/>
+      <path d="M1330 650 L1330 437 Q1330 416 1352 416 L1386 416"/>
+      <path d="M1645 660 L1645 365 Q1645 338 1675 338 L1717 338"/>
+    </g>
+    <g>
+      <circle cx="385" cy="365" r="82" fill="url(#lampGlow)"/>
+      <circle cx="385" cy="365" r="12" fill="#F39C12"/>
+      <circle cx="743" cy="429" r="63" fill="url(#lampGlow)"/>
+      <circle cx="743" cy="429" r="9" fill="#F39C12"/>
+      <circle cx="1386" cy="420" r="65" fill="url(#lampGlow)"/>
+      <circle cx="1386" cy="420" r="9" fill="#F39C12"/>
+      <circle cx="1717" cy="343" r="85" fill="url(#lampGlow)"/>
+      <circle cx="1717" cy="343" r="12" fill="#F39C12"/>
+    </g>
+
+    <!-- distant cars -->
+    <g>
+      <path d="M1105 603 L1160 603 L1178 625 L1185 655 L1082 655 L1089 625 Z" fill="#293844"/>
+      <circle cx="1100" cy="645" r="8" fill="#F39C12"/>
+      <circle cx="1166" cy="645" r="8" fill="#F39C12"/>
+      <circle cx="1100" cy="645" r="35" fill="url(#lampGlow)" opacity=".7"/>
+      <circle cx="1166" cy="645" r="35" fill="url(#lampGlow)" opacity=".7"/>
+      <path d="M523 622 L570 622 L584 641 L588 664 L505 664 L509 641 Z" fill="#31414C"/>
+      <circle cx="518" cy="657" r="7" fill="#C97835"/>
+      <circle cx="575" cy="657" r="7" fill="#C97835"/>
+    </g>
+  </g>
+
+  <!-- windshield framing -->
+  <path d="M0 0 H1920 V142 L1690 120 L1810 690 L1920 735 V0 Z" fill="#17242F"/>
+  <path d="M0 0 H1920 V110 H250 L105 690 L0 735 Z" fill="#1B2934"/>
+  <path d="M105 690 L250 105 L294 105 L168 704 Z" fill="#34495E"/>
+  <path d="M1660 105 L1815 690 L1750 700 L1617 105 Z" fill="#34495E"/>
+  <path d="M250 105 H1660 L1647 137 H271 Z" fill="#263744"/>
+
+  <!-- rearview mirror -->
+  <path d="M925 104 L995 104 L1007 151 L913 151 Z" fill="#263641"/>
+  <rect x="770" y="142" width="380" height="126" rx="30" fill="#17242D"/>
+  <rect x="792" y="158" width="336" height="88" rx="19" fill="#41515D"/>
+  <path d="M812 171 Q960 145 1109 174 L1109 193 Q960 172 812 197 Z" fill="#66727A" opacity=".26"/>
+  <circle cx="1092" cy="225" r="7" fill="#7D939B" opacity=".55"/>
+
+  <!-- dashboard base -->
+  <path d="M0 686 Q310 626 600 662 Q952 705 1268 659 Q1590 610 1920 695 V1080 H0 Z" fill="url(#dashboard)"/>
+  <path d="M0 737 Q362 667 690 725 Q960 774 1240 720 Q1608 650 1920 744 V804 Q1554 728 1250 785 Q958 839 675 787 Q342 725 0 807 Z" fill="#405367" opacity=".45"/>
+  <path d="M0 804 Q344 741 678 802 Q969 856 1262 798 Q1570 738 1920 811 V1080 H0 Z" fill="#1D2A34"/>
+
+  <!-- instrument cluster cool glow -->
+  <ellipse cx="768" cy="802" rx="290" ry="154" fill="url(#coolGlow)" opacity=".45"/>
+  <path d="M520 835 Q540 672 770 663 Q1000 672 1020 835 Z" fill="#17252F" stroke="#405A68" stroke-width="8"/>
+  <circle cx="666" cy="775" r="91" fill="#1C2B35" stroke="#587482" stroke-width="5"/>
+  <circle cx="874" cy="775" r="91" fill="#1C2B35" stroke="#587482" stroke-width="5"/>
+  <g stroke="#7FAAB5" stroke-width="5" stroke-linecap="round" opacity=".72">
+    <path d="M601 798 A70 70 0 0 1 721 724"/>
+    <path d="M809 798 A70 70 0 0 1 929 724"/>
+    <path d="M666 775 L707 734"/>
+    <path d="M874 775 L838 732"/>
+  </g>
+  <g fill="#789AA4" opacity=".65">
+    <circle cx="610" cy="753" r="5"/>
+    <circle cx="635" cy="716" r="5"/>
+    <circle cx="681" cy="706" r="5"/>
+    <circle cx="719" cy="733" r="5"/>
+    <circle cx="818" cy="753" r="5"/>
+    <circle cx="843" cy="716" r="5"/>
+    <circle cx="889" cy="706" r="5"/>
+    <circle cx="927" cy="733" r="5"/>
+  </g>
+  <rect x="731" y="819" width="78" height="28" rx="8" fill="#6E97A2" opacity=".55"/>
+
+  <!-- vents -->
+  <rect x="1117" y="705" width="236" height="89" rx="19" fill="#192731" stroke="#465A67" stroke-width="6"/>
+  <g stroke="#667985" stroke-width="7" opacity=".54">
+    <path d="M1144 730 H1327"/>
+    <path d="M1144 750 H1327"/>
+    <path d="M1144 770 H1327"/>
+  </g>
+  <circle cx="1388" cy="745" r="29" fill="#17242D" stroke="#4D626F" stroke-width="6"/>
+  <circle cx="1388" cy="745" r="7" fill="#738792"/>
+
+  <!-- phone and subtle screen glow -->
+  <ellipse cx="1465" cy="865" rx="190" ry="120" fill="url(#coolGlow)" opacity=".42"/>
+  <g transform="rotate(8 1470 850)">
+    <rect x="1371" y="694" width="205" height="342" rx="30" fill="#111B22"/>
+    <rect x="1385" y="714" width="177" height="297" rx="20" fill="url(#phoneScreen)"/>
+    <rect x="1440" y="704" width="67" height="7" rx="4" fill="#53646D"/>
+    <circle cx="1474" cy="770" r="38" fill="#A8C3C8" opacity=".5"/>
+    <path d="M1454 775 Q1474 793 1494 775 Q1489 749 1474 744 Q1459 749 1454 775 Z" fill="#D0DFDE" opacity=".72"/>
+    <path d="M1418 843 Q1474 812 1530 843" fill="none" stroke="#C2D5D5" stroke-width="8" stroke-linecap="round" opacity=".48"/>
+    <circle cx="1427" cy="952" r="25" fill="#A95E58"/>
+    <circle cx="1520" cy="952" r="25" fill="#5D9977"/>
+    <path d="M1415 953 Q1427 939 1439 953" fill="none" stroke="#E0D8D2" stroke-width="6" stroke-linecap="round"/>
+    <path d="M1508 958 Q1520 943 1532 958" fill="none" stroke="#E2E5DC" stroke-width="6" stroke-linecap="round"/>
+  </g>
+
+  <!-- steering wheel foreground -->
+  <circle cx="777" cy="1050" r="339" fill="none" stroke="#101A22" stroke-width="126"/>
+  <circle cx="777" cy="1050" r="332" fill="none" stroke="url(#wheel)" stroke-width="92"/>
+  <path d="M558 913 L688 1002 L646 1080 H515 L475 981 Z" fill="#263642"/>
+  <path d="M996 913 L866 1002 L908 1080 H1039 L1079 981 Z" fill="#263642"/>
+  <path d="M653 1012 Q777 948 901 1012 L940 1080 H614 Z" fill="#334758"/>
+  <path d="M706 1017 Q777 986 848 1017 L872 1080 H682 Z" fill="#202E38"/>
+  <path d="M581 809 Q777 687 973 809" fill="none" stroke="#536675" stroke-width="9" opacity=".42"/>
+
+  <!-- steering controls -->
+  <g fill="#536875" opacity=".72">
+    <rect x="548" y="933" width="42" height="18" rx="7"/>
+    <rect x="550" y="965" width="42" height="18" rx="7"/>
+    <circle cx="1005" cy="949" r="13"/>
+    <circle cx="1042" cy="971" r="13"/>
+  </g>
+
+  <!-- cabin side shadows -->
+  <path d="M0 690 Q135 742 250 883 L305 1080 H0 Z" fill="#17232C" opacity=".85"/>
+  <path d="M1920 690 Q1775 746 1668 894 L1615 1080 H1920 Z" fill="#17232C" opacity=".85"/>
+</svg>

@@ -1,0 +1,30 @@
+{
+  "version": "2026-09-22",
+  "note": "公开原文核对，不代表纪检或法务审签；条款仅在各自构成条件满足时适用。legacyIds仅兼容旧内容和存档，不代表现行条号。",
+  "sources": {
+    "discipline": "https://www.qstheory.cn/yaowen/2023-12/27/c_1130047568.htm",
+    "road": "https://jtgl.beijing.gov.cn/jgj/jgxx/flfg/fl/205308/index.html",
+    "driving": "https://www.spp.gov.cn/spp/xwfbh/wsfbt/202312/t20231218_637161.shtml",
+    "security": "http://www.npc.gov.cn/npc/c2/c30834/202506/t20250627_446254.html"
+  },
+  "regulations": [
+    { "id": "R-DS-8", "name": "《中国共产党纪律处分条例》（2023年修订，2024年施行）", "article": "第8条", "clauseTitle": "党纪处分种类", "applicableOutcome": "警告、严重警告、撤销党内职务、留党察看、开除党籍。", "source": "discipline" },
+    { "id": "R-DS-11", "article": "第11条", "clauseTitle": "撤销党内职务", "applicableOutcome": "撤销党内职务指撤销党内选举或组织任命的党内职务；没有党内职务等情形按本条分别处理，不等同于行政撤职或降职。", "source": "discipline" },
+    { "id": "R-DS-12", "article": "第12条", "clauseTitle": "留党察看", "applicableOutcome": "留党察看分为一年、二年，最长不得超过二年；期间没有表决权、选举权和被选举权。", "source": "discipline" },
+    { "id": "R-DS-13", "article": "第13条", "clauseTitle": "开除党籍", "applicableOutcome": "开除党籍后五年内不得重新入党；另有不准重新入党规定的依照规定。开除公职不是本条自动附随结果。", "source": "discipline" },
+    { "id": "R-DS-19", "article": "第19条第二款", "clauseTitle": "教育提醒与不予党纪处分", "applicableOutcome": "苗头性、倾向性问题或违纪情节轻微，可以谈话提醒、批评教育、责令检查或者诫勉，不予党纪处分。", "source": "discipline" },
+    { "id": "R-DS-30", "legacyIds": ["R-DS-94", "R-DS-103"], "article": "第30条", "clauseTitle": "违法行为的党纪责任", "applicableOutcome": "对治安违法等损害党、国家和人民利益的行为，视具体情节给予警告直至开除党籍处分；赌博不能错误引用为第94条。", "source": "discipline" },
+    { "id": "R-DS-33-CURRENT", "article": "第33条", "clauseTitle": "犯罪情节轻微不起诉或免刑的党纪责任", "applicableOutcome": "犯罪情节轻微，检察院依法决定不起诉或法院依法免予刑事处罚的，给予撤销党内职务、留党察看或开除党籍处分；不能与不构成犯罪混同。", "source": "discipline" },
+    { "id": "R-DS-34", "legacyIds": ["R-DS-33"], "article": "第34条", "clauseTitle": "犯罪受刑罚后的开除党籍条件", "applicableOutcome": "因故意犯罪被依法判处刑法规定的主刑（含宣告缓刑）等本条规定情形，应开除党籍。涉嫌犯罪或单一酒精检测数值不等于符合该条件。", "source": "discipline" },
+    { "id": "R-DS-63", "legacyIds": ["R-DS-56"], "article": "第63条", "clauseTitle": "对抗组织审查", "applicableOutcome": "串供，伪造、销毁、转移、隐匿证据，提供虚假情况等对抗组织审查行为，按情节给予警告直至开除党籍处分。", "source": "discipline" },
+    { "id": "R-DS-84", "legacyIds": ["R-DS-77"], "article": "第84条", "clauseTitle": "违反干部选拔任用规定", "applicableOutcome": "适用于封官许愿、说情干预、跑官要官等具体违规行为；一般家庭谈话或晋升愿望本身不直接构成该条违纪。", "source": "discipline" },
+    { "id": "R-DS-97", "legacyIds": ["R-DS-88"], "article": "第97条", "clauseTitle": "违规收受财物", "applicableOutcome": "收受可能影响公正执行公务的礼品、礼金、消费卡等，按情节给予警告或严重警告、撤销党内职务或留党察看、开除党籍处分。", "source": "discipline" },
+    { "id": "R-DS-101", "legacyIds": ["R-DS-92"], "article": "第101条", "clauseTitle": "接受、提供可能影响公正执行公务的宴请等安排", "applicableOutcome": "情节较重的，警告或者严重警告；情节严重的，撤销党内职务或者留党察看。", "source": "discipline" },
+    { "id": "R-DS-141", "legacyIds": ["R-DS-86"], "article": "第141条", "clauseTitle": "违规干预和插手市场经济活动", "applicableOutcome": "违规干预插手工程项目承发包、政府采购等市场经济活动，按情节给予党纪处分；按公开程序正常履职不能直接等同于利益输送。", "source": "discipline" },
+    { "id": "R-DS-144", "legacyIds": ["R-DS-128"], "article": "第144条", "clauseTitle": "泄露、扩散或打探、窃取应保密内容", "applicableOutcome": "适用于党组织有关未公开事项或其他应当保密的内容；需核实保密义务与泄露事实，不能把所有内部资料一概认定为本条违纪。", "source": "discipline" },
+    { "id": "R-DS-151", "legacyIds": ["R-DS-134"], "article": "第151条", "clauseTitle": "不正当性关系", "applicableOutcome": "须有与他人发生不正当性关系并造成不良影响等法定事实；普通交往或单独赴约本身不能据此直接认定。", "source": "discipline" },
+    { "id": "R-ROAD-91", "name": "《中华人民共和国道路交通安全法》", "article": "第91条第二款", "clauseTitle": "醉酒驾驶机动车", "applicableOutcome": "醉酒驾驶机动车的，依法处理；吊销机动车驾驶证，五年内不得重新取得。剧情为非营运机动车，是否追究刑责须结合具体事实。", "source": "road" },
+    { "id": "R-DRIVING-4-12", "legacyIds": ["R-XF-133-1"], "name": "两高两部《关于办理醉酒危险驾驶刑事案件的意见》（2023年）", "article": "第4、10、12、20条", "clauseTitle": "醉驾立案、从重情节与显著轻微情形", "applicableOutcome": "血液酒精含量不满150毫克/100毫升且无第10条情形的，可以认定情节显著轻微、危害不大。128毫克不能直接推定必然判刑；不追究刑责的，仍依法给予行政处罚。", "source": "driving" },
+    { "id": "R-GAJ-82", "legacyIds": ["R-GAJ-70"], "name": "《中华人民共和国治安管理处罚法》（2025年修订，2026年施行）", "article": "第82条", "clauseTitle": "赌博的治安处罚", "applicableOutcome": "以营利为目的为赌博提供条件，或参与赌博赌资较大的，依法处罚；赌资标准须按适用规定认定，不能宣称任何带彩娱乐一律违法。", "source": "security" }
+  ]
+}

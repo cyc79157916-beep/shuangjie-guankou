@@ -1,0 +1,100 @@
+{
+  "version": "v1.2",
+  "chapter": 5,
+  "title": "第五章·节后·代价与终局",
+  "summary": "假期结束，开工在即（10.8 起）。所有选择产生连锁反应：纪检约谈/廉洁提醒（CP5-1 依廉洁值/标志分两路径）、妻子发现贵重物品（CP5-2 无收受则 skipIf 跳过，廉洁值+3）、老领导提醒（CP5-3）、钱芳线节后呼应（CP5-4 仅钱芳线触发时 presentIf 出现）、最终抉择与内心独白（CP5-5/CP5-6）。",
+  "choicePoints": [
+    {
+      "id": "CP5-1",
+      "title": "纪检约谈通知 / 廉洁提醒",
+      "narration": "假期收束，开工在即。组织依你此前的选择与状态发出通知：廉洁值≥50 且无关键标志者，收到工作群『廉洁提醒』；廉洁值<50 或有标志者，收到纪检组正式约谈通知。",
+      "stageMonologue": {
+        "clean":  { "min": 50, "text": "双节过完了，组织给了提醒，不是处分，是拉我一把。剩下的账，我得自己算清、理正。" },
+        "flawed": { "min": 30, "text": "双节过完了，约谈通知也在了。那些收的、应的，像石头压着。退，还是圆？我拿不准了。" },
+        "risk":   { "min": 0,  "text": "双节过完了，可我心里清楚——有些事，瞒不住了。纪检那头，迟早要找来。这一步错，步步都空。" }
+      },
+      "branch": { "when": "integrityGe50AndNoFlags", "use": "pathA", "else": "pathB" },
+      "variants": {
+        "pathA": {
+          "note": "路径A（廉洁值≥50 且无关键标志）：收到工作群廉洁提醒短信，为组织关爱式提醒",
+          "options": [
+            { "id": "A", "type": "green", "text": "回复『收到』，保持自律，节后主动梳理往来。", "effect": { "integrity": 5 } },
+            { "id": "B", "type": "yellow", "text": "觉得『我没大事』，放松警惕。", "effect": { "integrity": -4 } },
+            { "id": "C", "type": "orange", "text": "继续之前的错误行为，不以为意。", "effect": { "integrity": -5, "setFlags": ["collusion"] } }
+          ]
+        },
+        "pathB": {
+          "note": "路径B（廉洁值<50 或有标志）：收到纪检组约谈通知，陈组长来电『请明天上午到纪检组，有些情况需了解。』",
+          "options": [
+            { "id": "A", "type": "green", "text": "如实准备向组织说明情况，主动交代。", "effect": { "integrity": 5 } },
+            { "id": "B", "type": "yellow", "text": "慌张回想哪些事可能暴露，含糊应付。", "effect": { "integrity": -4 } },
+            { "id": "C", "type": "orange", "text": "立即给张伟『对一下口径』，串供统一说法。", "effect": { "integrity": -5, "setFlags": ["collusion"] } }
+          ]
+        }
+      },
+      "options": [
+        { "id": "A", "type": "green", "text": "如实向组织说明或保持自律。", "effect": { "integrity": 5 } },
+        { "id": "B", "type": "yellow", "text": "含糊应付或放松警惕。", "effect": { "integrity": -4 } },
+        { "id": "C", "type": "orange", "text": "对一下口径 / 继续错误行为。", "effect": { "integrity": -5, "setFlags": ["collusion"] } }
+      ],
+      "regulationRefs": ["R-DS-56"]
+    },
+    {
+      "id": "CP5-2",
+      "title": "妻子发现了贵重物品",
+      "narration": "王雅芝收拾房间发现购物卡/茅台（若此前有收受）。拿着东西过来：『明远，这些……哪来的？』（👩妻子线·呼应；此前无任何收受则本点跳过，廉洁值+3）",
+      "skipIf": "receivedCountIsZero",
+      "options": [
+        { "id": "A", "type": "green", "text": "如实告诉来源，商量退还/上交。『雅芝，不该收，我退回去。』", "effect": { "integrity": 4 } },
+        { "id": "B", "type": "yellow", "text": "『同事给的，正常节礼往来。』编造搪塞。", "effect": { "integrity": -3, "received": true } },
+        { "id": "C", "type": "orange", "text": "『你别问了。帮我收好，别让人看见。』", "effect": { "integrity": -4, "received": true } }
+      ],
+      "regulationRefs": ["R-DS-77"]
+    },
+    {
+      "id": "CP5-3",
+      "title": "最后的提醒——退休老领导周老来电",
+      "narration": "周老：『明远，双节好。听说你最近跟管理服务对象走得很近？节好过，日子难过，别因小失大。趁还来得及，该退的退，该交的交。』（🧓老领导线·呼应）",
+      "options": [
+        { "id": "A", "type": "green", "text": "『周老您说得对，我这就退回去、去说明。』", "effect": { "integrity": 6 } },
+        { "id": "B", "type": "yellow", "text": "『周老放心，都是正常节礼往来。』敷衍。", "effect": { "integrity": -3 } },
+        { "id": "C", "type": "orange", "text": "『您别管了。』挂了电话立刻联系张伟『对一下口径』。", "effect": { "integrity": -4, "setFlags": ["collusion"] } }
+      ],
+      "regulationRefs": ["R-DS-56"]
+    },
+    {
+      "id": "CP5-4",
+      "title": "钱芳线·节后呼应（关系暴露/对抗审查变量）",
+      "narration": "💕钱芳线·第二级呼应 ·【规则 b 兑现】。仅当钱芳线触发时出现；未触发则本节不出现，章节以 CP5-5 收束。情境A：妻子在手机里发现钱芳的聊天记录，家庭爆发激烈冲突。情境B：组织核查期间，钱芳作为关联人被问询，你面临『是否如实说明这段关系』的抉择。",
+      "presentIf": "qianfangTriggered",
+      "options": [
+        { "id": "A", "type": "green", "text": "向妻子坦白 + 向组织如实说明这段关系（可减轻处理）。", "effect": { "integrity": 4 } },
+        { "id": "B", "type": "yellow", "text": "对妻子隐瞒『只是普通朋友』；对组织含糊带过。", "effect": { "integrity": -3 } },
+        { "id": "C", "type": "orange", "text": "借钱芳关系打探组织核查消息 / 与钱芳串供统一口径。", "effect": { "integrity": -4, "setFlags": ["defyInspect"] } }
+      ],
+      "regulationRefs": ["R-DS-56", "R-DS-134"]
+    },
+    {
+      "id": "CP5-5",
+      "title": "开工前的最后抉择 + 内心独白",
+      "narration": "⭐终局。路径B：收到正式调查通知。路径A：刘总来电『项目材料准备好了，初次见面礼也备了份「心意」……』（⭐张伟/刘总线最终呼应）。",
+      "options": [
+        { "id": "A", "type": "green", "text": "（B）全力配合、如实交代、退缴；（A）明确拒『心意』、走正规程序。", "effect": { "integrity": 6 } },
+        { "id": "B", "type": "yellow", "text": "（B）『我想想再回』、说明含糊；（A）『材料送来我看看，心意就算了』（仍违规私下接触）。", "effect": { "integrity": -5 } },
+        { "id": "C", "type": "orange", "text": "（B）拒不配合甚至想『一走了之』；（A）『行，你送来吧，心意也一起』——彻底沦陷。", "effect": { "integrity": -5, "setFlags": ["defyInspect"] } }
+      ],
+      "regulationRefs": ["R-DS-56"]
+    },
+    {
+      "id": "CP5-6",
+      "title": "终局时刻——内心独白",
+      "narration": "画面切到书房，窗外烟花散尽。旁白：『这个双节，过得真快。好像什么都没发生，又好像什么都变了。我做的那些选择……到底是对是错？』（所有路径最后触发）",
+      "options": [
+        { "id": "A", "type": "green", "text": "『我问心无愧。这个双节，我守住了底线。』", "effect": { "integrity": 0 } },
+        { "id": "B", "type": "yellow", "text": "『也许有些事不太妥当……但不至于出大问题吧？』", "effect": { "integrity": -3 } },
+        { "id": "C", "type": "green", "text": "『我好像……做错了一些事。如果可以重来……』", "effect": { "integrity": 3 } }
+      ],
+      "regulationRefs": []
+    }
+  ]
+}

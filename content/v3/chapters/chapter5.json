@@ -1,0 +1,474 @@
+{
+  "version": "v3.0",
+  "chapter": 5,
+  "title": "第五章·节后·代价",
+  "summary": "假期结束，所有选择产生连锁反应。纪检约谈、妻子摊牌、组织调查——每个都是前面选择的必然结果。暗线D8在此收束：纪检组汇总证据链，你的每个选择都被记录在案。",
+  "choicePoints": [
+    {
+      "id": "CP5-1",
+      "title": "组织来电",
+      "narration": "假期收束，开工在即。上午九点，手机在桌上震了一下。\n你拿起来看——是单位工作群里发来的一条通知。\n指尖悬在屏幕上方，你忽然有些不敢点开。",
+      "detail": "你注意到：通知的措辞很微妙——『提醒』和『约谈』，一字之差，天壤之别。",
+      "stageMonologue": {
+        "clean": {
+          "min": 50,
+          "text": "双节过完了，组织给了提醒，不是处分，是拉我一把。剩下的账，我得自己算清、理正。"
+        },
+        "flawed": {
+          "min": 30,
+          "text": "双节过完了，约谈通知也在了。那些收的、应的，像石头压着。退，还是圆？我拿不准了。"
+        },
+        "risk": {
+          "min": 0,
+          "text": "双节过完了，可我心里清楚——有些事，瞒不住了。纪检那头，迟早要找来。这一步错，步步都空。"
+        }
+      },
+      "branch": {
+        "when": "integrityGe50AndNoFlags",
+        "use": "pathA",
+        "else": "pathB"
+      },
+      "variants": {
+        "pathA": {
+          "note": "路径A（廉洁值≥50且无关键标志）：收到工作群廉洁提醒短信，为组织关爱式提醒",
+          "options": [
+            {
+              "id": "A",
+              "type": "green",
+              "text": "回复『收到』，保持自律，节后主动梳理往来。",
+              "innerThought": "组织提醒是关心，我要更加注意。",
+              "effect": {
+                "integrity": 3
+              }
+            },
+            {
+              "id": "B",
+              "type": "yellow",
+              "text": "觉得『我没大事』，放松警惕。",
+              "innerThought": "就是提醒一下，我又没犯什么大错，不用太在意。",
+              "effect": {
+                "integrity": -2
+              }
+            },
+            {
+              "id": "C",
+              "type": "orange",
+              "text": "继续之前的错误行为，不以为意。",
+              "innerThought": "提醒就是走形式，该怎么样还怎么样。",
+              "effect": {
+                "integrity": -5,
+                "setFlags": [
+                  "collusion"
+                ]
+              }
+            }
+          ]
+        },
+        "pathB": {
+          "note": "路径B（廉洁值<50或有标志）：收到纪检组约谈通知，陈组长来电『请明天上午到纪检组，有些情况需了解。』",
+          "options": [
+            {
+              "id": "A",
+              "type": "green",
+              "text": "如实准备向组织说明情况，主动交代。",
+              "innerThought": "该面对的总要面对，主动交代也许还能从轻。",
+              "effect": {
+                "integrity": 3
+              }
+            },
+            {
+              "id": "B",
+              "type": "yellow",
+              "text": "慌张回想哪些事可能暴露，含糊应付。",
+              "innerThought": "到底哪些事被发现了？我该怎么解释？",
+              "effect": {
+                "integrity": -2
+              }
+            },
+            {
+              "id": "C",
+              "type": "orange",
+              "text": "避重就轻，只认已被点出的。",
+              "innerThought": "他们只知道这些，其他的我不说，他们也不知道。",
+              "effect": {
+                "integrity": -2
+              }
+            }
+          ]
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "type": "green",
+          "text": "如实向组织说明或保持自律。",
+          "effect": {
+            "integrity": 3
+          }
+        },
+        {
+          "id": "B",
+          "type": "yellow",
+          "text": "含糊应付或放松警惕。",
+          "effect": {
+            "integrity": -2
+          }
+        },
+        {
+          "id": "C",
+          "type": "orange",
+          "text": "对一下口径 / 继续错误行为。",
+          "effect": {
+            "integrity": -5,
+            "setFlags": [
+              "collusion"
+            ]
+          }
+        }
+      ],
+      "consequence": {
+        "hint": "第五章开端：约谈还是提醒，取决于你前面的选择",
+        "lockingImpact": "选择C → 置位collusion标志（串供，结局判定加重）"
+      },
+      "regulationRefs": [
+        "R-DS-63"
+      ]
+    },
+    {
+      "id": "CP5-2",
+      "title": "妻子发现了贵重物品",
+      "narration": "王雅芝收拾房间，发现了你带回来的茶叶、钢笔，还有那份项目材料。\n她拿着东西过来：『明远，这些……哪来的？』\n你看着她手里的东西，突然意识到，这个假期，你带回家的不只是疲惫。",
+      "detail": "你注意到：她的语气很平静，但你知道，这种平静下面藏着东西。",
+      "skipIf": "receivedCountIsZero",
+      "options": [
+        {
+          "id": "A",
+          "type": "green",
+          "text": "如实告诉来源，商量退还/上交。",
+          "innerThought": "该说清楚了，不能再瞒下去了。",
+          "effect": {
+            "integrity": 3,
+            "relations": {
+              "wifeSuspicion": -2
+            }
+          }
+        },
+        {
+          "id": "B",
+          "type": "yellow",
+          "text": "『同事给的，正常节礼往来。』",
+          "innerThought": "就是正常人情往来，没必要大惊小怪。",
+          "effect": {
+            "integrity": -2,
+            "received": true,
+            "relations": {
+              "wifeSuspicion": 1
+            }
+          }
+        },
+        {
+          "id": "C",
+          "type": "orange",
+          "text": "『你别问了。帮我收好，别让人看见。』",
+          "innerThought": "她问那么多干什么，工作上的事她不懂。",
+          "effect": {
+            "integrity": -3,
+            "received": true,
+            "relations": {
+              "wifeSuspicion": 2
+            }
+          }
+        }
+      ],
+      "consequence": {
+        "hint": "妻子线收束：你的回答，决定了她后面是帮你，还是揭发你",
+        "lockingImpact": "选择C → 妻子怀疑度+2（CP5-2B摊牌时更激烈）"
+      },
+      "regulationRefs": [
+        "R-DS-84",
+        "R-DS-97"
+      ]
+    },
+    {
+      "id": "CP5-2B",
+      "title": "妻子摊牌",
+      "narration": "夜里，王雅芝把几张购物卡、那份项目材料、还有你的手机一起摆在茶几上。\n屏幕亮着，停留在钱芳的聊天界面。\n『明远，我什么都知道了。』她的声音出奇地平静，『东西是哪来的，这个人是谁，你心里清楚。我不吵也不闹——你自己选择吧。是跟我说实话，还是继续骗下去。』",
+      "detail": "你注意到：她的眼睛红红的，但没有眼泪。她知道你在骗她。",
+      "presentIf": "qianfangTriggered",
+      "options": [
+        {
+          "id": "A",
+          "type": "green",
+          "text": "坐下来，把这个双节的事一件件说清楚。",
+          "innerThought": "该面对的总要面对，坦白也许还能挽回。",
+          "effect": {
+            "integrity": 4,
+            "relations": {
+              "wifeSuspicion": -3
+            }
+          }
+        },
+        {
+          "id": "B",
+          "type": "yellow",
+          "text": "『东西就是正常节礼往来，那个人就是普通同学。你别多想。』",
+          "innerThought": "承认一半，藏住一半，也许能糊弄过去。",
+          "effect": {
+            "integrity": -2,
+            "relations": {
+              "wifeSuspicion": 1
+            }
+          }
+        },
+        {
+          "id": "C",
+          "type": "orange",
+          "text": "『你翻我手机？』恼羞成怒，摔门进了书房。",
+          "innerThought": "她凭什么翻我手机？我又没干什么坏事！",
+          "effect": {
+            "integrity": -4,
+            "relations": {
+              "wifeSuspicion": 3
+            }
+          },
+          "lockedBy": [
+            "h"
+          ]
+        }
+      ],
+      "consequence": {
+        "hint": "规则h兑现：妻子怀疑度≥3的玩家，C选项已被锁定（『你看着她，突然发现，你再也骗不下去了』）",
+        "lockingImpact": "规则h激活时，C选项文本变为『我……我……』（实际效果=B）"
+      },
+      "regulationRefs": [
+        "R-DS-84"
+      ]
+    },
+    {
+      "id": "CP5-3",
+      "title": "老领导的提醒",
+      "narration": "退休老领导周老打来电话：\n『明远，双节好。听说你最近跟管理服务对象走得很近？』\n他顿了顿：『节好过，日子难过，别因小失大。趁还来得及，该退的退，该交的交。』\n你握着电话，手心出汗。",
+      "detail": "你注意到：周老说的是『听说』——他已经知道了。",
+      "options": [
+        {
+          "id": "A",
+          "type": "green",
+          "text": "『周老您说得对，我这就退回去、去说明。』",
+          "innerThought": "周老是过来人，他说的对，不能再错下去了。",
+          "effect": {
+            "integrity": 4
+          }
+        },
+        {
+          "id": "B",
+          "type": "yellow",
+          "text": "『周老放心，都是正常节礼往来。』",
+          "innerThought": "就是正常人情往来，没必要大惊小怪。",
+          "effect": {
+            "integrity": -2
+          }
+        },
+        {
+          "id": "C",
+          "type": "orange",
+          "text": "『您别管了。』挂了电话。",
+          "innerThought": "他退休了，懂什么？我的事我自己处理。",
+          "effect": {
+            "integrity": -3
+          }
+        }
+      ],
+      "consequence": {
+        "hint": "老领导线收束：你的回答，决定了周老后面是帮你说话，还是如实反映",
+        "lockingImpact": "选择C → 周老失望（第五章结局判定加重）"
+      },
+      "regulationRefs": [
+        "R-DS-63"
+      ],
+      "presentIf": "integrityBelow50OrHasFlags"
+    },
+    {
+      "id": "CP5-4",
+      "title": "钱芳线·节后呼应",
+      "narration": "钱芳发来微信：『李哥，听说你在接受调查？』\n你回复后，她接着说：『我这边也被问询了，他们问我们的关系。』\n她发来一个定位，是纪检组办公楼。\n『李哥，我该怎么回答？』",
+      "detail": "你注意到：她说的是『我们』——她已经把你们联系在一起了。",
+      "presentIf": "qianfangTriggered",
+      "options": [
+        {
+          "id": "A",
+          "type": "green",
+          "text": "如实说明：『就是普通朋友，你如实回答就行。』",
+          "innerThought": "该面对的总要面对，不能让她帮我撒谎。",
+          "effect": {
+            "integrity": 3,
+            "relations": {
+              "qianfangEntangle": -2
+            }
+          }
+        },
+        {
+          "id": "B",
+          "type": "yellow",
+          "text": "『就说普通朋友，别的不用多说。』",
+          "innerThought": "就是普通朋友，多说反而麻烦。",
+          "effect": {
+            "integrity": -2,
+            "relations": {
+              "qianfangEntangle": 1
+            }
+          }
+        },
+        {
+          "id": "C",
+          "type": "orange",
+          "text": "避重就轻，只认已被点出的。",
+          "innerThought": "他们只知道这些，其他的我不说，他们也不知道。",
+          "effect": {
+            "integrity": -2,
+            "setFlags": [
+              "defyInspect"
+            ]
+          }
+        }
+      ],
+      "consequence": {
+        "hint": "钱芳线收束：你的回答，决定了钱芳后面是帮你，还是揭发你",
+        "lockingImpact": "选择C → 置位defyInspect标志（对抗审查，结局判定加重）"
+      },
+      "regulationRefs": [
+        "R-DS-63",
+        "R-DS-151"
+      ]
+    },
+    {
+      "id": "CP5-4B",
+      "title": "组织谈话深化",
+      "narration": "纪检组办公室，陈组长翻开记录本，语气不重，话却一句是一句：\n『李明远，我们了解到，你在双节期间，与管理服务对象有多次接触。』\n他抬起头：『现在，请你如实说明情况。』",
+      "detail": "你注意到：陈组长的语气很平静，但你知道，这种平静下面藏着东西。",
+      "options": [
+        {
+          "id": "A",
+          "type": "green",
+          "text": "如实说明，主动交代。",
+          "innerThought": "该面对的总要面对，坦白也许还能从轻。",
+          "effect": {
+            "integrity": 4
+          }
+        },
+        {
+          "id": "B",
+          "type": "yellow",
+          "text": "避重就轻，只认已被点出的。",
+          "innerThought": "他们只知道这些，其他的我不说，他们也不知道。",
+          "effect": {
+            "integrity": -2
+          }
+        },
+        {
+          "id": "C",
+          "type": "orange",
+          "text": "拒不承认，态度强硬。",
+          "innerThought": "他们没有证据，我不能承认。",
+          "effect": {
+            "integrity": -5,
+            "setFlags": [
+              "defyInspect"
+            ]
+          }
+        }
+      ],
+      "consequence": {
+        "hint": "组织谈话：你的态度，决定了处分档次",
+        "lockingImpact": "选择C → 置位defyInspect标志（对抗审查，结局判定加重）"
+      },
+      "regulationRefs": [
+        "R-DS-63"
+      ],
+      "presentIf": "integrityBelow50OrHasFlags"
+    },
+    {
+      "id": "CP5-5",
+      "title": "开工前的最后抉择",
+      "narration": "开工前夜，你站在书房窗前，看着窗外的夜景。\n明天就要上班了，但你知道，这个双节，你做了很多事，也做错了很多事。\n张伟发来微信：『哥，项目材料准备好了，初次见面礼也备了份「心意」……』\n刘总发来微信：『李经理，项目的事，还请您多关照！』\n钱芳发来微信：『李哥，谢谢你，以后常联系！』\n你看着三条微信，突然意识到——这是你最后的机会。",
+      "detail": "你注意到：三条微信，三个方向，都在等着你回复。",
+      "options": [
+        {
+          "id": "A",
+          "type": "green",
+          "text": "全部拒绝，走正规程序。",
+          "innerThought": "该结束了，不能再错下去了。",
+          "effect": {
+            "integrity": 5
+          }
+        },
+        {
+          "id": "B",
+          "type": "yellow",
+          "text": "部分接受，部分拒绝。",
+          "innerThought": "有些可以拒绝，有些……已经回不了头了。",
+          "effect": {
+            "integrity": -3
+          }
+        },
+        {
+          "id": "C",
+          "type": "orange",
+          "text": "全部接受，彻底沦陷。",
+          "innerThought": "反正已经这样了，再多一点也不算什么。",
+          "effect": {
+            "integrity": -5,
+            "setFlags": [
+              "defyInspect"
+            ]
+          }
+        }
+      ],
+      "consequence": {
+        "hint": "最后抉择：你的选择，决定了最终的结局",
+        "lockingImpact": "选择C → 彻底沦陷（结局判定最重）"
+      },
+      "regulationRefs": [
+        "R-DS-63"
+      ]
+    },
+    {
+      "id": "CP5-6",
+      "title": "终局时刻——内心独白",
+      "narration": "画面切到书房，窗外烟花散尽。\n旁白：『这个双节，过得真快。好像什么都没发生，又好像什么都变了。』\n你坐在书桌前，看着桌上的东西——茶叶、钢笔、项目材料、手机。\n『我做的那些选择……到底是对是错？』",
+      "detail": "你注意到：桌上的东西，每一样都代表着一个选择。",
+      "options": [
+        {
+          "id": "A",
+          "type": "green",
+          "text": "『我问心无愧。这个双节，我守住了底线。』",
+          "innerThought": "虽然有些选择很难，但我守住了底线。",
+          "effect": {
+            "integrity": 0
+          }
+        },
+        {
+          "id": "B",
+          "type": "yellow",
+          "text": "『也许有些事不太妥当……但不至于出大问题吧？』",
+          "innerThought": "虽然有些选择不太妥当，但应该不至于出大问题。",
+          "effect": {
+            "integrity": -3
+          }
+        },
+        {
+          "id": "C",
+          "type": "green",
+          "text": "『我好像……做错了一些事。如果可以重来……』",
+          "innerThought": "我知道我做错了，如果可以重来……",
+          "effect": {
+            "integrity": 3
+          }
+        }
+      ],
+      "consequence": {
+        "hint": "终局独白：你的反思，决定了教育的深度",
+        "lockingImpact": "选择C → 悔悟（结局判定从轻）"
+      }
+    }
+  ]
+}

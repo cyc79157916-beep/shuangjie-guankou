@@ -1,0 +1,147 @@
+{
+  "opening": {
+    "voice": "Chinese (Mandarin)_Reliable_Executive",
+    "speed": 1.05,
+    "emotion": "calm"
+  },
+  "chapter-1-clean": {
+    "voice": "Chinese (Mandarin)_Gentleman",
+    "speed": 1.1,
+    "emotion": "calm"
+  },
+  "chapter-1-flawed": {
+    "voice": "Chinese (Mandarin)_Gentleman",
+    "speed": 1.08,
+    "emotion": "calm"
+  },
+  "chapter-1-risk": {
+    "voice": "Chinese (Mandarin)_Gentleman",
+    "speed": 1.05,
+    "emotion": "fearful"
+  },
+  "chapter-2-clean": {
+    "voice": "Chinese (Mandarin)_Gentleman",
+    "speed": 1.1,
+    "emotion": "happy"
+  },
+  "chapter-2-flawed": {
+    "voice": "Chinese (Mandarin)_Gentleman",
+    "speed": 1.08,
+    "emotion": "calm"
+  },
+  "chapter-2-risk": {
+    "voice": "Chinese (Mandarin)_Gentleman",
+    "speed": 1.05,
+    "emotion": "fearful"
+  },
+  "chapter-3-clean": {
+    "voice": "Chinese (Mandarin)_Gentleman",
+    "speed": 1.08,
+    "emotion": "calm"
+  },
+  "chapter-3-flawed": {
+    "voice": "Chinese (Mandarin)_Gentleman",
+    "speed": 1.06,
+    "emotion": "sad"
+  },
+  "chapter-3-risk": {
+    "voice": "Chinese (Mandarin)_Gentleman",
+    "speed": 1.04,
+    "emotion": "fearful"
+  },
+  "chapter-4-clean": {
+    "voice": "Chinese (Mandarin)_Gentleman",
+    "speed": 1.1,
+    "emotion": "calm"
+  },
+  "chapter-4-flawed": {
+    "voice": "Chinese (Mandarin)_Gentleman",
+    "speed": 1.08,
+    "emotion": "calm"
+  },
+  "chapter-4-risk": {
+    "voice": "Chinese (Mandarin)_Gentleman",
+    "speed": 1.05,
+    "emotion": "fearful"
+  },
+  "chapter-5-clean": {
+    "voice": "Chinese (Mandarin)_Gentleman",
+    "speed": 1.08,
+    "emotion": "calm"
+  },
+  "chapter-5-flawed": {
+    "voice": "Chinese (Mandarin)_Gentleman",
+    "speed": 1.05,
+    "emotion": "sad"
+  },
+  "chapter-5-risk": {
+    "voice": "Chinese (Mandarin)_Gentleman",
+    "speed": 1.03,
+    "emotion": "fearful"
+  },
+  "monologue-CP5-1-clean": {
+    "voice": "Chinese (Mandarin)_Radio_Host",
+    "speed": 1.22,
+    "emotion": "calm",
+    "voice_modify": {
+      "pitch": -3,
+      "intensity": 5,
+      "timbre": -10
+    }
+  },
+  "monologue-CP5-1-flawed": {
+    "voice": "Chinese (Mandarin)_Radio_Host",
+    "speed": 1.18,
+    "emotion": "sad",
+    "voice_modify": {
+      "pitch": -3,
+      "intensity": 5,
+      "timbre": -10
+    }
+  },
+  "monologue-CP5-1-risk": {
+    "voice": "Chinese (Mandarin)_Radio_Host",
+    "speed": 1.16,
+    "emotion": "fearful",
+    "voice_modify": {
+      "pitch": -3,
+      "intensity": 5,
+      "timbre": -10
+    }
+  },
+  "ending-E1": {
+    "voice": "Chinese (Mandarin)_Gentleman",
+    "speed": 1.08,
+    "emotion": "calm"
+  },
+  "ending-E2": {
+    "voice": "Chinese (Mandarin)_Radio_Host",
+    "speed": 1.08,
+    "emotion": "calm"
+  },
+  "ending-E3": {
+    "voice": "Chinese (Mandarin)_Male_Announcer",
+    "speed": 1.06,
+    "emotion": "calm"
+  },
+  "ending-E4": {
+    "voice": "Chinese (Mandarin)_Reliable_Executive",
+    "speed": 1.04,
+    "emotion": "calm"
+  },
+  "ending-E5": {
+    "voice": "Chinese (Mandarin)_Reliable_Executive",
+    "speed": 1.02,
+    "emotion": "calm",
+    "voice_modify": {
+      "pitch": -4,
+      "intensity": -2,
+      "timbre": -18
+    }
+  },
+  "ending-E6": {
+    "voice": "Chinese (Mandarin)_Male_Announcer",
+    "speed": 1.04,
+    "emotion": "fearful"
+  }
+}

@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200">
+  <!-- 背景 -->
+  <circle cx="100" cy="100" r="95" fill="#4A4A4A" opacity="0.2"/>
+  
+  <!-- 头部轮廓 -->
+  <ellipse cx="100" cy="90" rx="55" ry="65" fill="#E8C4A0"/>
+  
+  <!-- 头发（微乱） -->
+  <path d="M 45 70 Q 50 30 100 25 Q 150 30 155 70 L 155 85 Q 150 60 100 55 Q 50 60 45 85 Z" fill="#2C3E50"/>
+  <path d="M 50 50 L 55 65 M 70 35 L 72 50 M 130 38 L 128 52" stroke="#2C3E50" stroke-width="2" fill="none"/>
+  
+  <!-- 眉毛（下垂） -->
+  <path d="M 60 82 Q 75 78 90 82" stroke="#2C3E50" stroke-width="3" fill="none"/>
+  <path d="M 110 82 Q 125 78 140 82" stroke="#2C3E50" stroke-width="3" fill="none"/>
+  
+  <!-- 眼睛（悔恨-低垂） -->
+  <ellipse cx="75" cy="92" rx="12" ry="7" fill="#FFF"/>
+  <circle cx="75" cy="93" r="4" fill="#2C3E50"/>
+  <path d="M 65 88 Q 75 85 85 88" stroke="#2C3E50" stroke-width="2" fill="none"/>
+  
+  <ellipse cx="125" cy="92" rx="12" ry="7" fill="#FFF"/>
+  <circle cx="125" cy="93" r="4" fill="#2C3E50"/>
+  <path d="M 115 88 Q 125 85 135 88" stroke="#2C3E50" stroke-width="2" fill="none"/>
+  
+  <!-- 眼袋（深重） -->
+  <path d="M 65 102 Q 75 108 85 102" stroke="#C4A574" stroke-width="2" fill="none" opacity="0.7"/>
+  <path d="M 115 102 Q 125 108 135 102" stroke="#C4A574" stroke-width="2" fill="none" opacity="0.7"/>
+  
+  <!-- 鼻子 -->
+  <path d="M 100 95 L 95 115 L 105 115 Z" fill="#D4A574"/>
+  
+  <!-- 嘴巴（悔恨-下拉） -->
+  <path d="M 80 135 Q 100 128 120 135" stroke="#8B6914" stroke-width="3" fill="none"/>
+  
+  <!-- 耳朵 -->
+  <ellipse cx="45" cy="95" rx="10" ry="15" fill="#E8C4A0"/>
+  <ellipse cx="155" cy="95" rx="10" ry="15" fill="#E8C4A0"/>
+  
+  <!-- 泪痕（暗示） -->
+  <path d="M 70 100 Q 68 115 72 125" stroke="#87CEEB" stroke-width="2" fill="none" opacity="0.4"/>
+  
+  <!-- 衣领（凌乱） -->
+  <path d="M 70 155 L 100 175 L 130 155 L 130 200 L 70 200 Z" fill="#4A4A4A"/>
+  <path d="M 75 160 L 100 175 L 125 160" stroke="#2C3E50" stroke-width="2" fill="none"/>
+</svg>

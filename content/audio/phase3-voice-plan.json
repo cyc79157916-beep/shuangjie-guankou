@@ -1,0 +1,400 @@
+{
+  "version": "phase3-2026-09-23",
+  "status": "第三阶段实现与桌面离线验收完成；手机及微信真机听感待人工验收",
+  "rules": {
+    "keepPhase2Assets": true,
+    "approvalGate": "角色样段已确认；对白按清单逐段生成并保留失败重试",
+    "dialoguePlayback": "点击或剧情明确触发后播放；同一时间只允许一条人物对白",
+    "ducking": "人物对白播放时背景音乐降至原音量25%，环境音降至50%",
+    "masterFormat": {
+      "sampleRate": 24000,
+      "channels": 1,
+      "format": "wav"
+    },
+    "filePattern": "dialogue-{chapter}-{choicePoint}-{source}.wav"
+  },
+  "speakers": [
+    {
+      "id": "li-mingyuan",
+      "name": "李明远",
+      "role": "主角对白",
+      "voice": "Chinese (Mandarin)_Reliable_Executive",
+      "voiceModify": {
+        "pitch": -4,
+        "intensity": -2,
+        "timbre": -18
+      },
+      "pace": 1.04,
+      "emotionPolicy": [
+        "calm",
+        "sad",
+        "fearful"
+      ],
+      "priority": "P0",
+      "sampleText": "这是工作上的事，我会按规矩办。"
+    },
+    {
+      "id": "zhang-wei",
+      "name": "张伟",
+      "role": "熟人试探与围猎",
+      "voice": "Chinese (Mandarin)_Radio_Host",
+      "voiceModify": {
+        "pitch": 0,
+        "intensity": 4,
+        "timbre": 0
+      },
+      "pace": 1.06,
+      "emotionPolicy": [
+        "fluent",
+        "happy",
+        "calm"
+      ],
+      "priority": "P0",
+      "sampleText": "哥，都是老朋友，帮我看看方向，不算什么。"
+    },
+    {
+      "id": "wang-yazhi",
+      "name": "王雅芝",
+      "role": "妻子对白",
+      "voice": "Chinese (Mandarin)_Wise_Women",
+      "voiceModify": {
+        "pitch": -2,
+        "intensity": -1,
+        "timbre": -8
+      },
+      "pace": 1.02,
+      "emotionPolicy": [
+        "calm",
+        "sad",
+        "fearful"
+      ],
+      "priority": "P0",
+      "sampleText": "明远，这些东西到底是从哪里来的？"
+    },
+    {
+      "id": "qian-fang",
+      "name": "钱芳",
+      "role": "外部关系试探",
+      "voice": "Chinese (Mandarin)_Warm_Girl",
+      "voiceModify": {
+        "pitch": 2,
+        "intensity": 3,
+        "timbre": 5
+      },
+      "pace": 1.08,
+      "emotionPolicy": [
+        "fluent",
+        "happy",
+        "calm"
+      ],
+      "priority": "P1",
+      "sampleText": "李哥，以后有活动还请您多支持。"
+    },
+    {
+      "id": "liu-zong",
+      "name": "刘总",
+      "role": "项目关系与利益诱导",
+      "voice": "Chinese (Mandarin)_Humorous_Elder",
+      "voiceModify": {
+        "pitch": 0,
+        "intensity": 2,
+        "timbre": 0
+      },
+      "pace": 1.02,
+      "emotionPolicy": [
+        "fluent",
+        "calm"
+      ],
+      "priority": "P1",
+      "sampleText": "孩子的红包，拿着，这是长辈的一点心意。"
+    },
+    {
+      "id": "chen-group-leader",
+      "name": "陈组长",
+      "role": "组织谈话与处分说明",
+      "voice": "Chinese (Mandarin)_Reliable_Executive",
+      "voiceModify": {
+        "pitch": -8,
+        "intensity": -6,
+        "timbre": -24
+      },
+      "pace": 0.95,
+      "emotionPolicy": [
+        "calm"
+      ],
+      "priority": "P0",
+      "sampleText": "请明天上午到纪检组，有些情况需要了解。"
+    },
+    {
+      "id": "lao-zhou",
+      "name": "老周",
+      "role": "配角对白（沿用已确认音色）",
+      "voice": "Chinese (Mandarin)_Reliable_Executive",
+      "voiceModify": {
+        "pitch": -4,
+        "intensity": -2,
+        "timbre": -18
+      },
+      "pace": 1.04,
+      "emotionPolicy": [
+        "calm",
+        "sad",
+        "fearful"
+      ],
+      "priority": "P0"
+    },
+    {
+      "id": "vice-director",
+      "name": "副部长",
+      "role": "配角对白（沿用已确认音色）",
+      "voice": "Chinese (Mandarin)_Reliable_Executive",
+      "voiceModify": {
+        "pitch": -8,
+        "intensity": -6,
+        "timbre": -24
+      },
+      "pace": 0.95,
+      "emotionPolicy": [
+        "calm"
+      ],
+      "priority": "P0"
+    },
+    {
+      "id": "zhao-gang",
+      "name": "赵刚",
+      "role": "配角对白（沿用已确认音色）",
+      "voice": "Chinese (Mandarin)_Radio_Host",
+      "voiceModify": {
+        "pitch": 0,
+        "intensity": 4,
+        "timbre": 0
+      },
+      "pace": 1.06,
+      "emotionPolicy": [
+        "fluent",
+        "happy",
+        "calm"
+      ],
+      "priority": "P0"
+    },
+    {
+      "id": "elder-zhou",
+      "name": "周老",
+      "role": "配角对白（沿用已确认音色）",
+      "voice": "Chinese (Mandarin)_Reliable_Executive",
+      "voiceModify": {
+        "pitch": -8,
+        "intensity": -6,
+        "timbre": -24
+      },
+      "pace": 0.95,
+      "emotionPolicy": [
+        "calm"
+      ],
+      "priority": "P0"
+    }
+  ],
+  "dialogueScopes": [
+    {
+      "id": "choice-dialogue",
+      "source": "content/v3/chapters/chapter1-5.json",
+      "coverage": "choicePoint narration 中带引号的角色对白与选项引语",
+      "priority": "P0",
+      "status": "177条音频已生成并按实际文本接入，含69条叙事、93条选项、15条内心戏"
+    },
+    {
+      "id": "inner-voice-dialogue",
+      "source": "content/v3/innerVoice/innerVoice.json",
+      "coverage": "15条NPC内心戏",
+      "priority": "P1",
+      "status": "15条已生成，仅解锁后手动播放"
+    },
+    {
+      "id": "ending-dialogue",
+      "source": "content/v3/rules/ending-matrix.json",
+      "coverage": "六结局处分说明/结果说明",
+      "priority": "P0",
+      "status": "phase2-narration-exists"
+    }
+  ],
+  "environmentScenes": [
+    {
+      "id": "office",
+      "scene": "办公室",
+      "layers": [
+        "room-tone",
+        "keyboard-soft",
+        "paper-handling"
+      ],
+      "chapters": [
+        "1",
+        "5"
+      ],
+      "priority": "P0"
+    },
+    {
+      "id": "home",
+      "scene": "家中/客厅",
+      "layers": [
+        "room-tone",
+        "clock-soft",
+        "domestic-bed"
+      ],
+      "chapters": [
+        "1",
+        "2",
+        "5"
+      ],
+      "priority": "P0"
+    },
+    {
+      "id": "family-dinner",
+      "scene": "中秋家宴",
+      "layers": [
+        "room-tone",
+        "tableware",
+        "distant-conversation"
+      ],
+      "chapters": [
+        "2"
+      ],
+      "priority": "P1"
+    },
+    {
+      "id": "club",
+      "scene": "高档会所/饭局",
+      "layers": [
+        "room-tone",
+        "glass-clink-soft",
+        "low-conversation"
+      ],
+      "chapters": [
+        "4"
+      ],
+      "priority": "P0"
+    },
+    {
+      "id": "car-night",
+      "scene": "夜间车内",
+      "layers": [
+        "car-cabin",
+        "indicator-soft",
+        "road-noise-low"
+      ],
+      "chapters": [
+        "1",
+        "4"
+      ],
+      "priority": "P1"
+    },
+    {
+      "id": "interrogation",
+      "scene": "纪检组谈话室",
+      "layers": [
+        "room-tone",
+        "clock-tick-soft",
+        "paper-file"
+      ],
+      "chapters": [
+        "5"
+      ],
+      "priority": "P0"
+    },
+    {
+      "id": "phone",
+      "scene": "电话/微信触发",
+      "layers": [
+        "phone-vibration",
+        "ringtone-short",
+        "message-notification"
+      ],
+      "chapters": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "priority": "P0"
+    }
+  ],
+  "musicTargets": [
+    {
+      "scene": "welcome",
+      "goal": "克制、可信、建立进入感",
+      "priority": "P1"
+    },
+    {
+      "scene": "office-ch1",
+      "goal": "日常秩序，留白充足",
+      "priority": "P1"
+    },
+    {
+      "scene": "mid-autumn",
+      "goal": "温情表面下的轻微不安",
+      "priority": "P1"
+    },
+    {
+      "scene": "balcony-night",
+      "goal": "夜间空档，暗涌感",
+      "priority": "P1"
+    },
+    {
+      "scene": "club-entrance",
+      "goal": "热闹与边界感冲突",
+      "priority": "P1"
+    },
+    {
+      "scene": "interrogation",
+      "goal": "冷静、正式、不可回避",
+      "priority": "P0"
+    },
+    {
+      "scene": "ending-clean",
+      "goal": "清正结局的克制释放",
+      "priority": "P1"
+    },
+    {
+      "scene": "ending-risk",
+      "goal": "风险结局的压迫与余波",
+      "priority": "P1"
+    },
+    {
+      "scene": "ending-severe",
+      "goal": "处分结局的沉重落点",
+      "priority": "P0"
+    }
+  ],
+  "milestones": [
+    {
+      "id": "P3-1",
+      "name": "角色音色样段",
+      "deliverable": "6个角色各1段试听，确认年龄、厚度、距离感",
+      "gate": "用户听感确认"
+    },
+    {
+      "id": "P3-2",
+      "name": "对白清单与分段",
+      "deliverable": "从35个选择点和15条内心戏提取可配音对白，建立唯一ID",
+      "gate": "文案与角色映射检查"
+    },
+    {
+      "id": "P3-3",
+      "name": "环境音与正式配乐样段",
+      "deliverable": "办公室、饭局、纪检谈话室各1组环境层；interrogation/ending-severe各1段音乐样段",
+      "gate": "不盖住对白、不制造错误情绪"
+    },
+    {
+      "id": "P3-4",
+      "name": "逐段混音与接入",
+      "deliverable": "对白、环境音、音乐按场景触发并可独立静音",
+      "gate": "桌面、手机、微信浏览器试听"
+    },
+    {
+      "id": "P3-5",
+      "name": "发布验收",
+      "deliverable": "完整剧情走查、资产校验、离线构建、提交记录",
+      "gate": "25段第二阶段资产哈希不变"
+    }
+  ]
+}

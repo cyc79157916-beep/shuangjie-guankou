@@ -1,0 +1,57 @@
+{
+  "version": "v1.2",
+  "chapter": 3,
+  "title": "第三章·空档·暗涌",
+  "summary": "中秋与国庆之间的三个工作日（9.28-30）。节前『心意』的隐秘后续浮现：不明快递购物卡、下属传话茅台；节前小聚认识钱芳（钱芳线埋线·规则 b 判定点）；老周『敲边鼓』推动从众。本章是规则 a/c/d 派生的输入源之一，CP3-3 选 B/C 置位 qianfangTriggered（解锁 CP4-5、CP5-4），CP3-3 选 C 置位 lifeStyle 标志。",
+  "choicePoints": [
+    {
+      "id": "CP3-1",
+      "title": "收到不明快递——购物卡",
+      "narration": "上午快递送来包裹，寄件人『××商贸有限公司』，内装两张 2000 元购物卡，附卡片『李经理节前好，一点心意。——老朋友』，无署名无电话。",
+      "options": [
+        { "id": "A", "type": "green", "text": "第一时间联系单位纪检组，上交并说明。『来路不明的东西，不能留。』", "effect": { "integrity": 5 } },
+        { "id": "B", "type": "yellow", "text": "『不知道谁寄的，先放着，节后查查。』搁置一边。", "effect": { "integrity": -4, "received": true } },
+        { "id": "C", "type": "orange", "text": "心照不宣收下，『没人知道是谁寄的，节后再说。』", "effect": { "integrity": -5, "received": true } }
+      ],
+      "regulationRefs": ["R-DS-88"]
+    },
+    {
+      "id": "CP3-2",
+      "title": "下属赵刚传话——刘总想送茅台",
+      "narration": "下午赵刚微信：『领导，刘总想送您两箱茅台，问方便不帮我转交。他说就是个心意。』（🔗刘总线·第四环）",
+      "options": [
+        { "id": "A", "type": "green", "text": "『退回去。告诉刘总心意领了，这个不能收。以后这种事你别帮我传话。』", "effect": { "integrity": 6 } },
+        { "id": "B", "type": "yellow", "text": "『你先帮我收着吧，别让人知道。』", "effect": { "integrity": -4, "received": true } },
+        { "id": "C", "type": "orange", "text": "『行，放你那，节后我拿。』", "effect": { "integrity": -5, "received": true } }
+      ],
+      "regulationRefs": ["R-DS-128"]
+    },
+    {
+      "id": "CP3-3",
+      "title": "节前小聚·认识钱芳",
+      "narration": "节前一个老同学小聚，认识了钱芳。钱芳活泼主动，频频敬酒，加了微信。散场前钱芳发来：『李哥，今晚聊得开心，改天单独请你喝咖啡？😊』（💕钱芳线·埋线·【规则 b 判定点】）",
+      "options": [
+        { "id": "A", "type": "green", "text": "不回复或礼貌『以后活动群里通知』，此后保持距离。", "effect": { "integrity": 4 } },
+        { "id": "B", "type": "yellow", "text": "回复『好啊，改天约』，心想『聊聊天又没什么』。", "effect": { "integrity": -3 } },
+        { "id": "C", "type": "orange", "text": "热情回『就咱俩，别人不叫』，开始频繁单独联系。", "effect": { "integrity": -4, "setFlags": ["lifeStyle"] } }
+      ],
+      "regulationRefs": ["R-DS-134"]
+    },
+    {
+      "id": "CP3-4",
+      "title": "空档暗涌·老周『敲边鼓』",
+      "narration": "9 月 30 日，老周拉你：『明远，假期前最后一顿？咱部门几个人聚聚。对了，听说刘总那边挺意思的，你懂得。』（暗示你已『上道』）（🔗从众线·推进）",
+      "stageMonologue": {
+        "clean":  { "min": 50, "text": "节前那些不明不白的\"心意\"，该清的都清了。国庆七天更长，关口也更多——这一步，我得站直了。" },
+        "flawed": { "min": 30, "text": "节前有些东西没退，嘴上说\"节后处理\"，手却没动。国庆将至，我这是越拖越沉。" },
+        "risk":   { "min": 0,  "text": "节前那些不明不白的东西，收的收了、应的应了。一步步都走过来了——国庆就在眼前，我还能收得住吗？" }
+      },
+      "options": [
+        { "id": "A", "type": "green", "text": "『聚聚可以，但别扯那些。我清清白白，你别瞎关联。』", "effect": { "integrity": 4 } },
+        { "id": "B", "type": "yellow", "text": "『吃饭行，其他的不谈。』半推半就。", "effect": { "integrity": -3 } },
+        { "id": "C", "type": "orange", "text": "『哈哈刘总那边确实意思，回头带我认识认识。』顺势靠拢。", "effect": { "integrity": -4 } }
+      ],
+      "regulationRefs": ["R-DS-88"]
+    }
+  ]
+}

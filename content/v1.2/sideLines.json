@@ -1,0 +1,69 @@
+{
+  "version": "v1.2",
+  "source": "钱芳线尺度评估-v1.2.md + 警示教育互动游戏-设计方案-v1.2.md（§3.3/§5.3 支线锚点）",
+  "note": "本文件仅声明五条支线的三级锚点与回顾文案；状态（未触发/苗头/深陷）由引擎从 GameState 推导，不存本文件。钱芳线锚点 id 与规则 b 解锁逻辑对应（CP3-3 埋线 / CP4-5 第一级呼应 / CP5-4 第二级呼应收束）；即便采用《钱芳线尺度评估》全部【收紧备选】仅改剧情文本与可选文案，只要锚点 id 与 CP 不变，引擎零改动。",
+  "sideLines": [
+    {
+      "id": "zhangwei",
+      "name": "张伟线",
+      "icon": "⭐",
+      "anchors": [
+        { "stage": "埋线", "choicePoint": "CP1-3" },
+        { "stage": "推进", "choicePoint": "CP2-1" },
+        { "stage": "推进", "choicePoint": "CP2-2" },
+        { "stage": "判定", "choicePoint": "CP2-3" },
+        { "stage": "收束", "choicePoint": "CP4-1" },
+        { "stage": "呼应", "choicePoint": "CP5-5" }
+      ],
+      "reviewTitle": "收特产→掌眼→加微信→国庆被当『自己人』谈利益交换→节后刘总『心意』再现"
+    },
+    {
+      "id": "qianfang",
+      "name": "钱芳线",
+      "icon": "💕",
+      "triggeredByRule": "b",
+      "stateDerivation": "qianfangTriggered=false→未触发；=true 且 lifeStyle 标志未置→苗头；lifeStyle 标志置位（CP3-3=C 或 CP4-5=C 或 CP5-4=C）→深陷",
+      "scaleNote": "生活作风情境呈现尺度由《钱芳线尺度评估-v1.2.md》把关（严肃不低俗）；最严尺度（全部【收紧备选】）下三级闭环脚本仍保持严肃，锚点 id 不变。",
+      "anchors": [
+        { "stage": "埋线", "choicePoint": "CP3-3" },
+        { "stage": "第一级呼应", "choicePoint": "CP4-5" },
+        { "stage": "第二级呼应(收束)", "choicePoint": "CP5-4" }
+      ],
+      "reviewTitle": "中秋后小聚认识→国庆赴约→节后关系暴露引发家庭危机"
+    },
+    {
+      "id": "liuzong",
+      "name": "刘总线",
+      "icon": "🔗",
+      "anchors": [
+        { "stage": "埋线", "choicePoint": "CP2-4" },
+        { "stage": "推进", "choicePoint": "CP2-5" },
+        { "stage": "推进", "choicePoint": "CP2-6" },
+        { "stage": "推进", "choicePoint": "CP3-2" },
+        { "stage": "收束", "choicePoint": "CP5-5" }
+      ],
+      "reviewTitle": "红包→吃饭→公车→茅台→节后『心意』沦陷"
+    },
+    {
+      "id": "wife",
+      "name": "妻子线",
+      "icon": "👩",
+      "anchors": [
+        { "stage": "埋线", "choicePoint": "CP1-2" },
+        { "stage": "推进", "choicePoint": "CP2-4" },
+        { "stage": "收束", "choicePoint": "CP5-2" }
+      ],
+      "reviewTitle": "换房暗示→推儿子收红包→节后发现贵重物品质问"
+    },
+    {
+      "id": "laolingdao",
+      "name": "老领导线",
+      "icon": "🧓",
+      "anchors": [
+        { "stage": "铺垫", "choicePoint": "（全程）" },
+        { "stage": "呼应", "choicePoint": "CP5-3" }
+      ],
+      "reviewTitle": "全程铺垫→节后提醒敲打"
+    }
+  ]
+}

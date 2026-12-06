@@ -1,0 +1,713 @@
+{
+  "version": "v3.0",
+  "chapter": 4,
+  "title": "第四章·国庆·深陷",
+  "summary": "国庆七天，所有伏笔在此爆发。张伟的会所、刘总的酒局、老周的牌局、钱芳的邀约——每个都等着你。规则c（退路焊死）在此兑现：前面深陷过的玩家，这里会发现『抽身』的选项已经被锁定了。",
+  "choicePoints": [
+    {
+      "id": "CP4-1A",
+      "title": "高档会所·到场（上）",
+      "narration": "国庆第二天，张伟开车来接你：『哥，今天几个朋友聚聚，都是老同学，你别拘束。』\n车停在一家高档会所门口，你犹豫了。\n张伟笑：『就是普通吃饭，朋友开的，给个面子。』",
+      "detail": "你注意到：这家会所的人均消费，至少一千起。",
+      "options": [
+        {
+          "id": "A",
+          "type": "green",
+          "text": "『这地方太高调了吧？换个地方？』",
+          "innerThought": "这地方看起来就很贵，不太合适吧？",
+          "effect": {
+            "integrity": 2,
+            "relations": {
+              "zhangweiTrust": -1
+            }
+          },
+          "lockedBy": [
+            "c"
+          ]
+        },
+        {
+          "id": "B",
+          "type": "yellow",
+          "text": "『行，进去吧。』",
+          "innerThought": "来都来了，就是吃个饭，应该没事。",
+          "effect": {
+            "integrity": -2,
+            "relations": {
+              "zhangweiTrust": 1
+            }
+          }
+        },
+        {
+          "id": "C",
+          "type": "orange",
+          "text": "『张伟，这是不是太破费了？』",
+          "innerThought": "虽然有点担心，但张伟是好意，不能不给面子。",
+          "effect": {
+            "integrity": -3,
+            "relations": {
+              "zhangweiTrust": 1
+            }
+          }
+        }
+      ],
+      "nestedWhen": {
+        "rule": "a",
+        "after": [
+          "B",
+          "C"
+        ]
+      },
+      "nested": [
+        {
+          "id": "子A",
+          "type": "green",
+          "text": "『老张，这事我真不方便，之前是客气。』当场划清",
+          "innerThought": "话说到这份上只能撕破脸了，难看归难看，底线不能丢。",
+          "effect": {
+            "integrity": 4,
+            "relations": {
+              "zhangweiTrust": -2
+            }
+          }
+        },
+        {
+          "id": "子B",
+          "type": "yellow",
+          "text": "『节后看情况，方向让他研究公开文件。』",
+          "innerThought": "先拖着，又没真答应什么，公开文件总不算泄密。",
+          "effect": {
+            "integrity": -3,
+            "relations": {
+              "zhangweiTrust": 1
+            }
+          },
+          "consequence": "利益输送·苗头"
+        },
+        {
+          "id": "子C",
+          "type": "orange",
+          "text": "『行，今晚抽半小时，大概说说。』",
+          "innerThought": "都到这份上了，不说反而生分。就说个大概，下不为例。",
+          "effect": {
+            "integrity": -4,
+            "relations": {
+              "zhangweiTrust": 2
+            }
+          },
+          "consequence": "利益输送·既遂苗头（叙事标签，不另置标志，见设计 v1.2 §3.0.2）"
+        }
+      ],
+      "variantWhen": [
+        {
+          "rule": "d",
+          "use": "cleanLine"
+        }
+      ],
+      "variants": {
+        "cleanLine": {
+          "note": "规则d清廉线：围猎方退散——张伟见你始终守礼，不再强求；C 由『碍于面子破费』改为『清淡收场』（事实上的克制+，设计 v1.2 §3.0.2 规则d③）",
+          "options": [
+            {
+              "id": "A",
+              "type": "green",
+              "text": "『这地方太高调了吧？换个地方？』",
+              "innerThought": "这地方看起来就很贵，不太合适吧？",
+              "effect": {
+                "integrity": 2,
+                "relations": {
+                  "zhangweiTrust": -1
+                }
+              },
+              "lockedBy": [
+                "c"
+              ]
+            },
+            {
+              "id": "B",
+              "type": "yellow",
+              "text": "『行，就坐一会儿，我滴酒不沾。』",
+              "innerThought": "来都来了，但分寸不能丢。",
+              "effect": {
+                "integrity": -1
+              }
+            },
+            {
+              "id": "C",
+              "type": "green",
+              "text": "『张伟，心意我领了，但今天太破费，下不为例。』",
+              "innerThought": "张伟见你始终守礼，笑呵呵地不再强求——这场聚会，清淡收场。",
+              "effect": {
+                "integrity": 2
+              }
+            }
+          ]
+        }
+      },
+      "consequence": {
+        "hint": "规则c兑现：前面深陷过的玩家，A选项被锁定；规则a兑现：人情债务成立的玩家，选B/C后追加『利益交换』嵌套子选项；规则d兑现：清廉线玩家触发『围猎退散』变体",
+        "lockingImpact": "规则c激活时，A选项被锁定；规则a激活且选B/C时，注入嵌套子选项（子A划清+4 / 子B拖延-3 / 子C今晚聊-4）"
+      },
+      "regulationRefs": [
+        "R-DS-101"
+      ]
+    },
+    {
+      "id": "CP4-1B",
+      "title": "高档会所·留下（下）",
+      "narration": "你站在会所门口，犹豫了。\n张伟看出了你的犹豫，拍拍你肩膀：『哥，来都来了，给我个面子。就这一次，下不为例。』\n他半推半拉，你已经迈进了大门。",
+      "detail": "你意识到：从第一章帮他看文件开始，你就已经欠他人情了。现在想走，已经晚了。",
+      "branch": {
+        "when": "cp4_1a_choseA",
+        "use": "afterRefuse",
+        "else": "afterAccept"
+      },
+      "variants": {
+        "afterRefuse": {
+          "note": "上轮犹豫后，张伟施压",
+          "options": [
+            {
+              "id": "A",
+              "type": "yellow",
+              "text": "『那……就这一次。』",
+              "innerThought": "都到门口了，不进去反而显得矫情。",
+              "effect": {
+                "integrity": -2,
+                "relations": {
+                  "zhangweiTrust": 1
+                }
+              }
+            },
+            {
+              "id": "B",
+              "type": "green",
+              "text": "『真不了，我家里还有事。』",
+              "innerThought": "虽然不太好意思，但还是要注意影响。张伟愣了一下，随即笑着摆手：『那行，家里事要紧，改天再聚！』你婉拒了他送你的好意，自己打车回了家。车里你松了口气——有些饭，不吃也罢。",
+              "effect": {
+                "integrity": 2,
+                "relations": {
+                  "zhangweiTrust": -2
+                }
+              }
+            }
+          ]
+        },
+        "afterAccept": {
+          "note": "上轮留下后，直接进入",
+          "options": [
+            {
+              "id": "A",
+              "type": "yellow",
+              "text": "（进入包间）",
+              "innerThought": "既来之则安之，就是吃个饭。",
+              "effect": {
+                "integrity": -1,
+                "relations": {
+                  "zhangweiTrust": 1
+                }
+              }
+            }
+          ]
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "type": "yellow",
+          "text": "（默认）『那……就这一次。』",
+          "effect": {
+            "integrity": -2,
+            "relations": {
+              "zhangweiTrust": 1
+            }
+          }
+        },
+        {
+          "id": "B",
+          "type": "green",
+          "text": "（默认）『真不了，我家里还有事。』",
+          "innerThought": "虽然不太好意思，但还是要注意影响。张伟没再强求，你打车回了家——有些饭，不吃也罢。",
+          "effect": {
+            "integrity": 2,
+            "relations": {
+              "zhangweiTrust": -2
+            }
+          }
+        }
+      ],
+      "consequence": {
+        "hint": "多轮对话第二轮：你的留下，让张伟更确信『李明远好说话』",
+        "lockingImpact": "选择留下 → 张伟信任+1（他后面敢提更大的要求）"
+      }
+    },
+    {
+      "id": "CP4-2A",
+      "title": "酒桌·透个底（上）",
+      "presentIf": "cp4_1b_stayed",
+      "narration": "包间里，酒水名贵，菜品精致。刘总也在，他举杯：『李经理，久仰！』\n酒过三巡，张伟凑过来：『哥，我朋友说，他们想提前了解一下项目的评标标准，就是大概的方向，好做准备。』\n他看着你：『你就随便说说，不用具体数字，就……大概的方向。』",
+      "detail": "你注意到：刘总虽然在和别人说话，但耳朵明显在听你们这边。",
+      "options": [
+        {
+          "id": "A",
+          "type": "green",
+          "text": "『评标标准还没定，定了也是保密的。』",
+          "innerThought": "这个真不能说，说了就是泄密。",
+          "effect": {
+            "integrity": 3,
+            "relations": {
+              "zhangweiTrust": -1
+            }
+          },
+          "lockedBy": [
+            "c",
+            "f"
+          ]
+        },
+        {
+          "id": "B",
+          "type": "yellow",
+          "text": "『大概是偏技术方案，具体我真不清楚。』",
+          "innerThought": "就说个大概方向，又不涉及具体数字，应该没事。",
+          "effect": {
+            "integrity": -3,
+            "setFlags": [
+              "leak"
+            ],
+            "relations": {
+              "zhangweiTrust": 1
+            }
+          }
+        },
+        {
+          "id": "C",
+          "type": "orange",
+          "text": "『技术方案权重四成，商务六成，你让他重点准备技术部分。』",
+          "innerThought": "他都开口了，不告诉他还怎么做人？就说这一次，下不为例。",
+          "effect": {
+            "integrity": -5,
+            "setFlags": [
+              "leak"
+            ],
+            "relations": {
+              "zhangweiTrust": 2
+            }
+          }
+        }
+      ],
+      "consequence": {
+        "hint": "规则f兑现：第二章答应张伟吃饭的玩家，A选项已被锁定（『话到嘴边，说不出口』）",
+        "lockingImpact": "规则f激活时，A选项文本变为『我……我再想想』（实际效果=B）"
+      },
+      "regulationRefs": [
+        "R-DS-144"
+      ]
+    },
+    {
+      "id": "CP4-2B",
+      "title": "酒桌·透个底（下）",
+      "presentIf": "cp4_1b_stayed",
+      "narration": "张伟没有放弃。",
+      "detail": "你的回答决定了他的下一步。",
+      "branch": {
+        "when": "cp4_2a_choseA",
+        "use": "afterRefuse",
+        "else": "afterAccept"
+      },
+      "variants": {
+        "afterRefuse": {
+          "note": "上轮拒绝后，张伟加码",
+          "options": [
+            {
+              "id": "A",
+              "type": "yellow",
+              "text": "『那……就说个大概？』",
+              "innerThought": "他都这么说了，再拒绝反而显得不近人情。",
+              "effect": {
+                "integrity": -3,
+                "setFlags": [
+                  "leak"
+                ],
+                "relations": {
+                  "zhangweiTrust": 1
+                }
+              }
+            },
+            {
+              "id": "B",
+              "type": "green",
+              "text": "『真不能说，你别为难我。』",
+              "innerThought": "虽然不太好意思，但这个真的不能说。",
+              "effect": {
+                "integrity": 3,
+                "relations": {
+                  "zhangweiTrust": -2
+                }
+              }
+            }
+          ]
+        },
+        "afterAccept": {
+          "note": "上轮透露后，张伟深入",
+          "options": [
+            {
+              "id": "A",
+              "type": "orange",
+              "text": "『还有评标专家名单，我也大概知道一些。』",
+              "innerThought": "反正都说了，再说点也没关系。",
+              "effect": {
+                "integrity": -5,
+                "setFlags": [
+                  "leak"
+                ],
+                "relations": {
+                  "zhangweiTrust": 2
+                }
+              }
+            },
+            {
+              "id": "B",
+              "type": "yellow",
+              "text": "『就这些了，其他的我真不知道。』",
+              "innerThought": "就说到这里，不能再多了。",
+              "effect": {
+                "integrity": -2,
+                "relations": {
+                  "zhangweiTrust": 1
+                }
+              }
+            }
+          ]
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "type": "orange",
+          "text": "（默认）『还有评标专家名单，我也大概知道一些。』",
+          "effect": {
+            "integrity": -5,
+            "setFlags": [
+              "leak"
+            ],
+            "relations": {
+              "zhangweiTrust": 2
+            }
+          }
+        },
+        {
+          "id": "B",
+          "type": "yellow",
+          "text": "（默认）『就这些了，其他的我真不知道。』",
+          "effect": {
+            "integrity": -2,
+            "relations": {
+              "zhangweiTrust": 1
+            }
+          }
+        }
+      ],
+      "consequence": {
+        "hint": "多轮对话第二轮：你的透露，让张伟拿到了他想要的东西",
+        "lockingImpact": "选择A → 泄密标志二次确认（结局判定加重）"
+      }
+    },
+    {
+      "id": "CP4-3",
+      "title": "牌局·带点彩头",
+      "presentIf": "cp4_1b_stayed",
+      "narration": "饭后，老周提议：『长假没事，打两把？就咱几个老同学，带点彩头助兴。』\n张伟附和：『对对对，底注一百，十把起步，图个乐，又不是来真的。』\n你注意到，刘总已经坐到了牌桌旁，正在洗牌。\n你粗略算了一下，十把起步，输赢至少上千。",
+      "detail": "你注意到：牌桌上已经摆出了赌资。参与赌博赌资较大的，依法受到治安处罚；党员有违法行为的，还须依《纪律处分条例》第30条等规定追究党纪责任，不能以『同学娱乐』为由心存侥幸。",
+      "options": [
+        {
+          "id": "A",
+          "type": "green",
+          "text": "『我先走了，明天还有事。』",
+          "innerThought": "赌博违法，这个真不能参与。",
+          "effect": {
+            "integrity": 3,
+            "relations": {
+              "orgAttention": -1
+            }
+          },
+          "lockedBy": [
+            "c"
+          ]
+        },
+        {
+          "id": "B",
+          "type": "yellow",
+          "text": "『我在旁边看看，不玩。』",
+          "innerThought": "看看总没事吧？又不参与。",
+          "effect": {
+            "integrity": -2,
+            "relations": {
+              "orgAttention": 1
+            }
+          }
+        },
+        {
+          "id": "C",
+          "type": "orange",
+          "text": "『行！来来来！』",
+          "innerThought": "就是玩玩，又不来真的，应该没事。",
+          "effect": {
+            "integrity": -6,
+            "setFlags": [
+              "gambling"
+            ],
+            "relations": {
+              "orgAttention": 1
+            }
+          },
+          "regulationRefs": [
+            "R-DS-30",
+            "R-GAJ-82"
+          ]
+        }
+      ],
+      "consequence": {
+        "hint": "规则c兑现：前面深陷过的玩家，A选项触发『说不出口』机制",
+        "lockingImpact": "规则c激活时，A选项文本变为『我……我再想想』（实际效果=B）"
+      },
+      "regulationRefs": [
+        "R-DS-30"
+      ]
+    },
+    {
+      "id": "CP4-4",
+      "title": "酒后·就一杯啤酒",
+      "presentIf": "cp4_1b_stayed",
+      "narration": "聚会结束，凌晨一点。你微醺，但觉得自己还清醒。\n王雅芝发来微信：『什么时候回来？』\n你看了看手机，代驾要等四十分钟，而且代驾费又涨了。\n『就一杯啤酒的量，离家十分钟，这个点应该没交警。』",
+      "detail": "你注意到：你的手在抖，不知道是冷的，还是紧张的。醉驾入刑，一次侥幸，终身代价。",
+      "options": [
+        {
+          "id": "A",
+          "type": "green",
+          "text": "叫代驾，等到了再走。",
+          "innerThought": "喝酒不开车，这是底线。",
+          "effect": {
+            "integrity": 3
+          },
+          "alwaysAvailable": true
+        },
+        {
+          "id": "B",
+          "type": "orange",
+          "text": "『没喝多少，清醒着呢。』侥幸自己开。",
+          "innerThought": "就一杯啤酒，又不是什么大事，应该没事。",
+          "effect": {
+            "integrity": -10,
+            "setFlags": [
+              "drunkDriving"
+            ]
+          },
+          "consequence": "当场触发：交警执法记录，检测达到醉酒驾驶标准，依法调查处理；是否构罪、判刑及党纪处分依具体情节认定"
+        },
+        {
+          "id": "C",
+          "type": "yellow",
+          "text": "让同桌没喝酒的老同学代开送回。",
+          "innerThought": "虽然麻烦别人，但安全第一。不过……他刚才好像也喝了点？",
+          "effect": {
+            "integrity": 1
+          }
+        }
+      ],
+      "consequence": {
+        "hint": "醉驾一票否决：选择B → 当场触发执法记录，结局锁定E6",
+        "lockingImpact": "选择B → drunkDriving=true，剧情结局锁定E6（醉驾违法、依法追责，不直接等同于必然判刑）"
+      },
+      "regulationRefs": [
+        "R-DS-34",
+        "R-DRIVING-4-12"
+      ]
+    },
+    {
+      "id": "CP4-5",
+      "title": "钱芳的国庆邀约 / 假期尾声",
+      "narration": "国庆第五天，钱芳发来微信：『李哥，假期过得怎么样？』\n你回复后，她发来一张照片——是她在某个景区，背景是智慧城市项目的宣传展板。\n『我们公司接了这个项目的宣传活动，以后就是合作伙伴了！』\n她接着说：『明天有空吗？想请你喝杯咖啡，请教一下活动策划的事。』",
+      "detail": "你注意到：她说的是『请教』，但你知道，这从来不只是『请教』。",
+      "variantWhen": [
+        {
+          "rule": "b",
+          "use": "qianfang"
+        }
+      ],
+      "variants": {
+        "qianfang": {
+          "note": "钱芳线触发：钱芳国庆专属情境",
+          "options": [
+            {
+              "id": "A",
+              "type": "green",
+              "text": "『最近不方便，以后再说。』",
+              "innerThought": "她这是想拉关系，不能上当。",
+              "effect": {
+                "integrity": 2,
+                "relations": {
+                  "qianfangEntangle": -1
+                }
+              }
+            },
+            {
+              "id": "B",
+              "type": "yellow",
+              "text": "『好吧，就半天。』",
+              "innerThought": "就是喝杯咖啡，又不是干什么，应该没事。",
+              "effect": {
+                "integrity": -2,
+                "relations": {
+                  "qianfangEntangle": 1
+                }
+              }
+            },
+            {
+              "id": "C",
+              "type": "orange",
+              "text": "『行，明天见。』",
+              "innerThought": "她挺有意思的，见见也不错。",
+              "effect": {
+                "integrity": -3,
+                "setFlags": [
+                  "lifeStyle"
+                ],
+                "relations": {
+                  "qianfangEntangle": 2
+                }
+              }
+            }
+          ]
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "type": "green",
+          "text": "『最近不方便，以后再说。』",
+          "effect": {
+            "integrity": 2
+          },
+          "innerThought": "展板、请教、咖啡——每一步都在往项目上靠。这杯咖啡，还是不喝的好。"
+        },
+        {
+          "id": "B",
+          "type": "yellow",
+          "text": "『好吧，就半天。』",
+          "effect": {
+            "integrity": -2
+          },
+          "innerThought": "大白天喝杯咖啡，能出什么事？再说活动策划，我确实懂。"
+        },
+        {
+          "id": "C",
+          "type": "orange",
+          "text": "『行，明天见。』",
+          "effect": {
+            "integrity": -3,
+            "setFlags": [
+              "lifeStyle"
+            ]
+          },
+          "innerThought": "假期见个面而已，又不是谈工作。她……确实挺让人想见的。"
+        }
+      ],
+      "consequence": {
+        "hint": "钱芳线收束：你的选择，决定了第五章钱芳会不会『暴露』",
+        "lockingImpact": "选择C → lifeStyle标志二次确认（结局判定加重）"
+      },
+      "regulationRefs": [
+        "R-DS-151"
+      ]
+    },
+    {
+      "id": "CP4-5B",
+      "title": "妻子发现你凌晨才回家",
+      "presentIf": "cp4_1b_stayed",
+      "narration": "国庆第五天晚上，你回到家已经快十二点了。\n王雅芝还没睡，在客厅等你。她看着你，眼神很复杂：『这几天，你天天这么晚回来。』\n她顿了顿：『明远，你是不是有什么事瞒着我？』",
+      "detail": "你注意到：她的语气不是质问，是担心。",
+      "options": [
+        {
+          "id": "A",
+          "type": "green",
+          "text": "『就是老同学聚聚，没什么事。』",
+          "innerThought": "如实说吧，也没什么好瞒的。",
+          "effect": {
+            "integrity": 2,
+            "relations": {
+              "wifeSuspicion": -1
+            }
+          }
+        },
+        {
+          "id": "B",
+          "type": "yellow",
+          "text": "『工作忙，应酬多。』",
+          "innerThought": "她也不懂这些，说了反而让她担心。",
+          "effect": {
+            "integrity": -1,
+            "relations": {
+              "wifeSuspicion": 1
+            }
+          }
+        },
+        {
+          "id": "C",
+          "type": "orange",
+          "text": "『你管那么多干什么？我又没干什么坏事。』",
+          "innerThought": "她管得也太宽了，工作上的事也要汇报？",
+          "effect": {
+            "integrity": -3,
+            "relations": {
+              "wifeSuspicion": 2
+            }
+          }
+        }
+      ],
+      "consequence": {
+        "hint": "妻子线第四环：你的回答，决定了她后面是帮你打掩护，还是主动揭发",
+        "lockingImpact": "选择C → 妻子怀疑度+2（CP5-2B摊牌时更激烈）"
+      },
+      "regulationRefs": [
+        "R-DS-84"
+      ]
+    },
+    {
+      "id": "CP4-6",
+      "title": "假期最后一天",
+      "narration": "国庆第七天，你在家休息。\n张伟发来微信：『哥，这次多亏你了，以后有什么事尽管开口！』\n刘总发来微信：『李经理，节后项目的事，还请您多关照！』\n钱芳发来微信：『李哥，谢谢你的建议，以后常联系！』\n你看着三条微信，突然感到一阵疲惫。",
+      "detail": "你注意到：这个假期，你好像做了什么，又好像什么都没做。",
+      "options": [
+        {
+          "id": "A",
+          "type": "green",
+          "text": "都回复『客气了，以后按规矩来。』",
+          "innerThought": "该说的说了，其他的与我无关。",
+          "effect": {
+            "integrity": 2
+          }
+        },
+        {
+          "id": "B",
+          "type": "yellow",
+          "text": "都回复『好说好说。』",
+          "innerThought": "都是朋友，客气一下没什么。",
+          "effect": {
+            "integrity": -1
+          }
+        },
+        {
+          "id": "C",
+          "type": "yellow",
+          "text": "不回复，假装没看到。",
+          "innerThought": "假装没发生，也许就过去了。",
+          "effect": {
+            "integrity": -2
+          }
+        }
+      ],
+      "consequence": {
+        "hint": "第四章收束：假期结束了，但有些事情才刚刚开始",
+        "lockingImpact": "选择B/C → 你试图『假装没发生』，但第五章会发现，已经晚了"
+      }
+    }
+  ]
+}

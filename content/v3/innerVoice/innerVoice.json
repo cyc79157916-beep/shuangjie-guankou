@@ -1,0 +1,141 @@
+{
+  "version": "v3.0",
+  "note": "NPC内心戏：三周目解锁，让玩家看到NPC的真实想法，与表面行为形成对比。",
+  "innerVoices": [
+    {
+      "id": "IV-ZW-CP1-3",
+      "npc": "张伟",
+      "choicePoint": "CP1-3",
+      "sceneTitle": "张伟的『请教』",
+      "unlockPlaythrough": 3,
+      "surfaceBehavior": "『我一朋友公司想参与投标，让我帮忙看看方向。你是专家，帮我看看有没有什么问题？就是看看，不用改。』",
+      "content": "【张伟内心】：明远这个人，好面子。公开文件他不好意思拒绝，因为看起来『合法』。可他一旦帮我看了，就是欠了我人情——人情这东西，比合同还管用。等他帮习惯了，智慧城市项目的事，他还好意思不帮吗？"
+    },
+    {
+      "id": "IV-ZW-CP2-2A",
+      "npc": "张伟",
+      "choicePoint": "CP2-2A",
+      "sceneTitle": "中秋家宴·张伟的试探（上）",
+      "unlockPlaythrough": 3,
+      "surfaceBehavior": "『哥，上次你帮我看的那个建议书，我朋友说方向很准。他想请你吃个饭，正式感谢一下。』",
+      "content": "【张伟内心】：他上次帮我看了文件，这次吃饭他不好意思拒绝。只要他来了，后面的事就好办了。这叫『放长线钓大鱼』。"
+    },
+    {
+      "id": "IV-ZW-CP4-1A",
+      "npc": "张伟",
+      "choicePoint": "CP4-1A",
+      "sceneTitle": "高档会所·到场",
+      "unlockPlaythrough": 3,
+      "surfaceBehavior": "『就是普通吃饭，朋友开的，给个面子。』",
+      "content": "【张伟内心】：他现在应该已经习惯这种场合了。前几天收了那么多，今天这个局他不好意思走。只要他留下来，后面的事就好谈了。"
+    },
+    {
+      "id": "IV-ZW-CP5-5",
+      "npc": "张伟",
+      "choicePoint": "CP5-5",
+      "sceneTitle": "开工前的最后抉择",
+      "unlockPlaythrough": 3,
+      "surfaceBehavior": "『项目材料准备好了，初次见面礼也备了份「心意」……』",
+      "content": "【张伟内心】：他现在应该已经回不了头了。收了我那么多东西，帮我办了那么多事，他敢翻脸吗？这就是人性的弱点……"
+    },
+    {
+      "id": "IV-WYZ-CP1-2",
+      "npc": "王雅芝",
+      "choicePoint": "CP1-2",
+      "sceneTitle": "妻子的电话",
+      "unlockPlaythrough": 3,
+      "surfaceBehavior": "『我不是攀比啊……就是孩子大了，咱家客厅坐都坐不下几个人。』",
+      "content": "【王雅芝内心】：我不是真的要攀比，只是看到别人的生活，心里有点失落。明远工作能力不差，为什么我们不能过得好一点？"
+    },
+    {
+      "id": "IV-WYZ-CP2-6",
+      "npc": "王雅芝",
+      "choicePoint": "CP2-6",
+      "sceneTitle": "返程·妻子的发现",
+      "unlockPlaythrough": 3,
+      "surfaceBehavior": "『今晚聚会上，都有谁？』",
+      "content": "【王雅芝内心】：这么晚了还在聊工作？以前他不会这样的。是不是有什么事瞒着我？"
+    },
+    {
+      "id": "IV-WYZ-CP5-2",
+      "npc": "王雅芝",
+      "choicePoint": "CP5-2",
+      "sceneTitle": "妻子发现了贵重物品",
+      "unlockPlaythrough": 3,
+      "surfaceBehavior": "『明远，这些……哪来的？』",
+      "content": "【王雅芝内心】：这些东西是哪来的？他从来没跟我说过。难道他在外面……不行，我要问清楚。"
+    },
+    {
+      "id": "IV-WYZ-CP5-2B",
+      "npc": "王雅芝",
+      "choicePoint": "CP5-2B",
+      "sceneTitle": "妻子摊牌",
+      "unlockPlaythrough": 3,
+      "surfaceBehavior": "『明远，我什么都知道了。你自己选择吧。』",
+      "content": "【王雅芝内心】：我什么都知道了。我给了他机会，但他一直在骗我。现在，他要自己选择：是继续骗下去，还是坦白。"
+    },
+    {
+      "id": "IV-QF-CP3-3",
+      "npc": "钱芳",
+      "choicePoint": "CP3-3",
+      "sceneTitle": "节前小聚·认识钱芳",
+      "unlockPlaythrough": 3,
+      "surfaceBehavior": "『李哥，以后有活动还请您多支持！』",
+      "content": "【钱芳内心】：这个男人有点意思，职位不错，人也老实。先加个微信，慢慢培养感情。以后说不定能用得上……"
+    },
+    {
+      "id": "IV-QF-CP4-5",
+      "npc": "钱芳",
+      "choicePoint": "CP4-5",
+      "sceneTitle": "钱芳的国庆邀约",
+      "unlockPlaythrough": 3,
+      "surfaceBehavior": "『明天有空吗？想请你喝杯咖啡，请教一下活动策划的事。』",
+      "content": "【钱芳内心】：他应该已经对我有点好感了。这个时候约他出来，他应该不会拒绝。只要他出来了，后面的事就好办了。"
+    },
+    {
+      "id": "IV-QF-CP5-4",
+      "npc": "钱芳",
+      "choicePoint": "CP5-4",
+      "sceneTitle": "钱芳线·节后呼应",
+      "unlockPlaythrough": 3,
+      "surfaceBehavior": "『李哥，我该怎么回答？』",
+      "content": "【钱芳内心】：他现在应该已经离不开我了。这个时候，我可以提出一些『小小的要求』了……"
+    },
+    {
+      "id": "IV-LZ-CP2-4",
+      "npc": "刘总",
+      "choicePoint": "CP2-4",
+      "sceneTitle": "走亲·刘总的压岁钱",
+      "unlockPlaythrough": 3,
+      "surfaceBehavior": "『一帆，叔叔给的压岁钱，拿着！』",
+      "content": "【刘总内心】：给孩子红包，他不会拒绝的。这是人情往来，不是贿赂。等他收了，后面的事就好谈了。"
+    },
+    {
+      "id": "IV-LZ-CP5-5",
+      "npc": "刘总",
+      "choicePoint": "CP5-5",
+      "sceneTitle": "开工前的最后抉择",
+      "unlockPlaythrough": 3,
+      "surfaceBehavior": "『项目的事，还请您多关照！』",
+      "content": "【刘总内心】：他现在应该已经收了我不少东西了。这个时候提出项目的事，他不好意思拒绝。这就是『温水煮青蛙』……"
+    },
+    {
+      "id": "IV-CZZ-CP5-1",
+      "npc": "陈组长",
+      "choicePoint": "CP5-1",
+      "sceneTitle": "约谈通知",
+      "unlockPlaythrough": 3,
+      "surfaceBehavior": "『请明天上午到纪检组，有些情况需了解。』",
+      "content": "【陈组长内心】：李明远的问题我们已经掌握了。现在约谈他，是给他一个主动交代的机会。如果他能坦白，可以从轻处理。如果他继续隐瞒……"
+    },
+    {
+      "id": "IV-CZZ-ENDING",
+      "npc": "陈组长",
+      "choicePoint": "ENDING",
+      "sceneTitle": "结局判定",
+      "unlockPlaythrough": 3,
+      "surfaceBehavior": "『根据你的态度和情节，我们给出相应的处分。』",
+      "content": "【陈组长内心】：他的问题已经很清楚了。根据他的态度和情节，我们给出相应的处分。希望他能吸取教训，以后不要再犯同样的错误。"
+    }
+  ]
+}

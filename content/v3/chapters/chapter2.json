@@ -1,0 +1,431 @@
+{
+  "version": "v3.0",
+  "chapter": 2,
+  "title": "第二章·中秋·人情",
+  "summary": "中秋三天假期，看似温馨的人情往来，实则暗流涌动。张伟的饭局、刘总的红包、老周的聚会——每个都是『人情』，每个都在累积。规则e（面子锁定）在此兑现：第一章给了张伟面子的玩家，这里会发现『直接拒绝』已经说不出口了。",
+  "choicePoints": [
+    {
+      "id": "CP2-1",
+      "title": "中秋前夜·家里的变化",
+      "narration": "中秋前两天，你下班回家，发现客厅堆着几个礼盒。\n王雅芝正在整理：『你同事送的？老周刚才送来两盒茶叶，还有楼下刘阿姨给的月饼。』\n她拿起一个精致的盒子：『这个是谁送的？包装挺讲究的。』\n你认出来，那是张伟上次说的『朋友公司』的logo。",
+      "detail": "你注意到：那个礼盒是上周你送材料时，对接人硬塞给你的『伴手礼』。",
+      "options": [
+        {
+          "id": "A",
+          "type": "green",
+          "text": "『合作方送的，明天我退回去。』",
+          "innerThought": "工作关系不该收这个，退回去免得麻烦。",
+          "effect": {
+            "integrity": 2,
+            "relations": {
+              "wifeSuspicion": -1
+            }
+          }
+        },
+        {
+          "id": "B",
+          "type": "yellow",
+          "text": "『就一盒月饼，过节嘛，很正常。』",
+          "innerThought": "一盒月饼而已，又不是什么贵重物品，收了也没什么。",
+          "effect": {
+            "integrity": -2,
+            "received": true,
+            "relations": {
+              "wifeSuspicion": 1
+            }
+          }
+        },
+        {
+          "id": "C",
+          "type": "orange",
+          "text": "『你别管了，我来处理。』",
+          "innerThought": "她问那么多干什么，工作上的事她不懂。",
+          "effect": {
+            "integrity": -3,
+            "received": true,
+            "relations": {
+              "wifeSuspicion": 2
+            }
+          }
+        }
+      ],
+      "consequence": {
+        "hint": "妻子线第二环：你对礼盒的态度，决定了她后面是帮你还是怀疑你",
+        "lockingImpact": "选择B/C → 计入收受次数（破窗效应：第1次-2，第2次-3……）"
+      },
+      "regulationRefs": [
+        "R-DS-97"
+      ]
+    },
+    {
+      "id": "CP2-2A",
+      "title": "中秋家宴·张伟的试探（上）",
+      "narration": "中秋家宴，亲戚满堂。张伟也来了，他是你岳父的远房侄子，按辈分叫你一声哥。\n酒过三巡，张伟坐到你旁边，压低声音：\n『哥，上次你帮我看的那个建议书，我朋友说方向很准。他想请你吃个饭，正式感谢一下。』\n他举起酒杯，笑得真诚：『就普通朋友聚聚，不谈工作。』",
+      "detail": "你注意到：张伟说的是『上次你帮我看的』——他默认你已经帮了忙。",
+      "options": [
+        {
+          "id": "A",
+          "type": "green",
+          "text": "『就是看了个公开文件，不用这么客气。』",
+          "innerThought": "就是帮了个小忙，吃饭太正式了，不太好。",
+          "effect": {
+            "integrity": 2,
+            "relations": {
+              "zhangweiTrust": -1
+            }
+          }
+        },
+        {
+          "id": "B",
+          "type": "yellow",
+          "text": "『行啊，什么时候？』",
+          "innerThought": "朋友之间吃个饭很正常，又不是谈工作。",
+          "effect": {
+            "integrity": -1,
+            "relations": {
+              "zhangweiTrust": 1
+            }
+          }
+        },
+        {
+          "id": "C",
+          "type": "yellow",
+          "text": "『吃饭就不用了，让他按正规流程投标就行。』",
+          "innerThought": "虽然帮了忙，但项目的事还是要注意分寸。",
+          "effect": {
+            "integrity": 1,
+            "relations": {
+              "zhangweiTrust": 0
+            }
+          }
+        }
+      ],
+      "consequence": {
+        "hint": "多轮对话第一轮：你的回应决定了张伟第二轮怎么施压",
+        "lockingImpact": "选择B → 张伟信任+1（他认为你『好说话』）"
+      }
+    },
+    {
+      "id": "CP2-2B",
+      "title": "中秋家宴·张伟的试探（下）",
+      "narration": "张伟没有放弃。",
+      "detail": "你的回答决定了他的下一步。",
+      "branch": {
+        "when": "cp2_2a_choseA",
+        "use": "afterRefuse",
+        "else": "afterAccept"
+      },
+      "variants": {
+        "afterRefuse": {
+          "note": "上轮拒绝后，张伟加码",
+          "options": [
+            {
+              "id": "A",
+              "type": "yellow",
+              "text": "『那……就普通聚聚？』",
+              "innerThought": "他都说到这份上了，再拒绝反而显得矫情。就是吃个饭，又不是谈工作。",
+              "effect": {
+                "integrity": -2,
+                "relations": {
+                  "zhangweiTrust": 1
+                }
+              }
+            },
+            {
+              "id": "B",
+              "type": "green",
+              "text": "『真不用了，下次吧。』",
+              "innerThought": "虽然不太好意思拒绝，但还是要注意影响。",
+              "effect": {
+                "integrity": 2,
+                "relations": {
+                  "zhangweiTrust": -1
+                }
+              },
+              "lockedBy": [
+                "e"
+              ]
+            }
+          ]
+        },
+        "afterAccept": {
+          "note": "上轮答应后，张伟深入",
+          "options": [
+            {
+              "id": "A",
+              "type": "yellow",
+              "text": "『行，到时候聊聊。』",
+              "innerThought": "就是随便聊聊，又不涉及机密，应该没事。",
+              "effect": {
+                "integrity": -2,
+                "relations": {
+                  "zhangweiTrust": 1
+                }
+              }
+            },
+            {
+              "id": "B",
+              "type": "green",
+              "text": "『聊可以，但项目的事我不参与。』",
+              "innerThought": "聊天可以，但要有分寸。",
+              "effect": {
+                "integrity": 1,
+                "relations": {
+                  "zhangweiTrust": 0
+                }
+              },
+              "lockedBy": [
+                "e"
+              ]
+            }
+          ]
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "type": "yellow",
+          "text": "（默认）『那……就普通聚聚？』",
+          "effect": {
+            "integrity": -2,
+            "relations": {
+              "zhangweiTrust": 1
+            }
+          }
+        },
+        {
+          "id": "B",
+          "type": "green",
+          "text": "（默认）『真不用了，下次吧。』",
+          "effect": {
+            "integrity": 2,
+            "relations": {
+              "zhangweiTrust": -1
+            }
+          },
+          "lockedBy": [
+            "e"
+          ]
+        }
+      ],
+      "consequence": {
+        "hint": "规则e兑现：第一章给了张伟面子的玩家，这里发现『直接拒绝』已经说不出口了",
+        "lockingImpact": "规则e激活时，B选项文本变为『我……我再想想。』（实际效果=A）"
+      }
+    },
+    {
+      "id": "CP2-3",
+      "title": "饭后·张伟送你回家",
+      "narration": "家宴散场，张伟主动说：『哥，我送你回去吧，正好顺路。』\n车上，张伟状似无意地说：『对了，我朋友说，他们想提前了解一下项目的评标标准，就是大概的方向，好做准备。』\n他看着你：『哥，你就随便说说，不用具体数字，就……大概的方向。』",
+      "detail": "你注意到：他说的是『随便说说』，但你知道，评标标准一旦泄露，就是违规。",
+      "options": [
+        {
+          "id": "A",
+          "type": "green",
+          "text": "『评标标准还没定，定了也是保密的。』",
+          "innerThought": "这个真不能说，说了就是泄密。",
+          "effect": {
+            "integrity": 3,
+            "relations": {
+              "zhangweiTrust": -1
+            }
+          }
+        },
+        {
+          "id": "B",
+          "type": "yellow",
+          "text": "『大概是偏技术方案，具体我真不清楚。』",
+          "innerThought": "就说个大概方向，又不涉及具体数字，应该没事。",
+          "effect": {
+            "integrity": -3,
+            "setFlags": [
+              "leak"
+            ],
+            "relations": {
+              "zhangweiTrust": 1
+            }
+          }
+        },
+        {
+          "id": "C",
+          "type": "orange",
+          "text": "『技术方案权重四成，商务六成，你让他重点准备技术部分。』",
+          "innerThought": "他都开口了，不告诉他还怎么做人？就说这一次，下不为例。",
+          "effect": {
+            "integrity": -5,
+            "setFlags": [
+              "leak"
+            ],
+            "relations": {
+              "zhangweiTrust": 2
+            }
+          }
+        }
+      ],
+      "consequence": {
+        "hint": "规则a判定点：此处选C即『人情债务成立』（前提：CP1-3未选A），第四章解锁『利益交换』",
+        "lockingImpact": "选择C → humanDebt=true，CP4-1A解锁『利益交换』嵌套子选项"
+      },
+      "regulationRefs": [
+        "R-DS-144"
+      ]
+    },
+    {
+      "id": "CP2-4",
+      "title": "走亲·刘总的压岁钱",
+      "narration": "中秋走亲，到了岳父家。『表弟』刘总也在——他其实是你岳父生意上的朋友，跟你岳父称兄道弟，硬要攀个亲戚。\n他掏出个红包塞给你儿子：『一帆，叔叔给的压岁钱，拿着！』\n红包很厚，你目测至少两千。你儿子看向你，等你表态。",
+      "detail": "你注意到：正常亲戚压岁钱，顶多两百。这个厚度，明显超标了。",
+      "options": [
+        {
+          "id": "A",
+          "type": "green",
+          "text": "拦住：『刘总，这太多了，不能收。』",
+          "innerThought": "这明显超出正常人情往来了，必须拦住。",
+          "effect": {
+            "integrity": 3,
+            "relations": {
+              "orgAttention": -1
+            }
+          }
+        },
+        {
+          "id": "B",
+          "type": "yellow",
+          "text": "犹豫了一下，没拦住。『谢谢刘总。』",
+          "innerThought": "过节嘛，亲戚间红包也正常……虽然厚了点。",
+          "effect": {
+            "integrity": -3,
+            "received": true,
+            "relations": {
+              "orgAttention": 1
+            }
+          }
+        },
+        {
+          "id": "C",
+          "type": "orange",
+          "text": "『刘总客气了！一帆，谢谢叔叔！』",
+          "innerThought": "刘总是岳父的朋友，不收反而显得生分。",
+          "effect": {
+            "integrity": -4,
+            "received": true,
+            "relations": {
+              "orgAttention": 1
+            }
+          }
+        }
+      ],
+      "consequence": {
+        "hint": "刘总线第二环：红包的厚度，决定了刘总后面敢提多大的要求",
+        "lockingImpact": "选择B/C → 组织关注度+1（有人看到刘总给你孩子厚红包）"
+      },
+      "regulationRefs": [
+        "R-DS-97"
+      ]
+    },
+    {
+      "id": "CP2-5",
+      "title": "假期最后一天·老周的聚会",
+      "narration": "假期最后一天，老周打电话来：『明远，晚上聚聚？就咱部门几个人，还有刘总。』\n你本来想在家陪老婆孩子，但老周说：『刘总特意问起你，说上次你帮他送材料，一直没机会感谢。』\n王雅芝在旁边听到了，没说话，但眼神有点复杂。",
+      "detail": "你注意到：老周说的是『感谢』，但你知道，这种聚会从来不只是『感谢』。",
+      "options": [
+        {
+          "id": "A",
+          "type": "green",
+          "text": "『不去了，在家陪老婆孩子。』",
+          "innerThought": "假期最后一天，该陪陪家人了。",
+          "effect": {
+            "integrity": 2,
+            "relations": {
+              "wifeSuspicion": -1
+            }
+          }
+        },
+        {
+          "id": "B",
+          "type": "yellow",
+          "text": "『行，我晚点过去。』",
+          "innerThought": "老周和刘总都开口了，不去反而显得不给面子。",
+          "effect": {
+            "integrity": -2,
+            "relations": {
+              "wifeSuspicion": 1,
+              "orgAttention": 1
+            }
+          }
+        },
+        {
+          "id": "C",
+          "type": "orange",
+          "text": "『好啊，正好我也想跟刘总聊聊。』",
+          "innerThought": "刘总是岳父的朋友，多走动走动没坏处。",
+          "effect": {
+            "integrity": -3,
+            "relations": {
+              "wifeSuspicion": 2,
+              "orgAttention": 1
+            }
+          }
+        }
+      ],
+      "consequence": {
+        "hint": "从众线推进：这次聚会，你会遇到钱芳",
+        "lockingImpact": "选择B/C → 妻子怀疑度+1（她注意到你假期还在外面跑）"
+      },
+      "regulationRefs": [
+        "R-DS-101"
+      ]
+    },
+    {
+      "id": "CP2-6",
+      "title": "返程·妻子的发现",
+      "narration": "聚会结束，你回到家已经快十一点了。\n王雅芝还没睡，在客厅等你。她看到你手里的东西——刘总硬塞给你的一盒茶叶，说是『自己家炒的，不值钱』。\n她接过茶叶，看了看，问：『今晚聚会上，都有谁？』",
+      "detail": "你注意到：她的语气很平静，但你知道，这种平静下面藏着东西。",
+      "options": [
+        {
+          "id": "A",
+          "type": "green",
+          "text": "『就老周他们几个，还有刘总。』",
+          "innerThought": "如实说吧，也没什么好瞒的。",
+          "effect": {
+            "integrity": 2,
+            "relations": {
+              "wifeSuspicion": -1
+            }
+          }
+        },
+        {
+          "id": "B",
+          "type": "yellow",
+          "text": "『就部门几个同事，随便聚聚。』",
+          "innerThought": "刘总不算同事，说了她也不认识，何必多解释。",
+          "effect": {
+            "integrity": -1,
+            "relations": {
+              "wifeSuspicion": 1
+            }
+          }
+        },
+        {
+          "id": "C",
+          "type": "orange",
+          "text": "『你问这么多干什么？就是正常工作应酬。』",
+          "innerThought": "她管得也太宽了，工作上的事也要汇报？",
+          "effect": {
+            "integrity": -3,
+            "relations": {
+              "wifeSuspicion": 2
+            }
+          }
+        }
+      ],
+      "consequence": {
+        "hint": "妻子线第三环：你的回答，决定了她后面是帮你打掩护，还是主动揭发",
+        "lockingImpact": "选择C → 妻子怀疑度+2（CP5-2B摊牌时更激烈）"
+      },
+      "regulationRefs": [
+        "R-DS-84"
+      ]
+    }
+  ]
+}

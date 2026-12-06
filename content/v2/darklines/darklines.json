@@ -1,0 +1,113 @@
+{
+  "version": "v2",
+  "source": "design/剧本编排框架-v2.md §三（暗线片段详细设计）",
+  "note": "暗线片段共8个，第三人称视角，玩家一周目不可见，二周目解锁。content 以【暗线·场景】开头，展示时灰色滤镜；正文控制在100~150字，末尾括号内为界面浮现的关系值变化提示，非正文台词。condition 为机器可读触发条件（relation 值为运行时 GameState 派生量），conditionText 为人工审核用描述。D8 的 content 为模板，运行时须按玩家实际违规项动态拼装清单。",
+  "darklines": [
+    {
+      "id": "D1",
+      "title": "纪检组收到匿名举报信",
+      "perspective": "organization",
+      "scene": "纪检组办公室",
+      "chapter": 1,
+      "displayTiming": "第1章结束后展示",
+      "unlockPlaythrough": 2,
+      "conditionText": "收受次数≥2",
+      "condition": { "key": "receivedCount", "op": ">=", "value": 2 },
+      "content": "【暗线·纪检组办公室】\n\n陈组长拆开一封没有署名的举报信：『移动公司李明远，节前多次收受管理服务对象礼品……』\n\n他把信归进节前信访件：『中秋节前，这种举报很多。先登记在册，节后重点关注。』\n\n登记簿上，『李明远』三个字下面，被划了一道横线。\n\n（屏幕上显示：组织关注度 +1）",
+      "effect": { "relationKey": "orgAttention", "delta": 1 }
+    },
+    {
+      "id": "D2",
+      "title": "同事向纪检反映",
+      "perspective": "organization",
+      "scene": "纪检组办公室",
+      "chapter": 2,
+      "displayTiming": "第2章结束后展示",
+      "unlockPlaythrough": 2,
+      "conditionText": "组织关注度≥2",
+      "condition": { "key": "orgAttention", "op": ">=", "value": 2 },
+      "content": "【暗线·纪检组办公室】\n\n一位同事敲门进来，坐下前先看了一眼走廊：『陈组长，反映个情况。最近李经理跟一些老板走得很近，中秋期间经常出入高档场所……』\n\n陈组长记录完点点头：『我们知道了。你先回去，注意保密。』\n\n门关上后，他在李明远的名字后面，添了第二笔。\n\n（屏幕上显示：组织关注度 +1）",
+      "effect": { "relationKey": "orgAttention", "delta": 1 }
+    },
+    {
+      "id": "D3",
+      "title": "妻子偷偷查看手机",
+      "perspective": "wife",
+      "scene": "李明远家中",
+      "chapter": 2,
+      "displayTiming": "第2章结束后展示",
+      "unlockPlaythrough": 2,
+      "conditionText": "妻子怀疑度≥2",
+      "condition": { "key": "wifeSuspicion", "op": ">=", "value": 2 },
+      "content": "【暗线·李明远家中】\n\n深夜，李明远熟睡。王雅芝轻轻拿起他的手机，翻看微信。\n\n张伟的消息置顶着：『明远，项目的事拜托了。』往下翻，『钱芳』发来：『李哥，今晚聊得开心😊』\n\n她的手在抖，眼泪在眼眶里打转，终究没落下来。手机放回原位，她背过身去，一夜没合眼。\n\n（屏幕上显示：妻子怀疑度 +1）",
+      "effect": { "relationKey": "wifeSuspicion", "delta": 1 },
+      "dynamicNote": "若钱芳线未触发（qianfangTriggered=false），钱芳消息段落不展示，替换为红包转账记录。"
+    },
+    {
+      "id": "D4",
+      "title": "钱芳向闺蜜透露",
+      "perspective": "qianfang",
+      "scene": "咖啡厅",
+      "chapter": 3,
+      "displayTiming": "第3章结束后展示",
+      "unlockPlaythrough": 2,
+      "conditionText": "钱芳纠缠度≥1（钱芳线已触发）",
+      "condition": { "key": "qianfangEntanglement", "op": ">=", "value": 1 },
+      "content": "【暗线·咖啡厅】\n\n钱芳搅着拿铁，语气随意：『最近认识了一个移动公司的领导，管项目的。人挺老实，就是有点谨慎。』\n\n闺蜜抬头：『有妇之夫吧？你可别玩火。』\n\n『谨慎才说明有顾虑，有顾虑才说明在乎。』钱芳笑了笑，『放心，我有分寸。这种事急不得，我有的是耐心。』\n\n（屏幕上显示：钱芳纠缠度 +1）",
+      "effect": { "relationKey": "qianfangEntanglement", "delta": 1 }
+    },
+    {
+      "id": "D5",
+      "title": "纪检组重点关注名单",
+      "perspective": "organization",
+      "scene": "纪检组会议室",
+      "chapter": 3,
+      "displayTiming": "第3章结束后展示",
+      "unlockPlaythrough": 2,
+      "conditionText": "组织关注度≥3",
+      "condition": { "key": "orgAttention", "op": ">=", "value": 3 },
+      "content": "【暗线·纪检组会议室】\n\n节前最后一次例会，陈组长用激光笔点了点投影上的名单：\n\n『移动公司李明远。节前有匿名举报，节中有群众反映：多次收受礼品礼金，与管理服务对象接触频繁。国庆是风险高发期，也是取证窗口期，各组留意线索，节后逐一约谈。』\n\n名单上，李明远的名字被标成了红色。\n\n（屏幕上显示：组织关注度 +1）",
+      "effect": { "relationKey": "orgAttention", "delta": 1 }
+    },
+    {
+      "id": "D6",
+      "title": "酒驾执法记录",
+      "perspective": "lawEnforcement",
+      "scene": "交警执法记录仪",
+      "chapter": 4,
+      "displayTiming": "第4章结束后展示（如触发）",
+      "unlockPlaythrough": 2,
+      "conditionText": "酒驾标志已置位（drunkDriving=true）",
+      "condition": { "key": "drunkDriving", "op": "==", "value": true },
+      "content": "【暗线·交警执法记录仪】\n\n时间：10月3日 01:12\n地点：XX路段夜查卡点\n\n执法记录仪红灯闪烁。交警举起检测仪：『请吹气。』\n\n屏幕跳出数字：128mg/100ml。\n\n『你涉嫌醉酒驾驶机动车，请跟我们回去接受调查。』\n\n镜头里，李明远扶着车门，脸色在警灯里一阵明一阵暗。\n\n（屏幕上显示：酒驾标志已置位，结局锁定E6）",
+      "effect": { "relationKey": null, "delta": 0, "locksEnding": "E6" }
+    },
+    {
+      "id": "D7",
+      "title": "张伟向朋友炫耀",
+      "perspective": "zhangwei",
+      "scene": "酒局",
+      "chapter": 4,
+      "displayTiming": "第4章结束后展示",
+      "unlockPlaythrough": 2,
+      "conditionText": "张伟信任值≥3",
+      "condition": { "key": "zhangweiTrust", "op": ">=", "value": 3 },
+      "content": "【暗线·酒局】\n\n张伟跟朋友推杯换盏，聊起李明远：『明远？他已经上道了。一开始也端着，我就寄点不值钱的特产——他好面子，不好意思拒绝。现在我让他办点事，他还好意思拒绝吗？』\n\n朋友：『你不怕他反水？』\n\n张伟晃着酒杯笑了：『他敢吗？收了我那么多东西，他早就回不去了。这叫放长线钓大鱼。』\n\n（屏幕上显示：张伟信任值 +1）",
+      "effect": { "relationKey": "zhangweiTrust", "delta": 1 }
+    },
+    {
+      "id": "D8",
+      "title": "纪检组汇总证据链",
+      "perspective": "organization",
+      "scene": "纪检组会议室",
+      "chapter": 5,
+      "displayTiming": "第5章结局判定前展示",
+      "unlockPlaythrough": 2,
+      "conditionText": "结局判定前（恒触发，内容随玩家实际违规项动态生成）",
+      "condition": { "key": "beforeEndingJudge", "op": "==", "value": true },
+      "content": "【暗线·纪检组会议室】\n\n深夜，陈组长把最后一份材料归进卷宗，逐页核对：\n\n『李明远。收受礼品礼金{N}次；{泄露项目评标信息}；{参与带彩头的牌局}；{醉酒驾驶}；{与管理服务对象不正当交往}；{审查期间串供、隐瞒事实}。』\n\n他合上卷宗：『证据链完整。根据态度和情节，提出处理建议，报请审议。』\n\n窗外天快亮了。这一页翻过去，就是结论。\n\n（屏幕上显示：结局判定中……）",
+      "effect": { "relationKey": null, "delta": 0 },
+      "dynamicNote": "{N}=receivedCount 实际值；花括号内各违规项仅当对应标志位（leak/gambling/drunkDriving/lifeStyle/defyInspect·collusion）置位时出现；全部未置位时替换为『存在苗头性、倾向性问题，建议谈话提醒』。"
+    }
+  ]
+}

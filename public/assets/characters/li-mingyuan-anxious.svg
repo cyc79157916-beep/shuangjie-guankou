@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200">
+  <!-- 背景 -->
+  <circle cx="100" cy="100" r="95" fill="#4A6FA5" opacity="0.2"/>
+  
+  <!-- 头部轮廓 -->
+  <ellipse cx="100" cy="90" rx="55" ry="65" fill="#E8C4A0"/>
+  
+  <!-- 头发 -->
+  <path d="M 45 70 Q 50 30 100 25 Q 150 30 155 70 L 155 85 Q 150 60 100 55 Q 50 60 45 85 Z" fill="#2C3E50"/>
+  
+  <!-- 眉毛（紧锁） -->
+  <path d="M 58 72 Q 75 65 92 75" stroke="#2C3E50" stroke-width="4" fill="none"/>
+  <path d="M 108 75 Q 125 65 142 72" stroke="#2C3E50" stroke-width="4" fill="none"/>
+  
+  <!-- 眼睛（焦虑-睁大） -->
+  <ellipse cx="75" cy="88" rx="14" ry="10" fill="#FFF"/>
+  <circle cx="75" cy="90" r="6" fill="#2C3E50"/>
+  <circle cx="77" cy="87" r="2" fill="#FFF"/>
+  
+  <ellipse cx="125" cy="88" rx="14" ry="10" fill="#FFF"/>
+  <circle cx="125" cy="90" r="6" fill="#2C3E50"/>
+  <circle cx="127" cy="87" r="2" fill="#FFF"/>
+  
+  <!-- 眼袋（疲惫） -->
+  <path d="M 65 100 Q 75 105 85 100" stroke="#D4A574" stroke-width="2" fill="none" opacity="0.6"/>
+  <path d="M 115 100 Q 125 105 135 100" stroke="#D4A574" stroke-width="2" fill="none" opacity="0.6"/>
+  
+  <!-- 鼻子 -->
+  <path d="M 100 95 L 95 115 L 105 115 Z" fill="#D4A574"/>
+  
+  <!-- 嘴巴（焦虑-紧绷） -->
+  <path d="M 85 132 Q 100 128 115 132" stroke="#8B6914" stroke-width="3" fill="none"/>
+  
+  <!-- 耳朵 -->
+  <ellipse cx="45" cy="95" rx="10" ry="15" fill="#E8C4A0"/>
+  <ellipse cx="155" cy="95" rx="10" ry="15" fill="#E8C4A0"/>
+  
+  <!-- 汗珠（焦虑标志） -->
+  <circle cx="50" cy="75" r="5" fill="#87CEEB" opacity="0.7"/>
+  <circle cx="45" cy="88" r="4" fill="#87CEEB" opacity="0.6"/>
+  <circle cx="150" cy="72" r="5" fill="#87CEEB" opacity="0.7"/>
+  <circle cx="155" cy="85" r="4" fill="#87CEEB" opacity="0.6"/>
+  
+  <!-- 衣领（微乱） -->
+  <path d="M 70 155 L 100 175 L 130 155 L 130 200 L 70 200 Z" fill="#4A6FA5"/>
+  <path d="M 80 158 L 100 172 L 120 158" stroke="#2C3E50" stroke-width="2" fill="none"/>
+</svg>

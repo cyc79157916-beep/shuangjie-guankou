@@ -1,0 +1,252 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1920" height="1080" viewBox="0 0 1920 1080">
+  <title>中秋家宴</title>
+  <desc>暖色调扁平插画：满月、灯笼、圆桌与月饼</desc>
+
+  <defs>
+    <!-- 背景渐变 -->
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#7E263A"/>
+      <stop offset="55%" stop-color="#A63D3D"/>
+      <stop offset="100%" stop-color="#D26A42"/>
+    </linearGradient>
+
+    <!-- 满月渐变 -->
+    <radialGradient id="moon" cx="40%" cy="35%" r="65%">
+      <stop offset="0%" stop-color="#FFF8C9"/>
+      <stop offset="72%" stop-color="#FFD778"/>
+      <stop offset="100%" stop-color="#F3AD4D"/>
+    </radialGradient>
+
+    <!-- 桌面渐变 -->
+    <linearGradient id="tableTop" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#E77449"/>
+      <stop offset="100%" stop-color="#B83E32"/>
+    </linearGradient>
+
+    <!-- 灯笼渐变 -->
+    <linearGradient id="lantern" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#C82F2B"/>
+      <stop offset="50%" stop-color="#FF6844"/>
+      <stop offset="100%" stop-color="#C82F2B"/>
+    </linearGradient>
+
+    <filter id="softGlow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="18"/>
+    </filter>
+
+    <filter id="shadow" x="-30%" y="-30%" width="160%" height="180%">
+      <feDropShadow dx="0" dy="14" stdDeviation="12"
+                    flood-color="#61232B" flood-opacity=".35"/>
+    </filter>
+
+    <!-- 月饼纹样 -->
+    <g id="mooncake">
+      <circle r="67" fill="#B85B27"/>
+      <circle r="58" fill="#E99B45"/>
+      <circle r="47" fill="none" stroke="#B9642E" stroke-width="4"/>
+      <path d="M0-43
+               C8-31 20-29 30-30
+               C29-19 31-8 43 0
+               C31 8 29 19 30 30
+               C19 29 8 31 0 43
+               C-8 31-19 29-30 30
+               C-29 19-31 8-43 0
+               C-31-8-29-19-30-30
+               C-19-29-8-31 0-43Z"
+            fill="none" stroke="#C67331" stroke-width="4"/>
+      <circle r="22" fill="#D98437"/>
+    </g>
+
+    <!-- 云纹 -->
+    <g id="cloud" fill="#F9C276" opacity=".28">
+      <circle cx="0" cy="0" r="28"/>
+      <circle cx="34" cy="-15" r="38"/>
+      <circle cx="77" cy="0" r="30"/>
+      <rect x="0" y="0" width="78" height="26" rx="13"/>
+    </g>
+  </defs>
+
+  <!-- 背景 -->
+  <rect width="1920" height="1080" fill="url(#bg)"/>
+
+  <!-- 暖色光晕 -->
+  <circle cx="960" cy="240" r="245" fill="#FFC866" opacity=".18" filter="url(#softGlow)"/>
+
+  <!-- 满月 -->
+  <circle cx="960" cy="245" r="184" fill="url(#moon)"/>
+  <circle cx="905" cy="190" r="30" fill="#E9B459" opacity=".25"/>
+  <circle cx="1017" cy="158" r="22" fill="#E9B459" opacity=".22"/>
+  <ellipse cx="1035" cy="286" rx="43" ry="25" fill="#E9B459" opacity=".22"/>
+  <ellipse cx="885" cy="304" rx="28" ry="18" fill="#E9B459" opacity=".18"/>
+
+  <!-- 月前剪影 -->
+  <path d="M925 330
+           C940 290 945 250 948 204
+           C963 235 967 265 966 300
+           C982 275 994 258 1011 244
+           C1001 274 989 302 971 330Z"
+        fill="#9B3B38" opacity=".28"/>
+
+  <!-- 背景云朵 -->
+  <use href="#cloud" x="290" y="300" transform="scale(1.5)"/>
+  <use href="#cloud" x="1210" y="340" transform="scale(1.8)"/>
+  <use href="#cloud" x="1470" y="210" transform="scale(.9)"/>
+  <path d="M0 465 C260 410 420 490 640 448
+           S1040 420 1260 458 S1660 505 1920 430
+           V650 H0Z"
+        fill="#8C2E39" opacity=".42"/>
+
+  <!-- 星点 -->
+  <g fill="#FFD98A">
+    <circle cx="240" cy="155" r="5"/>
+    <circle cx="365" cy="230" r="3"/>
+    <circle cx="535" cy="135" r="4"/>
+    <circle cx="1325" cy="150" r="4"/>
+    <circle cx="1480" cy="280" r="3"/>
+    <circle cx="1700" cy="175" r="5"/>
+    <path d="M640 240 l6 14 14 6-14 6-6 14-6-14-14-6 14-6Z"/>
+    <path d="M1260 250 l5 11 11 5-11 5-5 11-5-11-11-5 11-5Z"/>
+  </g>
+
+  <!-- 左灯笼 -->
+  <g transform="translate(245 0)" filter="url(#shadow)">
+    <path d="M0 0V95" stroke="#692632" stroke-width="9"/>
+    <path d="M-56 98H56" stroke="#F1A14A" stroke-width="14" stroke-linecap="round"/>
+    <path d="M-78 125
+             Q-104 230-68 326
+             Q0 372 68 326
+             Q104 230 78 125
+             Q0 84-78 125Z"
+          fill="url(#lantern)"/>
+    <ellipse cx="0" cy="125" rx="79" ry="25" fill="#FF9355"/>
+    <ellipse cx="0" cy="326" rx="68" ry="21" fill="#B7242B"/>
+    <path d="M-35 116 Q-51 225-30 334
+             M0 105 V345
+             M35 116 Q51 225 30 334"
+          fill="none" stroke="#FFB05E" stroke-width="8" opacity=".72"/>
+    <rect x="-55" y="327" width="110" height="18" rx="8" fill="#F2A448"/>
+    <path d="M0 345V406 M-28 345L-18 405 M28 345L18 405"
+          stroke="#F0A343" stroke-width="8" stroke-linecap="round"/>
+    <circle cy="414" r="12" fill="#FFD16D"/>
+  </g>
+
+  <!-- 右灯笼 -->
+  <g transform="translate(1675 -10)" filter="url(#shadow)">
+    <path d="M0 0V105" stroke="#692632" stroke-width="9"/>
+    <path d="M-56 108H56" stroke="#F1A14A" stroke-width="14" stroke-linecap="round"/>
+    <path d="M-78 135
+             Q-104 240-68 336
+             Q0 382 68 336
+             Q104 240 78 135
+             Q0 94-78 135Z"
+          fill="url(#lantern)"/>
+    <ellipse cx="0" cy="135" rx="79" ry="25" fill="#FF9355"/>
+    <ellipse cx="0" cy="336" rx="68" ry="21" fill="#B7242B"/>
+    <path d="M-35 126 Q-51 235-30 344
+             M0 115V355
+             M35 126 Q51 235 30 344"
+          fill="none" stroke="#FFB05E" stroke-width="8" opacity=".72"/>
+    <rect x="-55" y="337" width="110" height="18" rx="8" fill="#F2A448"/>
+    <path d="M0 355V416 M-28 355L-18 415 M28 355L18 415"
+          stroke="#F0A343" stroke-width="8" stroke-linecap="round"/>
+    <circle cy="424" r="12" fill="#FFD16D"/>
+  </g>
+
+  <!-- 地面 -->
+  <path d="M0 720 Q480 650 960 705 T1920 720V1080H0Z" fill="#6F2732" opacity=".55"/>
+
+  <!-- 圆桌阴影 -->
+  <ellipse cx="960" cy="985" rx="610" ry="78" fill="#57232B" opacity=".45"/>
+
+  <!-- 桌腿 -->
+  <path d="M785 800H1135L1210 1050H710Z" fill="#8E302D"/>
+  <path d="M850 805H1070L1110 1050H810Z" fill="#A63B31"/>
+
+  <!-- 圆桌 -->
+  <g filter="url(#shadow)">
+    <ellipse cx="960" cy="730" rx="650" ry="205" fill="#8D302F"/>
+    <path d="M310 730
+             C310 850 600 950 960 950
+             C1320 950 1610 850 1610 730
+             V835
+             C1610 965 1320 1060 960 1060
+             C600 1060 310 965 310 835Z"
+          fill="#A93B34"/>
+    <ellipse cx="960" cy="708" rx="650" ry="205" fill="url(#tableTop)"/>
+    <ellipse cx="960" cy="690" rx="585" ry="165" fill="#F28A52"/>
+    <ellipse cx="960" cy="690" rx="530" ry="140"
+             fill="#D9543D" opacity=".55"/>
+  </g>
+
+  <!-- 中央餐盘 -->
+  <ellipse cx="960" cy="697" rx="250" ry="94" fill="#9F3732" opacity=".3"/>
+  <ellipse cx="960" cy="678" rx="235" ry="88" fill="#FFE0A0"/>
+  <ellipse cx="960" cy="678" rx="207" ry="72" fill="#F8C66E"/>
+
+  <!-- 月饼 -->
+  <g filter="url(#shadow)">
+    <g transform="translate(870 663) scale(.92)">
+      <use href="#mooncake"/>
+    </g>
+    <g transform="translate(960 628) scale(1.02)">
+      <use href="#mooncake"/>
+    </g>
+    <g transform="translate(1055 671) scale(.94)">
+      <use href="#mooncake"/>
+    </g>
+    <g transform="translate(950 717) scale(.88)">
+      <use href="#mooncake"/>
+    </g>
+  </g>
+
+  <!-- 左侧茶具 -->
+  <g transform="translate(525 720)">
+    <ellipse cx="0" cy="66" rx="118" ry="35" fill="#802D2E" opacity=".35"/>
+    <ellipse cx="0" cy="52" rx="100" ry="27" fill="#FFD89B"/>
+    <path d="M-51 6
+             Q-57 66 0 75
+             Q57 66 51 6Z"
+          fill="#F7B75D"/>
+    <ellipse cy="7" rx="51" ry="17" fill="#FFE2A4"/>
+    <ellipse cy="8" rx="37" ry="10" fill="#AA5431"/>
+    <path d="M48 23 Q101 18 89 56 Q81 75 55 62"
+          fill="none" stroke="#F7B75D" stroke-width="15" stroke-linecap="round"/>
+    <path d="M-24-12 Q0-40 24-12" fill="#F7B75D"/>
+    <circle cy="-15" r="9" fill="#B54B31"/>
+  </g>
+
+  <!-- 右侧水果盘 -->
+  <g transform="translate(1370 720)">
+    <ellipse cx="0" cy="70" rx="142" ry="38" fill="#802D2E" opacity=".35"/>
+    <path d="M-130 34 Q-100 103 0 105 Q100 103 130 34Z" fill="#FFD892"/>
+    <ellipse cy="32" rx="130" ry="37" fill="#FFF0B9"/>
+    <circle cx="-64" cy="11" r="43" fill="#F2A33F"/>
+    <circle cx="0" cy="0" r="48" fill="#E9683E"/>
+    <circle cx="67" cy="15" r="42" fill="#F0B33F"/>
+    <path d="M-5-41 Q18-80 47-74 Q27-43-5-41Z" fill="#5E813D"/>
+    <path d="M8-42 Q5-63-6-74" fill="none" stroke="#5D6738" stroke-width="8"/>
+  </g>
+
+  <!-- 筷子与小碟 -->
+  <g>
+    <ellipse cx="725" cy="825" rx="91" ry="30" fill="#8D302E" opacity=".28"/>
+    <ellipse cx="725" cy="816" rx="78" ry="24" fill="#FFE3A6"/>
+    <circle cx="725" cy="812" r="13" fill="#B84332"/>
+
+    <path d="M1190 800L1435 855" stroke="#FFD078" stroke-width="11" stroke-linecap="round"/>
+    <path d="M1184 818L1429 873" stroke="#EFA64F" stroke-width="11" stroke-linecap="round"/>
+  </g>
+
+  <!-- 前景桌布纹样 -->
+  <g fill="none" stroke="#E66549" stroke-width="8" opacity=".55">
+    <path d="M540 945 Q590 900 640 945 T740 945"/>
+    <path d="M1180 945 Q1230 900 1280 945 T1380 945"/>
+  </g>
+
+  <!-- 标题 -->
+  <g transform="translate(960 460)">
+    <path d="M-210 27H210" stroke="#F7C76B" stroke-width="4" opacity=".8"/>
+    <circle cx="-230" cy="27" r="6" fill="#F7C76B"/>
+    <circle cx="230" cy="27" r="6" fill="#F7C76B"/>
+  </g>
+</svg>

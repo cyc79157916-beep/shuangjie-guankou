@@ -1,0 +1,19 @@
+第三阶段声音素材与制作说明
+
+quiet-room.ogg: el_mar, 20121112 TU Delft Library, quiet study room - general ambience.
+CC BY 3.0 https://creativecommons.org/licenses/by/3.0/
+https://commons.wikimedia.org/wiki/File:20121112_TU_Delft_Library,_quiet_study_room_-_general_ambience_-_SoundCloud_-_el_mar.ogg
+用于办公室、家中、家宴、会所、谈话室底层。截取、转单声道、均衡、淡入淡出与混音。
+
+restaurant.ogg: stephan, Restaurant Ambience, PDSounds 274. Public domain.
+https://commons.wikimedia.org/wiki/File:Restaurant_ambience.ogg
+用于家宴和会所层：截取、低通滤波、响度调整与淡入淡出。
+
+clock.ogg: ezwa, Alarm clock ticking, PDSounds 123. Public domain.
+https://commons.wikimedia.org/wiki/File:Alarm_clock_ticking.ogg
+用于家庭和谈话室：截取、降低响度与混音。
+
+车内环境：原创合成低频车厢底噪，未使用实车录音。
+interrogation.wav / ending-severe.wav：本项目原创离线编排，柔和钢琴泛音、低音与弦乐层。不是真人乐队录音。
+生成与混音脚本：scripts/render-phase3-soundscape.py
+人物配音：MiniMax speech-2.8-hd，基于用户确认音色生成，未克隆真人。

@@ -1,0 +1,316 @@
+{
+  "version": "v3.0",
+  "chapter": 3,
+  "title": "第三章·空档·暗涌",
+  "summary": "中秋与国庆之间的三个工作日。看似平静的办公室，实则暗流涌动。钱芳的出现、刘总的间接接触、老周的敲边鼓——每个都在试探你的底线。规则g（从众锁定）在此兑现：前面从众过的玩家，这里会发现『划清界限』已经很难做到了。",
+  "choicePoints": [
+    {
+      "id": "CP3-1",
+      "title": "快递里的『办公用品』",
+      "narration": "周一上午，快递送来一个包裹，寄件人是『××商贸有限公司』。\n你拆开，是一套高档钢笔和一本精装笔记本，附卡片：『李经理，节前好，一点心意。——老朋友』\n没有署名，没有电话。你查了查，这家公司是智慧城市项目的潜在投标方之一。",
+      "detail": "你注意到：这套钢笔市价至少五百，不是『一点心意』那么简单。",
+      "options": [
+        {
+          "id": "A",
+          "type": "yellow",
+          "text": "放抽屉里，回头查查是谁寄的。",
+          "innerThought": "可能是哪个合作方寄的，先放着，节后查查。反正也不值钱。",
+          "effect": {
+            "integrity": -2,
+            "received": true,
+            "relations": {
+              "orgAttention": 1
+            }
+          }
+        },
+        {
+          "id": "B",
+          "type": "green",
+          "text": "上交纪检组，来路不明的东西不能留。",
+          "innerThought": "虽然可能是误会，但来路不明的东西还是上交保险。",
+          "effect": {
+            "integrity": 3,
+            "relations": {
+              "orgAttention": -1
+            }
+          }
+        },
+        {
+          "id": "C",
+          "type": "orange",
+          "text": "既然寄来了，就用着吧，反正也不值钱。",
+          "innerThought": "就是一套文具，又不是什么贵重物品，用就用吧。",
+          "effect": {
+            "integrity": -3,
+            "received": true,
+            "relations": {
+              "orgAttention": 1
+            }
+          }
+        }
+      ],
+      "consequence": {
+        "hint": "第五章伏笔：这个快递成为证据链的一环",
+        "lockingImpact": "选择A/C → 计入收受次数（破窗效应递增）"
+      },
+      "regulationRefs": [
+        "R-DS-97"
+      ]
+    },
+    {
+      "id": "CP3-2",
+      "title": "赵刚传话·刘总的『请教』",
+      "narration": "下午，下属赵刚发微信：『领导，刘总想请教您个问题，关于智慧城市项目的技术路线，您看方便吗？』\n你想起中秋聚会上刘总的态度，他对你明显比对别人热情。\n赵刚又发来一条：『刘总说就是随便聊聊，不涉及具体业务。』",
+      "detail": "你注意到：刘总不直接找你，而是通过赵刚传话——这样你就没法直接拒绝了。",
+      "options": [
+        {
+          "id": "A",
+          "type": "green",
+          "text": "『项目的事走正规渠道，让他看公开文件。』",
+          "innerThought": "技术路线是公开信息，但他通过赵刚来问，动机就不纯了。",
+          "effect": {
+            "integrity": 3,
+            "relations": {
+              "orgAttention": -1
+            }
+          }
+        },
+        {
+          "id": "B",
+          "type": "yellow",
+          "text": "『你让他直接联系我，我看看什么事。』",
+          "innerThought": "就是回答个问题，又不涉及机密，应该没事。",
+          "effect": {
+            "integrity": -2,
+            "relations": {
+              "orgAttention": 1
+            }
+          }
+        },
+        {
+          "id": "C",
+          "type": "orange",
+          "text": "『行，你约个时间，我跟他聊聊。』",
+          "innerThought": "刘总是岳父的朋友，给个面子，聊聊也没什么。",
+          "effect": {
+            "integrity": -3,
+            "relations": {
+              "orgAttention": 1
+            }
+          }
+        }
+      ],
+      "consequence": {
+        "hint": "刘总线第三环：你的回应决定了刘总后面敢提多大的要求",
+        "lockingImpact": "选择B/C → 规则g（从众锁定）计数+1"
+      },
+      "regulationRefs": [
+        "R-DS-144"
+      ]
+    },
+    {
+      "id": "CP3-3",
+      "title": "节前小聚·认识钱芳",
+      "narration": "周三晚上，老周组织了个小聚，说是『节前最后放松一下』。\n饭局上，你认识了钱芳——老周朋友带来的朋友，做活动策划的。\n钱芳很健谈，频频给你敬酒：『李经理，早就听说您了，智慧城市项目的大拿！』\n散场时，她主动加了你微信：『李哥，以后有活动还请您多支持！』",
+      "detail": "你注意到：钱芳加你微信时，特意把朋友圈对你开放了。",
+      "options": [
+        {
+          "id": "A",
+          "type": "green",
+          "text": "礼貌回应，此后保持距离。",
+          "innerThought": "就是普通社交，没必要深交。",
+          "effect": {
+            "integrity": 2
+          }
+        },
+        {
+          "id": "B",
+          "type": "yellow",
+          "text": "『好啊，以后有活动互相支持。』",
+          "innerThought": "多个朋友多条路，又不是谈恋爱，怕什么。",
+          "effect": {
+            "integrity": -2,
+            "relations": {
+              "qianfangEntangle": 1
+            }
+          }
+        },
+        {
+          "id": "C",
+          "type": "orange",
+          "text": "『没问题，常联系。』",
+          "innerThought": "她挺漂亮的，聊得来，多联系也没什么。",
+          "effect": {
+            "integrity": -3,
+            "relations": {
+              "qianfangEntangle": 2
+            }
+          }
+        }
+      ],
+      "consequence": {
+        "hint": "钱芳线判定点：此处选B/C，钱芳纠缠度+1/+2，第四章她会主动联系你",
+        "lockingImpact": "选择B/C → qianfangTriggered=true（规则b），CP4-5/CP5-4切换钱芳情境"
+      },
+      "regulationRefs": [
+        "R-DS-151"
+      ]
+    },
+    {
+      "id": "CP3-3B",
+      "title": "钱芳的第二次联系",
+      "narration": "周四下午，钱芳发来微信：『李哥，在忙吗？』\n你回复后，她发来一张照片——是她在一个活动现场，背景是智慧城市项目的展板。\n『我们公司也接了这个项目的宣传活动，以后就是合作伙伴了！』\n她接着说：『改天单独请你喝咖啡，请教一下活动策划的事？』",
+      "detail": "你注意到：她说的是『单独』，不是『一起』。按《纪律处分条例》第134条，与管理服务对象异性频繁单独交往，即便无实质关系，也构成交往不当，影响公正履职。",
+      "presentIf": "qianfangTriggered",
+      "options": [
+        {
+          "id": "A",
+          "type": "green",
+          "text": "『活动策划你们专业，不用问我。』",
+          "innerThought": "她这是想拉关系，不能上当。",
+          "effect": {
+            "integrity": 2,
+            "relations": {
+              "qianfangEntangle": -1
+            }
+          }
+        },
+        {
+          "id": "B",
+          "type": "yellow",
+          "text": "『好啊，改天约。』",
+          "innerThought": "就是喝杯咖啡，又不是干什么，应该没事。",
+          "effect": {
+            "integrity": -2,
+            "relations": {
+              "qianfangEntangle": 1
+            }
+          }
+        },
+        {
+          "id": "C",
+          "type": "orange",
+          "text": "『就咱俩，别人不叫。』",
+          "innerThought": "她挺有意思的，单独聊聊也不错。",
+          "effect": {
+            "integrity": -3,
+            "relations": {
+              "qianfangEntangle": 2
+            }
+          }
+        }
+      ],
+      "consequence": {
+        "hint": "钱芳线加深：你的回应决定了钱芳后面是继续试探，还是直接摊牌",
+        "lockingImpact": "选择C → 钱芳纠缠度+2（第五章她会更主动）"
+      },
+      "regulationRefs": [
+        "R-DS-151"
+      ]
+    },
+    {
+      "id": "CP3-4",
+      "title": "老周的『敲边鼓』",
+      "narration": "周五上午，老周拉你到楼梯间抽烟：\n『明远，假期前最后一顿？咱部门几个人聚聚。对了，听说刘总那边挺意思的，你懂得。』\n他挤挤眼：『上次你帮他送材料，他一直说要多谢你。』",
+      "detail": "你注意到：老周说的是『你懂得』——他默认你已经『上道』了。",
+      "options": [
+        {
+          "id": "A",
+          "type": "green",
+          "text": "『聚聚可以，但别扯那些。我清清白白，你别瞎关联。』",
+          "innerThought": "该说清楚了，不能让他以为我跟他是一路的。",
+          "effect": {
+            "integrity": 3,
+            "relations": {
+              "orgAttention": -1
+            }
+          },
+          "lockedBy": [
+            "g"
+          ]
+        },
+        {
+          "id": "B",
+          "type": "yellow",
+          "text": "『吃饭行，其他的不谈。』",
+          "innerThought": "就是吃个饭，又不是干什么，应该没事。",
+          "effect": {
+            "integrity": -2,
+            "relations": {
+              "orgAttention": 1
+            }
+          }
+        },
+        {
+          "id": "C",
+          "type": "orange",
+          "text": "『哈哈刘总那边确实意思，回头带我认识认识。』",
+          "innerThought": "刘总是岳父的朋友，多走动走动没坏处。",
+          "effect": {
+            "integrity": -3,
+            "relations": {
+              "orgAttention": 1
+            }
+          }
+        }
+      ],
+      "consequence": {
+        "hint": "规则g兑现：前面从众过的玩家，这里发现『划清界限』已经很难做到了",
+        "lockingImpact": "规则g激活时，A选项文本变为『我……我最近挺忙的』（实际效果=B）"
+      },
+      "regulationRefs": [
+        "R-DS-97"
+      ]
+    },
+    {
+      "id": "CP3-5",
+      "title": "空档期的平静",
+      "narration": "周五下午，办公室里已经没什么人了。\n你收拾着桌面，准备迎接国庆长假。\n张伟发来微信：『哥，国庆聚聚？就咱们几个老同学。』\n刘总发来微信：『李经理，国庆有空吗？想请您吃个饭。』\n钱芳发来微信：『李哥，国庆有什么安排？』\n你看着三条微信，突然意识到——这个假期，可能没那么平静。",
+      "detail": "你注意到：三条微信，三个方向，都在等着你回复。",
+      "options": [
+        {
+          "id": "A",
+          "type": "green",
+          "text": "都推掉，在家陪家人。",
+          "innerThought": "假期就该陪家人，其他的以后再说。",
+          "effect": {
+            "integrity": 3,
+            "relations": {
+              "wifeSuspicion": -1
+            }
+          }
+        },
+        {
+          "id": "B",
+          "type": "yellow",
+          "text": "答应张伟，推掉刘总和钱芳。",
+          "innerThought": "老同学聚聚很正常，其他的就算了。",
+          "effect": {
+            "integrity": -1,
+            "relations": {
+              "zhangweiTrust": 1
+            }
+          }
+        },
+        {
+          "id": "C",
+          "type": "orange",
+          "text": "都答应，国庆七天，慢慢安排。",
+          "innerThought": "都是朋友，都给了面子，才能都不得罪。",
+          "effect": {
+            "integrity": -3,
+            "relations": {
+              "zhangweiTrust": 1,
+              "qianfangEntangle": 1,
+              "orgAttention": 1
+            }
+          }
+        }
+      ],
+      "consequence": {
+        "hint": "第三章收束：你的选择，决定了国庆假期的走向",
+        "lockingImpact": "选择C → 三面应付，第四章压力更大"
+      }
+    }
+  ]
+}

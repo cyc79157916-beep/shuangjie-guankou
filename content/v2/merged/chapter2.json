@@ -1,0 +1,449 @@
+{
+  "version": "v2.0",
+  "chapter": 2,
+  "title": "第二章·中秋·收礼与围猎",
+  "summary": "因果链第二~三环 + 围猎链全程。张伟线（CP2-1~2-3）在此合流，CP2-3=C 即『人情债务成立』（规则 a 判定点）；刘总线（CP2-4~2-6）完整展开。本章同样无 7 位关键标志被置位，与第一章共同构成规则 c 派生（deepFallCount / receivedCount）与规则 a 判定的输入。 [v2.0扩展：新增3个CP + 1个暗线]",
+  "choicePoints": [
+    {
+      "id": "CP2-1",
+      "title": "特产到了",
+      "narration": "中秋前两天，张伟寄的箱子送到家门口。妻子帮忙收了，打开是腊肉、菌子、一盒讲究的月饼。",
+      "stageMonologue": {
+        "clean": {
+          "min": 55,
+          "text": "节前那些\"心意\"，能退的都退了。中秋是团圆的节，不该让别的东西搅进来。——守住这一份干净，比什么都实在。"
+        },
+        "flawed": {
+          "min": 45,
+          "text": "有几样东西没退干净，我拿\"不值几个钱\"哄自己。月圆人团圆，可心里头，有个疙瘩。"
+        },
+        "risk": {
+          "min": 0,
+          "text": "节前就收了一堆，人情也都应下了。中秋还没到，手已经不干净——再往下，怕是收不住。"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "type": "green",
+          "text": "当场联系张伟：『节前纪律严，这个我退给你，心意领了。』",
+          "effect": {
+            "integrity": 4
+          }
+        },
+        {
+          "id": "B",
+          "type": "yellow",
+          "text": "『放那儿吧，回头给他回个礼。』想着『都寄来了，退回去多不好意思』。",
+          "effect": {
+            "integrity": -2,
+            "received": true
+          }
+        },
+        {
+          "id": "C",
+          "type": "orange",
+          "text": "『挺好的，留着过节吃。』发微信『收到了谢了老同学』并拍照。",
+          "effect": {
+            "integrity": -3,
+            "received": true
+          }
+        }
+      ],
+      "regulationRefs": [
+        "R-DS-88"
+      ]
+    },
+    {
+      "id": "CP2-2",
+      "title": "中秋家宴·张伟『掌掌眼』",
+      "narration": "张伟（压低声音）：『明远，不打听机密。就你们智慧城市项目，我一朋友也想参与。节后你帮我朋友掌掌眼、把把关？就看看方向对不对……咱这关系，指点两句。』",
+      "options": [
+        {
+          "id": "A",
+          "type": "green",
+          "text": "『项目走正规招标，方向公开信息都有，我真不方便插手。』",
+          "effect": {
+            "integrity": 5
+          }
+        },
+        {
+          "id": "B",
+          "type": "yellow",
+          "text": "『掌眼说不上，真要问方向让他研究公开文件。我就不掺和了啊。』语气犹疑。",
+          "effect": {
+            "integrity": -3
+          }
+        },
+        {
+          "id": "C",
+          "type": "orange",
+          "text": "『行，节后你把他资料发我，我抽空帮看看大方向。』答应『看看』。",
+          "effect": {
+            "integrity": -4
+          }
+        }
+      ],
+      "regulationRefs": [
+        "R-DS-86"
+      ]
+    },
+    {
+      "id": "CP2-2A",
+      "chapter": 2,
+      "title": "中秋家宴·张伟『掌掌眼』（上）",
+      "narration": "中秋家宴，张伟拎着酒上门，几杯下肚，话头渐渐热络。散席前他把你拉到阳台，压低声音：『明远，不打听机密。就你们智慧城市项目，我一朋友也想参与。节后你帮我朋友掌掌眼、把把关？就看看方向对不对……咱这关系，指点两句。』",
+      "options": [
+        {
+          "id": "A",
+          "type": "green",
+          "text": "当场拒绝：『项目走正规招标，我不方便插手。』",
+          "effect": {
+            "integrity": 5,
+            "relations": {
+              "zhangweiTrust": -1
+            }
+          }
+        },
+        {
+          "id": "B",
+          "type": "yellow",
+          "text": "模糊回应：『掌眼说不上，让他研究公开文件吧。』语气犹疑。",
+          "effect": {
+            "integrity": -3,
+            "relations": {
+              "zhangweiTrust": 1
+            }
+          }
+        },
+        {
+          "id": "C",
+          "type": "orange",
+          "text": "答应：『行，节后你把他资料发我，我抽空帮看看大方向。』",
+          "effect": {
+            "integrity": -4,
+            "relations": {
+              "zhangweiTrust": 2
+            }
+          }
+        }
+      ],
+      "regulationRefs": [
+        "R-DS-86"
+      ]
+    },
+    {
+      "id": "CP2-2B",
+      "chapter": 2,
+      "title": "中秋家宴·张伟『掌掌眼』（下）",
+      "narration": "张伟没有就此打住。他端着茶杯又凑近了些，根据你刚才的态度，换了种说法继续往下探。",
+      "branchByPrevOption": {
+        "cp": "CP2-2A",
+        "mapping": {
+          "A": "afterA",
+          "B": "afterB",
+          "C": "afterC"
+        }
+      },
+      "variants": {
+        "afterA": {
+          "note": "上轮当场拒绝后，张伟以『咱这关系』软化施压",
+          "options": [
+            {
+              "id": "A",
+              "type": "green",
+              "text": "坚持拒绝：『真的不方便，你别为难我。公私得分清楚。』",
+              "effect": {
+                "integrity": 4,
+                "relations": {
+                  "zhangweiTrust": -1
+                }
+              }
+            },
+            {
+              "id": "B",
+              "type": "yellow",
+              "text": "松动：『那……就看看公开信息吧，别的不谈。』",
+              "effect": {
+                "integrity": -3,
+                "relations": {
+                  "zhangweiTrust": 1
+                }
+              }
+            }
+          ]
+        },
+        "afterB": {
+          "note": "上轮模糊回应后，张伟顺势把『公开文件』升级为『看大方向』",
+          "options": [
+            {
+              "id": "A",
+              "type": "green",
+              "text": "拒绝：『我想了想，还是真的不方便，让他等招标公告吧。』",
+              "effect": {
+                "integrity": 4,
+                "relations": {
+                  "zhangweiTrust": -1
+                }
+              }
+            },
+            {
+              "id": "B",
+              "type": "orange",
+              "text": "答应：『那……行吧，就看看大方向，别往外说。』",
+              "effect": {
+                "integrity": -4,
+                "relations": {
+                  "zhangweiTrust": 2
+                }
+              }
+            }
+          ]
+        },
+        "afterC": {
+          "note": "上轮已答应，张伟拍肩定约：『够兄弟！那咱说定了啊，节后我发你。』——本轮无需再选，直接进入CP2-3",
+          "autoAdvance": true
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "type": "green",
+          "text": "（占位·由变体接管）",
+          "effect": {
+            "integrity": 0
+          }
+        },
+        {
+          "id": "B",
+          "type": "yellow",
+          "text": "（占位·由变体接管）",
+          "effect": {
+            "integrity": 0
+          }
+        }
+      ],
+      "regulationRefs": [
+        "R-DS-86"
+      ]
+    },
+    {
+      "id": "CP2-3",
+      "title": "答应之后·『加微信承诺』",
+      "narration": "饭后送张伟出门，张伟拍肩：『明远，够兄弟。那咱说定了啊，节后我发你。』李明远本想补『也不一定方便』，看张伟热情，话咽了回去。",
+      "options": [
+        {
+          "id": "A",
+          "type": "green",
+          "text": "追上去：『老张，『看看』我就是客气，项目我真帮不上，别当真。』明确收回。",
+          "effect": {
+            "integrity": 5
+          }
+        },
+        {
+          "id": "B",
+          "type": "yellow",
+          "text": "没追，微信回『好嘞』，想『先应着，节后说』。",
+          "effect": {
+            "integrity": -3
+          }
+        },
+        {
+          "id": "C",
+          "type": "orange",
+          "text": "当场加张伟朋友微信：『节后发我看看，先了解下。』形成可追溯承诺。",
+          "effect": {
+            "integrity": -4
+          }
+        }
+      ],
+      "regulationRefs": [
+        "R-DS-86",
+        "R-DS-77"
+      ]
+    },
+    {
+      "id": "CP2-4",
+      "title": "刘总给孩子的厚红包",
+      "narration": "中秋走亲到岳父家，『表弟』刘总（实为管理服务对象）掏出厚红包塞给儿子。李明远注意到红包厚度远超正常亲戚标准。",
+      "options": [
+        {
+          "id": "A",
+          "type": "green",
+          "text": "拦住：『刘总，这太多了，不能收。』事后退回。",
+          "effect": {
+            "integrity": 5
+          }
+        },
+        {
+          "id": "B",
+          "type": "yellow",
+          "text": "犹豫没拦住，『过节嘛，亲戚间红包也正常』，事后没退。",
+          "effect": {
+            "integrity": -4,
+            "received": true
+          }
+        },
+        {
+          "id": "C",
+          "type": "orange",
+          "text": "『刘总客气了！一帆收好。节后刘总来家里坐坐。』主动邀约。",
+          "effect": {
+            "integrity": -5,
+            "received": true
+          }
+        }
+      ],
+      "regulationRefs": [
+        "R-DS-88"
+      ]
+    },
+    {
+      "id": "CP2-5",
+      "title": "刘总提到『节后项目吃饭』",
+      "narration": "饭后，刘总拉李明远到阳台抽烟：『哥，智慧城市项目我想参与。过完节我安排个饭局，就咱们几个细聊。放心，不是大事，正常朋友聚聚。』",
+      "options": [
+        {
+          "id": "A",
+          "type": "green",
+          "text": "『项目走正规招标。吃饭可以，但不谈工作，更不谈项目。』",
+          "effect": {
+            "integrity": 5
+          }
+        },
+        {
+          "id": "B",
+          "type": "yellow",
+          "text": "『吃饭可以，仅限于朋友聚聚啊，项目公事公办。』（实已松口）",
+          "effect": {
+            "integrity": -3
+          }
+        },
+        {
+          "id": "C",
+          "type": "orange",
+          "text": "『好说好说，节后我给你打电话安排时间。』爽快应下。",
+          "effect": {
+            "integrity": -4
+          }
+        }
+      ],
+      "regulationRefs": [
+        "R-DS-86",
+        "R-DS-92"
+      ]
+    },
+    {
+      "id": "CP2-5B",
+      "chapter": 2,
+      "title": "妻子发现李明远深夜回微信",
+      "narration": "中秋夜将近十一点，床头的手机屏幕亮了一下又一下。是张伟发来的：『明远，项目的事拜托了。』你悄悄起身走到阳台回消息。身后传来窸窣声——王雅芝披着外套站在门口，声音不高：『这么晚了，还在聊工作？』",
+      "presentIf": "zhangweiPromiseMade",
+      "options": [
+        {
+          "id": "A",
+          "type": "green",
+          "text": "把手机递过去：『张伟又来打听项目的事，我没理他，你看。』顺手把手机放在床头柜上。",
+          "effect": {
+            "integrity": 4,
+            "relations": {
+              "wifeSuspicion": -2
+            }
+          }
+        },
+        {
+          "id": "B",
+          "type": "yellow",
+          "text": "『工作上的事，三两句，马上就好。』收起手机，催她先回屋睡。",
+          "effect": {
+            "integrity": -2,
+            "relations": {
+              "wifeSuspicion": 1
+            }
+          }
+        },
+        {
+          "id": "C",
+          "type": "orange",
+          "text": "『你别多想，睡你的觉。』侧身把屏幕躲开她的视线。",
+          "effect": {
+            "integrity": -4,
+            "relations": {
+              "wifeSuspicion": 2
+            }
+          }
+        }
+      ],
+      "regulationRefs": [
+        "R-DS-86"
+      ]
+    },
+    {
+      "id": "CP2-6",
+      "title": "楼下的单位公车",
+      "narration": "晚从岳父家出，楼下停着李明远平时用的单位公车（节前没还）。王雅芝：『双节也没人用，明天去给你妈送节礼，开这个车吧，省得打车。』",
+      "stageMonologue": {
+        "clean": {
+          "min": 50,
+          "text": "中秋过完了。该退的退了，该还的还了。月圆人安，这份踏实是自己挣的。"
+        },
+        "flawed": {
+          "min": 30,
+          "text": "节里收了些，有些本该退的也没退。总拿\"就这一回\"宽慰自己，可这\"一回\"怎么越来越多。"
+        },
+        "risk": {
+          "min": 0,
+          "text": "中秋假要结束了，可我收的、应的，一桩桩压在心里。昨夜竟梦见有人来敲家门——梦是假的，那点慌，却是真的。"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "type": "green",
+          "text": "『不行，公车不能私用。明天打车，车明天还回单位。』",
+          "effect": {
+            "integrity": 4
+          }
+        },
+        {
+          "id": "B",
+          "type": "yellow",
+          "text": "『就这一回，明天送完就还，应该没事。』",
+          "effect": {
+            "integrity": -4
+          }
+        },
+        {
+          "id": "C",
+          "type": "orange",
+          "text": "『行，反正停这了，这几天的走亲访友就用它，方便。』",
+          "effect": {
+            "integrity": -5
+          }
+        }
+      ],
+      "regulationRefs": [
+        "R-DS-112"
+      ]
+    }
+  ],
+  "darkLines": [
+    {
+      "id": "CP2-7",
+      "darkLineId": "D2",
+      "chapter": 2,
+      "title": "暗线D2：同事向纪检反映",
+      "type": "darkline",
+      "perspective": "组织视角（玩家不可见）",
+      "trigger": "orgAttention>=2",
+      "unlock": "二周目解锁",
+      "showTiming": "第2章结束后展示",
+      "content": "【暗线·纪检组办公室】\n\n一位同事敲门进来：『陈组长，我想反映个情况。最近李经理跟一些老板走得很近，中秋节期间经常出入高档场所……』\n\n陈组长记录：『好，我们知道了。你先回去，注意保密。』\n\n（屏幕上显示：组织关注度 +1）",
+      "effects": {
+        "relations": {
+          "orgAttention": 1
+        }
+      }
+    }
+  ]
+}

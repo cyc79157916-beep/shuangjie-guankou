@@ -1,0 +1,166 @@
+{
+  "version": "phase3-mix-2026-09-23",
+  "status": "对白、六组环境声与两段原创配乐已生成并接入",
+  "format": {
+    "sampleRate": 24000,
+    "channels": 1,
+    "dialogue": "wav",
+    "environment": "wav",
+    "music": "wav"
+  },
+  "buses": {
+    "music": {
+      "defaultGain": 0.35,
+      "duringDialogue": 0.25,
+      "fadeMs": 180
+    },
+    "environment": {
+      "defaultGain": 0.38,
+      "duringDialogue": 0.5,
+      "fadeMs": 120
+    },
+    "dialogue": {
+      "defaultGain": 0.8,
+      "duckMusic": true,
+      "duckEnvironment": true,
+      "exclusive": true
+    },
+    "sfx": {
+      "defaultGain": 0.4,
+      "duringDialogue": 0.75
+    }
+  },
+  "scenes": [
+    {
+      "id": "office",
+      "music": "office-ch1",
+      "environment": [
+        "office"
+      ],
+      "dialogueDistance": "near",
+      "priority": "P0"
+    },
+    {
+      "id": "home",
+      "music": "welcome",
+      "environment": [
+        "home"
+      ],
+      "dialogueDistance": "near",
+      "priority": "P0"
+    },
+    {
+      "id": "family-dinner",
+      "music": "mid-autumn",
+      "environment": [
+        "family-dinner"
+      ],
+      "dialogueDistance": "mid",
+      "priority": "P1"
+    },
+    {
+      "id": "club",
+      "music": "club-entrance",
+      "environment": [
+        "club"
+      ],
+      "dialogueDistance": "mid",
+      "priority": "P0"
+    },
+    {
+      "id": "car-night",
+      "music": "balcony-night",
+      "environment": [
+        "car-night"
+      ],
+      "dialogueDistance": "near",
+      "priority": "P1"
+    },
+    {
+      "id": "interrogation",
+      "music": "interrogation",
+      "environment": [
+        "interrogation"
+      ],
+      "dialogueDistance": "near",
+      "priority": "P0"
+    },
+    {
+      "id": "ending-severe",
+      "music": "ending-severe",
+      "environment": [
+        "interrogation"
+      ],
+      "dialogueDistance": "near",
+      "priority": "P0"
+    }
+  ],
+  "environmentAssets": [
+    {
+      "id": "office",
+      "file": "office.wav",
+      "durationSec": 24,
+      "loop": true,
+      "status": "generated",
+      "source": "授权实录剪辑、滤波与分层混音"
+    },
+    {
+      "id": "home",
+      "file": "home.wav",
+      "durationSec": 24,
+      "loop": true,
+      "status": "generated",
+      "source": "授权实录剪辑、滤波与分层混音"
+    },
+    {
+      "id": "family-dinner",
+      "file": "family-dinner.wav",
+      "durationSec": 24,
+      "loop": true,
+      "status": "generated",
+      "source": "授权实录剪辑、滤波与分层混音"
+    },
+    {
+      "id": "club",
+      "file": "club.wav",
+      "durationSec": 24,
+      "loop": true,
+      "status": "generated",
+      "source": "授权实录剪辑、滤波与分层混音"
+    },
+    {
+      "id": "car-night",
+      "file": "car-night.wav",
+      "durationSec": 24,
+      "loop": true,
+      "status": "generated",
+      "source": "原创合成车厢底噪"
+    },
+    {
+      "id": "interrogation",
+      "file": "interrogation.wav",
+      "durationSec": 24,
+      "loop": true,
+      "status": "generated",
+      "source": "授权实录剪辑、滤波与分层混音"
+    }
+  ],
+  "musicAssets": [
+    {
+      "id": "interrogation",
+      "file": "interrogation.wav",
+      "durationSec": 48,
+      "loop": true,
+      "status": "generated",
+      "source": "原创本地编排：柔和钢琴泛音、低音弦乐、克制铺底；非真人演奏录音"
+    },
+    {
+      "id": "ending-severe",
+      "file": "ending-severe.wav",
+      "durationSec": 48,
+      "loop": true,
+      "status": "generated",
+      "source": "原创本地编排：柔和钢琴泛音、低音弦乐、克制铺底；非真人演奏录音"
+    }
+  ]
+}

@@ -1,0 +1,1649 @@
+/*
+ * presentation.css — OptionCard / ChapterView / EndingView 视觉呈现
+ * 编制：林绘澄（Lin Wayson）· 美术总监 · S3.5
+ * 纯表现层，令牌来自 tokens.css。零外部依赖，信创兼容。
+ *
+ * 核心原则：运行时选项统一，不按 type 染色（守美术圣经 §1.4 + 文策渊裁定 default=OFF）。
+ * 区分版三档色仅经 .reveal-type 开关启用（默认不挂载），且仅用于
+ * 结局回顾 EndingView / 调试 / 可访问性模式（规格 §3.4）。
+ */
+
+/* ============================ ChapterView ============================ */
+.chapter-view {
+  max-width: 680px;
+  margin: 0 auto;
+  padding: var(--space-lg) var(--space-md) var(--space-3xl);
+  /* 模块3：改为透明，透出场景背景图（原 var(--chapter-bg) 不透明，会完全盖住场景图）；
+     文字可读性由 .scene-background__content 的渐变压层保证 */
+  background: transparent;
+  min-height: calc(100 * var(--app-vh));
+}
+
+.chapter-view__header {
+  margin-bottom: var(--space-md);
+}
+
+.chapter-view__chapter {
+  display: block;
+  font-size: var(--font-caption);
+  color: var(--color-primary);
+  letter-spacing: 0.04em;
+}
+
+.chapter-view__title {
+  margin: var(--space-xs) 0 0;
+  font-family: var(--font-serif);
+  font-size: var(--font-heading);
+  font-weight: var(--fw-semibold);
+  line-height: var(--lh-heading);
+  color: var(--text-primary);
+}
+
+.chapter-view__speaker {
+  display: flex;
+  justify-content: flex-start;
+  margin: var(--space-md) 0;
+}
+
+.chapter-view__narration {
+  margin: 0 0 var(--space-lg);
+  font-size: var(--font-body);
+  line-height: var(--lh-body);
+  color: var(--text-primary);
+  white-space: pre-wrap;
+}
+
+.chapter-view__nested-hint {
+  margin: 0 0 var(--space-md);
+  font-size: var(--font-caption);
+  color: var(--text-tertiary);
+}
+
+.chapter-view__options {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-md); /* 选项间距 */
+}
+
+/* ============================ P1-3 阶段内心独白 ============================
+   设计 §5.2「阶段性反馈 / 内心警钟」。纯展示、第一人称·李明远内心独白。
+   中性呈现（守美术 §1.4 + revealType=false 默认不染色）：
+   不使用三档语义色、不娱乐化、不剧透结局；仅以中性底色 + 细左边框 +
+   衬线斜体做阅读层区隔。档位经 data-tier 透出但 CSS 不据此着色。 */
+.stage-monologue {
+  margin: 0 0 var(--space-lg);
+  padding: var(--space-md) var(--space-lg);
+  background: var(--bg-muted);
+  border: 1px solid var(--border-subtle);
+  border-left: 3px solid var(--border-strong);
+  border-radius: var(--radius-sm);
+}
+
+.stage-monologue__label {
+  display: block;
+  margin: 0 0 var(--space-xs);
+  font-size: var(--font-caption);
+  letter-spacing: 0.08em;
+  color: var(--text-tertiary);
+}
+
+.stage-monologue__text {
+  margin: 0;
+  font-family: var(--font-serif);
+  font-style: italic;
+  font-size: var(--font-body);
+  line-height: var(--lh-body);
+  color: var(--text-secondary);
+  white-space: pre-wrap;
+}
+
+/* ============================ OptionCard ============================ */
+.option-card {
+  position: relative;
+  display: flex;
+  flex-wrap: wrap; /* 锁定态双层文案换行到第二行 */
+  align-items: flex-start;
+  gap: var(--space-sm);
+  width: 100%;
+  text-align: left;
+  padding: var(--space-md) var(--space-lg);
+  background: var(--bg-surface);
+  border: 1px solid var(--border-default);
+  border-radius: var(--radius-md);
+  font-family: var(--font-sans);
+  font-size: var(--font-option);
+  font-weight: var(--fw-medium);
+  line-height: var(--lh-option);
+  color: var(--text-primary);
+  cursor: pointer;
+  transition:
+    background-color var(--transition-fast),
+    border-color var(--transition-fast),
+    box-shadow var(--transition-fast);
+}
+
+/* 悬停 / 选中(active) / 键盘焦点 */
+.option-card:hover {
+  background: var(--bg-muted);
+  border-color: var(--border-strong);
+}
+
+.option-card:active {
+  background: var(--color-primary-bg);
+  border-color: var(--color-primary);
+}
+
+.option-card:focus-visible {
+  outline: 2px solid var(--color-primary);
+  outline-offset: 2px;
+}
+
+.option-card__text {
+  flex: 1 1 auto;
+  min-width: 0;
+}
+
+/* 状态区（法规 / 合规项）靠 auto margin 推到右侧 */
+.option-card__regulation,
+.option-card__safe {
+  flex: 0 0 auto;
+  margin-left: auto;
+}
+
+/* 法规角标 📖N + v1 轻量 tooltip（规格 §8） */
+.option-card__regulation {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  font-size: var(--font-label);
+  color: var(--text-tertiary);
+  cursor: help;
+}
+
+.option-card__regulation-tip {
+  position: absolute;
+  right: 0;
+  bottom: calc(100% + var(--space-xs));
+  z-index: var(--z-tooltip);
+  max-width: 240px;
+  padding: var(--space-sm) var(--space-md);
+  background: var(--bg-elevated);
+  border: 1px solid var(--border-default);
+  border-radius: var(--radius-sm);
+  box-shadow: var(--shadow-md);
+  font-size: var(--font-caption);
+  line-height: var(--lh-caption);
+  color: var(--text-secondary);
+  white-space: normal;
+  opacity: 0;
+  visibility: hidden;
+  transform: translateY(4px);
+  transition:
+    opacity var(--transition-fast),
+    transform var(--transition-fast),
+    visibility var(--transition-fast);
+  pointer-events: none;
+}
+
+.option-card:hover .option-card__regulation-tip,
+.option-card:focus-within .option-card__regulation-tip,
+.option-card__regulation:hover .option-card__regulation-tip,
+.option-card__regulation:focus .option-card__regulation-tip {
+  opacity: 1;
+  visibility: visible;
+  transform: translateY(0);
+}
+
+/* 保底角标「合规项」（品牌主色，与三档语义色解耦；规格 §5）。
+   剧透红线（2026-09-13 拍板）：角标直接暴露安全答案，仅辅助模式渲染
+   （OptionCard 以 showTier 门控），一周目不挂载该节点。 */
+.option-card__safe {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-xs);
+  padding: 2px var(--space-sm);
+  font-size: var(--font-label);
+  font-weight: var(--fw-semibold);
+  color: var(--safe-fg);
+  background: var(--safe-bg);
+  border: 1px solid var(--safe-border);
+  border-radius: var(--radius-full);
+  white-space: nowrap;
+}
+
+/* 锁定态（置灰 + 双层文案 + aria-disabled；规格 §4） */
+.option-card[data-locked="true"] {
+  background: var(--locked-bg);
+  border-color: var(--locked-border);
+  color: var(--locked-text);
+  cursor: not-allowed;
+  /* 拦截鼠标点击；键盘仍可 Tab 聚焦以供屏幕阅读器播报（不用 HTML disabled） */
+  pointer-events: none;
+}
+
+.option-card[data-locked="true"]:hover,
+.option-card[data-locked="true"]:active {
+  background: var(--locked-bg);
+  border-color: var(--locked-border);
+}
+
+.option-card[data-locked="true"] .option-card__text {
+  color: var(--locked-text);
+}
+
+.option-card__lock {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-xs);
+  flex-basis: 100%; /* 换行到第二行，整宽 */
+  margin-top: var(--space-sm);
+}
+
+.option-card__lock-micro {
+  font-size: var(--font-micro);
+  color: var(--locked-text);
+}
+
+.option-card__lock-micro::before {
+  content: "\01F512\00A0"; /* 🔒 + 空格，零依赖字形 */
+}
+
+.option-card__lock-reason {
+  font-size: var(--font-caption);
+  color: var(--locked-text);
+}
+
+/* ============ 区分版三档（reserved：仅 .reveal-type 挂载时生效，正常游玩 OFF） ============
+   守美术圣经 §1.4 + 文策渊裁定（2026-07-20）default=OFF。
+   三重冗余：左色条 4px + 边框染色 + 语义图标（图标为内容层注入，此处仅色条/边框）。
+   不染整卡底色、不染选项文字（仍 --text-primary）。
+   正常游玩（ChapterView）不挂 .reveal-type → 运行时统一；仅 EndingView / 调试 / 可访问性挂载。 */
+.reveal-type .option-card[data-type="green"] {
+  border-left: 4px solid var(--opt-green);
+  border-color: var(--opt-green-border);
+}
+
+.reveal-type .option-card[data-type="yellow"] {
+  border-left: 4px solid var(--opt-yellow);
+  border-color: var(--opt-yellow-border);
+}
+
+.reveal-type .option-card[data-type="orange"] {
+  border-left: 4px solid var(--opt-orange);
+  border-color: var(--opt-orange-border);
+}
+
+/* ============================ EndingView ============================ */
+.ending-view {
+  max-width: 680px;
+  margin: 0 auto;
+  padding: var(--space-lg) var(--space-md) var(--space-3xl);
+  background: var(--chapter-bg);
+}
+
+.ending-view__title {
+  font-family: var(--font-serif);
+  font-size: var(--font-display);
+  font-weight: var(--fw-bold);
+  color: var(--text-primary);
+  margin: 0 0 var(--space-md);
+}
+
+.ending-view__body {
+  font-size: var(--font-body);
+  line-height: var(--lh-body);
+  color: var(--text-secondary);
+  margin: 0 0 var(--space-lg);
+  white-space: pre-wrap;
+}
+
+.ending-view__branch {
+  margin-bottom: var(--space-lg);
+}
+
+.ending-view__branch-title {
+  font-family: var(--font-serif);
+  font-size: var(--font-subheading);
+  font-weight: var(--fw-semibold);
+  color: var(--text-primary);
+  margin: 0 0 var(--space-md);
+  padding-bottom: var(--space-sm);
+  border-bottom: 1px solid var(--border-subtle);
+}
+
+.ending-view__branch ul {
+  list-style: none;
+  margin: 0 0 var(--space-md);
+  padding: 0;
+}
+
+.ending-view__branch li {
+  padding: var(--space-sm) 0;
+  font-size: var(--font-option);
+  color: var(--text-primary);
+}
+
+/* 关键选择回顾：区分版三档（reserved，仅 .reveal-type 挂载 + 数据携带 data-type 时生效） */
+.ending-view.reveal-type .ending-view__choice[data-type="green"] {
+  border-left: 4px solid var(--opt-green);
+  border-color: var(--opt-green-border);
+  background: var(--opt-green-bg);
+}
+
+.ending-view.reveal-type .ending-view__choice[data-type="yellow"] {
+  border-left: 4px solid var(--opt-yellow);
+  border-color: var(--opt-yellow-border);
+  background: var(--opt-yellow-bg);
+}
+
+.ending-view.reveal-type .ending-view__choice[data-type="orange"] {
+  border-left: 4px solid var(--opt-orange);
+  border-color: var(--opt-orange-border);
+  background: var(--opt-orange-bg);
+}
+
+.ending-view__restart {
+  margin-top: var(--space-lg);
+  padding: var(--space-sm) var(--space-lg);
+  min-height: 48px; /* 触摸目标（WCAG 2.5.5） */
+  font-family: var(--font-sans);
+  font-size: var(--font-option);
+  font-weight: var(--fw-medium);
+  color: var(--text-on-primary);
+  background: var(--color-primary);
+  border: 1px solid var(--color-primary);
+  border-radius: var(--radius-md);
+  cursor: pointer;
+  transition:
+    background-color var(--transition-fast),
+    border-color var(--transition-fast);
+}
+
+.ending-view__restart:hover {
+  background: var(--color-primary-hover);
+  border-color: var(--color-primary-hover);
+}
+
+.ending-view__restart:focus-visible {
+  outline: 2px solid var(--color-primary);
+  outline-offset: 2px;
+}
+
+/* ============================ P1-2 ① 风险曲线 ============================
+   设计 §5.3「风险累积分析」+ 美术 §4.4「廉洁值曲线图」。
+   纯 SVG 绘制（无图表库）；折线用品牌蓝，标志位用党建红，起/终点分色圆点。
+   不引入运行时三档语义染色。 */
+.ending-view__risk {
+  margin-bottom: var(--space-lg);
+}
+
+.ending-view__risk-svg {
+  display: block;
+  width: 100%;
+  height: auto;
+  max-height: 240px;
+  background: var(--bg-surface);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-sm);
+}
+
+.ending-view__risk-grid {
+  stroke: var(--border-subtle);
+  stroke-width: 1;
+  stroke-dasharray: 3 3;
+}
+
+.ending-view__risk-line {
+  fill: none;
+  stroke: var(--color-primary);
+  stroke-width: 2;
+  stroke-linejoin: round;
+  stroke-linecap: round;
+}
+
+.ending-view__risk-dot-start {
+  fill: var(--ending-e1);
+  stroke: var(--bg-surface);
+  stroke-width: 1.5;
+}
+
+.ending-view__risk-dot-flag {
+  fill: var(--color-accent);
+  stroke: var(--bg-surface);
+  stroke-width: 1;
+}
+
+.ending-view__risk-caption {
+  margin: var(--space-sm) 0 0;
+  font-size: var(--font-caption);
+  color: var(--text-tertiary);
+}
+
+/* 风险曲线逐步 ±Δ 标注（哪一步扣了多少分）：紧凑芯片列表，扣分用党建红、加分用品牌蓝 */
+.ending-view__risk-annotations {
+  list-style: none;
+  margin: var(--space-sm) 0 0;
+  padding: 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-xs);
+}
+
+.ending-view__risk-annotation {
+  padding: 2px var(--space-sm);
+  font-size: var(--font-caption);
+  color: var(--text-secondary);
+  background: var(--bg-muted);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-sm);
+}
+
+.ending-view__risk-annotation.is-negative {
+  color: var(--color-accent);
+  border-left: 3px solid var(--color-accent);
+}
+
+.ending-view__risk-annotation.is-positive {
+  color: var(--color-primary);
+  border-left: 3px solid var(--color-primary);
+}
+
+/* ============================ 判定理由（结构化） ============================
+   judgeEnding 的 baseTier/adjustments 投影：基础档 → 封顶/加重/一票否决 → 最终结局。
+   中性呈现，步骤列表 + 完整理由文本。 */
+.ending-view__judgement {
+  margin-bottom: var(--space-lg);
+}
+
+.ending-view__judgement-steps {
+  margin: 0 0 var(--space-md);
+  padding-left: var(--space-xl);
+}
+
+.ending-view__judgement-step {
+  padding: var(--space-xs) 0;
+  font-size: var(--font-option);
+  color: var(--text-primary);
+}
+
+.ending-view__judgement-final {
+  font-weight: var(--fw-semibold);
+}
+
+.ending-view__judgement-veto {
+  margin: 0 0 var(--space-md);
+  padding: 12px 16px;
+  font-size: var(--font-body);
+  line-height: var(--lh-body);
+  color: var(--text-primary);
+  background: var(--bg-muted);
+  border: 1px solid var(--border-default);
+  border-left: 3px solid var(--color-accent);
+  border-radius: var(--radius-sm);
+}
+
+.ending-view__judgement-reason {
+  margin: 0;
+  font-size: var(--font-caption);
+  line-height: var(--lh-caption);
+  color: var(--text-tertiary);
+}
+
+/* ============================ P1-2 ② 因果链回溯 ============================
+   关键选择 → 触发标志 → 结局。中性呈现，不染色。 */
+.ending-view__causality {
+  margin-bottom: var(--space-lg);
+}
+
+.ending-view__causality-list {
+  list-style: none;
+  margin: 0 0 var(--space-md);
+  padding: 0;
+}
+
+.ending-view__causality-item {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: var(--space-xs);
+  padding: var(--space-sm) 0;
+  font-size: var(--font-option);
+  color: var(--text-primary);
+  border-bottom: 1px solid var(--border-subtle);
+}
+
+.ending-view__causality-arrow {
+  color: var(--text-tertiary);
+}
+
+.ending-view__causality-flag {
+  font-weight: var(--fw-semibold);
+  color: var(--text-primary);
+}
+
+/* 因果链「对结局的具体影响」段（封顶 E4 / 加重一档 / 直判 E5） */
+.ending-view__causality-effect {
+  padding: 1px var(--space-sm);
+  font-size: var(--font-caption);
+  color: var(--color-accent);
+  background: var(--bg-muted);
+  border: 1px solid var(--border-subtle);
+  border-left: 3px solid var(--color-accent);
+  border-radius: var(--radius-sm);
+}
+
+.ending-view__causality-result {
+  font-size: var(--font-body);
+  color: var(--text-secondary);
+  margin: 0;
+}
+
+.ending-view__causality-empty,
+.ending-view__regulation-empty {
+  font-size: var(--font-body);
+  color: var(--text-secondary);
+  margin: 0;
+}
+
+/* ============================ P1-2 ③ 党纪法规对照 ============================
+   美术 §4.4「法规引用卡片」：bg-muted + 1px 边框 + 左 3px 党建红 + radius-sm。 */
+.ending-view__regulation {
+  margin-bottom: var(--space-lg);
+}
+
+.ending-view__regulation-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-md);
+}
+
+.ending-view__regulation-card {
+  flex: 1 1 240px;
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-xs);
+  padding: 12px 16px;
+  background: var(--bg-muted);
+  border: 1px solid var(--border-default);
+  border-left: 3px solid var(--color-accent);
+  border-radius: var(--radius-sm);
+}
+
+.ending-view__regulation-name {
+  font-size: var(--font-label);
+  font-weight: var(--fw-bold);
+  color: var(--color-accent);
+}
+
+.ending-view__regulation-article {
+  font-size: var(--font-label);
+  color: var(--text-secondary);
+}
+
+.ending-view__regulation-summary {
+  font-size: var(--font-caption);
+  color: var(--text-secondary);
+  line-height: var(--lh-caption);
+}
+
+/* 结局处理结果卡（ending-matrix.json result/condition）：与法规引用卡片同一视觉族 */
+.ending-view__regulation-outcome {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-xs);
+  margin-bottom: var(--space-md);
+  padding: 12px 16px;
+  background: var(--bg-muted);
+  border: 1px solid var(--border-default);
+  border-left: 3px solid var(--color-accent);
+  border-radius: var(--radius-sm);
+}
+
+.ending-view__regulation-outcome-label {
+  font-size: var(--font-label);
+  font-weight: var(--fw-bold);
+  color: var(--color-accent);
+}
+
+.ending-view__regulation-outcome-result {
+  font-size: var(--font-body);
+  font-weight: var(--fw-semibold);
+  color: var(--text-primary);
+}
+
+.ending-view__regulation-outcome-condition {
+  font-size: var(--font-caption);
+  color: var(--text-secondary);
+  line-height: var(--lh-caption);
+}
+
+/* 结局视觉（EndingVisual + e1~e6-ai.svg）：作为终局页头图卡，与正文留白对齐 */
+.ending-view .ending-visual {
+  margin-bottom: var(--space-lg);
+}
+
+/* ============================ P1-2 ④ 反思与重来 ============================ */
+.ending-view__reflection {
+  margin-bottom: var(--space-lg);
+}
+
+.ending-view__reflection-text {
+  font-size: var(--font-body);
+  line-height: var(--lh-body);
+  color: var(--text-secondary);
+  margin: 0 0 var(--space-md);
+  white-space: pre-wrap;
+}
+
+/* ============================ P1-1 酒驾即时反馈转场 ============================
+   设计 §5.1 / §4.3 / 美术 §1.4：中性暗色黑屏过渡（不染色、不娱乐化）+ 醉驾报告卡片。
+   白字公文风格；警笛音效未建（见 DrunkDrivingTransition.tsx 预留接口）。 */
+@keyframes dd-fade-in {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+.drunk-driving-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: var(--z-transition);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: var(--space-lg);
+  overflow: auto;
+  background: #0E0F12; /* 中性近黑，不带入色相（守 §1.4 不染色） */
+  animation: dd-fade-in var(--transition-dramatic) ease-out;
+}
+
+.drunk-driving-overlay__card {
+  width: 100%;
+  max-width: 420px;
+  padding: var(--space-xl);
+  background: rgba(22, 23, 26, 0.96);
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-lg);
+  color: #F5F5F5;
+}
+
+.drunk-driving-overlay__kicker {
+  margin: 0 0 var(--space-sm);
+  font-size: var(--font-label);
+  letter-spacing: 0.12em;
+  color: rgba(255, 255, 255, 0.6);
+}
+
+.drunk-driving-overlay__title {
+  margin: 0 0 var(--space-lg);
+  font-family: var(--font-serif);
+  font-size: var(--font-subheading);
+  font-weight: var(--fw-bold);
+  color: #FFFFFF;
+}
+
+.drunk-driving-overlay__body {
+  margin: 0;
+}
+
+.drunk-driving-overlay__row {
+  display: flex;
+  gap: var(--space-md);
+  padding: var(--space-sm) 0;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.drunk-driving-overlay__row dt {
+  flex: 0 0 92px;
+  font-size: var(--font-label);
+  color: rgba(255, 255, 255, 0.6);
+}
+
+.drunk-driving-overlay__row dd {
+  flex: 1 1 auto;
+  margin: 0;
+  font-size: var(--font-body);
+  color: #F5F5F5;
+  line-height: var(--lh-body);
+}
+
+.drunk-driving-overlay__mono {
+  font-family: var(--font-mono);
+  color: #FFFFFF;
+}
+
+.drunk-driving-overlay__dismiss {
+  display: block;
+  width: 100%;
+  margin-top: var(--space-lg);
+  padding: var(--space-sm) var(--space-lg);
+  min-height: 48px; /* 触摸目标（WCAG 2.5.5） */
+  font-family: var(--font-sans);
+  font-size: var(--font-option);
+  font-weight: var(--fw-semibold);
+  color: #1A1A1A;
+  background: #FFFFFF;
+  border: none;
+  border-radius: var(--radius-md);
+  cursor: pointer;
+  transition: background-color var(--transition-fast);
+}
+
+.drunk-driving-overlay__dismiss:hover {
+  background: #E6E6E6;
+}
+
+.drunk-driving-overlay__dismiss:focus-visible {
+  outline: 2px solid #FFFFFF;
+  outline-offset: 2px;
+}
+
+/* ============================ 模块6 暗线片段（DarkLineView） ============================
+   设计《周目系统与成就系统-修订版》§1：二周目章末回顾 + D6 当场弹层。
+   中性卡片 + 细左边框（守美术 §1.4 默认不染色）；视角经 data-perspective 透出但不着色。 */
+.darkline-view {
+  margin: 0 0 var(--space-lg);
+  padding: var(--space-md) var(--space-lg);
+  background: var(--bg-muted);
+  border: 1px solid var(--border-subtle);
+  border-left: 3px solid var(--border-strong);
+  border-radius: var(--radius-sm);
+}
+
+.darkline-view__header {
+  display: flex;
+  align-items: baseline;
+  gap: var(--space-sm);
+  margin: 0 0 var(--space-xs);
+}
+
+.darkline-view__perspective {
+  font-size: var(--font-caption);
+  letter-spacing: 0.08em;
+  color: var(--text-tertiary);
+}
+
+.darkline-view__title {
+  font-size: var(--font-body);
+  font-weight: var(--fw-semibold);
+  color: var(--text-primary);
+}
+
+.darkline-view__scene {
+  margin: 0 0 var(--space-sm);
+  font-size: var(--font-label);
+  color: var(--text-tertiary);
+}
+
+.darkline-view__content {
+  margin: 0;
+  font-family: var(--font-serif);
+  font-size: var(--font-body);
+  line-height: var(--lh-body);
+  color: var(--text-secondary);
+  white-space: pre-wrap;
+}
+
+/* 章末「本章暗线回顾」分组（ResultPage 阶段小结 / 终局结局页） */
+.darkline-review {
+  margin: var(--space-lg) 0;
+}
+
+.darkline-review__title {
+  margin: 0 0 var(--space-md);
+  font-size: var(--font-subheading);
+  font-weight: var(--fw-semibold);
+  color: var(--text-primary);
+}
+
+/* D6 当场弹层：复用酒驾转场的遮罩层级与动效语义（中性近黑遮罩） */
+.darkline-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: var(--z-transition);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: var(--space-lg);
+  overflow: auto;
+  background: rgba(14, 15, 18, 0.92);
+  animation: dd-fade-in var(--transition-dramatic) ease-out;
+}
+
+.darkline-overlay__card {
+  width: 100%;
+  max-width: 520px;
+  padding: var(--space-xl);
+  background: var(--bg-surface);
+  border: 1px solid var(--border-default);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-lg);
+}
+
+.darkline-overlay__card .darkline-view {
+  margin-bottom: var(--space-md);
+}
+
+.darkline-overlay__close {
+  display: block;
+  width: 100%;
+}
+
+/* ============================ 模块6 NPC 内心戏（InnerVoiceView） ============================
+   三周目「内心气泡」：表面行为 vs 真实想法对比。虚线边框区隔于 StageMonologue 实线；
+   中性呈现，不按 NPC 染色。 */
+.inner-voice {
+  margin: 0 0 var(--space-lg);
+  padding: var(--space-md) var(--space-lg);
+  background: var(--bg-muted);
+  border: 1px dashed var(--border-strong);
+  border-radius: var(--radius-md);
+}
+
+.inner-voice__header {
+  display: flex;
+  align-items: baseline;
+  gap: var(--space-sm);
+  margin: 0 0 var(--space-sm);
+}
+
+.inner-voice__npc {
+  font-size: var(--font-caption);
+  font-weight: var(--fw-semibold);
+  letter-spacing: 0.08em;
+  color: var(--text-primary);
+}
+
+.inner-voice__scene {
+  font-size: var(--font-caption);
+  color: var(--text-tertiary);
+}
+
+.inner-voice__surface,
+.inner-voice__truth {
+  margin: 0;
+  font-size: var(--font-body);
+  line-height: var(--lh-body);
+  color: var(--text-secondary);
+  white-space: pre-wrap;
+}
+
+.inner-voice__truth {
+  margin-top: var(--space-sm);
+  font-family: var(--font-serif);
+  font-style: italic;
+}
+
+.inner-voice__label {
+  font-style: normal;
+  font-size: var(--font-caption);
+  color: var(--text-tertiary);
+}
+
+/* ============================ 模块6 周目状态卡（PlaythroughSelector，首页） ============================ */
+.playthrough-selector {
+  margin: 0 0 var(--space-lg);
+  padding: var(--space-md) var(--space-lg);
+  background: var(--bg-surface);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-md);
+}
+
+.playthrough-selector__header {
+  display: flex;
+  align-items: center;
+  gap: var(--space-sm);
+  margin: 0 0 var(--space-xs);
+}
+
+.playthrough-selector__badge {
+  font-size: var(--font-label);
+  font-weight: var(--fw-semibold);
+  letter-spacing: 0.08em;
+  color: var(--text-primary);
+  border: 1px solid var(--border-strong);
+  border-radius: var(--radius-sm);
+  padding: 2px var(--space-sm);
+}
+
+.playthrough-selector__assist-badge {
+  font-size: var(--font-caption);
+  color: var(--text-secondary);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-sm);
+  padding: 2px var(--space-sm);
+}
+
+.playthrough-selector__desc {
+  margin: 0 0 var(--space-sm);
+  font-size: var(--font-body);
+  color: var(--text-secondary);
+}
+
+.playthrough-selector__unlocks {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-sm);
+  list-style: none;
+  margin: 0 0 var(--space-sm);
+  padding: 0;
+}
+
+.playthrough-selector__unlock {
+  font-size: var(--font-caption);
+  color: var(--text-secondary);
+  background: var(--bg-muted);
+  border-radius: var(--radius-sm);
+  padding: 2px var(--space-sm);
+}
+
+.playthrough-selector__hint {
+  margin: 0;
+  font-size: var(--font-caption);
+  color: var(--text-tertiary);
+}
+
+.playthrough-selector__assist-btn {
+  margin-top: var(--space-xs);
+}
+
+/* 模块6：辅助模式风险档文字徽章（仅文字，不染色） */
+.option-card__tier-badge {
+  font-size: var(--font-caption);
+  font-weight: var(--fw-medium);
+  color: var(--text-tertiary);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-sm);
+  padding: 0 var(--space-xs);
+}
+
+/* 模块6：二周目暗线提示角标（关键选择时，中性文字徽章，不染色） */
+.darkline-hints {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-sm);
+  margin: 0 0 var(--space-md);
+}
+
+.darkline-hint {
+  font-size: var(--font-caption);
+  color: var(--text-tertiary);
+  background: var(--bg-muted);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-sm);
+  padding: 2px var(--space-sm);
+}
+
+/* ============================ 加载占位 ============================ */
+.app-loading {
+  max-width: 680px;
+  margin: 0 auto;
+  padding: var(--space-3xl) var(--space-md);
+  text-align: center;
+  color: var(--text-tertiary);
+  font-size: var(--font-body);
+}
+
+/* ============================ 移动端与触摸优化（页面优化模块） ============================ */
+
+/* 选项卡触摸优化：去除点按闪斑 + 消除 300ms 延迟 */
+.option-card,
+.ending-view__restart,
+.drunk-driving-overlay__dismiss {
+  -webkit-tap-highlight-color: transparent;
+  touch-action: manipulation;
+}
+
+/* 悬停态仅对精确指针启用；触屏设备点击后不会残留悬停底色 */
+@media (hover: none) {
+  .option-card:hover {
+    background: var(--bg-surface);
+    border-color: var(--border-default);
+  }
+}
+
+/* 触屏按压反馈：轻微下沉（即时手感） */
+.option-card:active:not([data-locked="true"]) {
+  transform: scale(0.99);
+}
+
+/* 移动端：正文略收、内边距收紧、选项卡触摸目标加高 */
+@media (max-width: 768px) {
+  .chapter-view,
+  .ending-view {
+    padding: var(--space-md) var(--space-md) var(--space-2xl);
+    /* safe-area：底部手势条留白 */
+    padding-bottom: max(var(--space-2xl), env(safe-area-inset-bottom));
+  }
+
+  .chapter-view__title {
+    font-size: 20px;
+  }
+
+  .chapter-view__narration {
+    font-size: 15px;
+  }
+
+  .option-card {
+    padding: var(--space-md);
+    min-height: 52px; /* 触摸目标（含多行文案） */
+  }
+
+  /* 法规 tooltip 窄屏限宽，避免溢出 */
+  .option-card__regulation-tip {
+    max-width: min(240px, 70vw);
+  }
+}
+
+/* 场景画面入场：内容随场景淡入上浮（沉浸感，遵守 reduced-motion） */
+@keyframes chapter-content-enter {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.chapter-view {
+  animation: chapter-content-enter var(--duration-scene-enter) ease-out both;
+}
+
+/* ============================ 电影化场景模式（2026-09-14） ============================
+   对标互动影游（《隐形守护者》）：场景图全屏可见，UI 浮于场景之上，
+   叙事沉底为字幕条，选项卡暗色玻璃化，立绘为视觉小说式半身像。
+   全部样式限定 .chapter-page 作用域；无图回退时还原浅色体系（见末尾回退块）。 */
+
+/* 容器：内容沉底，顶部留白让场景图充分可见 */
+.chapter-page .chapter-view {
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  max-width: 780px;
+  min-height: calc(100 * var(--app-vh));
+  padding-top: max(112px, calc(18 * var(--app-dvh)));
+}
+
+/* 章节标注：左上角"场记板"式，弱存在感，白字压阴影 */
+.chapter-page .chapter-view__header {
+  position: absolute;
+  top: max(64px, calc(56px + env(safe-area-inset-top)));
+  left: var(--space-lg);
+  margin: 0;
+  z-index: 3;
+}
+
+.chapter-page .chapter-view__chapter {
+  color: rgba(244, 240, 230, 0.75);
+  text-shadow: 0 1px 3px rgba(0, 0, 0, 0.7);
+  letter-spacing: 0.12em;
+}
+
+.chapter-page .chapter-view__title {
+  font-size: 18px;
+  color: rgba(244, 240, 230, 0.92);
+  text-shadow: 0 1px 4px rgba(0, 0, 0, 0.7);
+}
+
+/* 立绘：锚定左下、字幕条上方（cinematic 变体尺寸见 scene-styles.css） */
+.chapter-page .chapter-view__speaker {
+  margin: 0 0 calc(-1 * var(--space-sm)) var(--space-sm);
+  z-index: 2;
+}
+
+/* 叙事：底部字幕条——深色半透明 + 毛玻璃，白字衬线 */
+.chapter-page .chapter-view__narration {
+  background: rgba(8, 12, 18, 0.55);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: var(--radius-md);
+  padding: var(--space-md) var(--space-lg);
+  font-family: var(--font-serif);
+  font-size: 17px;
+  line-height: 1.85;
+  color: #f4f0e6;
+  text-shadow: 0 1px 2px rgba(0, 0, 0, 0.4);
+}
+
+.chapter-page .chapter-view__nested-hint {
+  color: rgba(244, 240, 230, 0.55);
+  text-shadow: 0 1px 2px rgba(0, 0, 0, 0.5);
+}
+
+/* 阶段独白 / NPC 内心戏 / 暗线角标：暗色同源风格 */
+.chapter-page .stage-monologue {
+  background: rgba(8, 12, 18, 0.45);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  border-color: rgba(255, 255, 255, 0.10);
+  border-left-color: rgba(255, 255, 255, 0.35);
+}
+
+.chapter-page .stage-monologue__label {
+  color: rgba(244, 240, 230, 0.55);
+}
+
+.chapter-page .stage-monologue__text {
+  color: rgba(244, 240, 230, 0.85);
+}
+
+.chapter-page .inner-voice {
+  background: rgba(8, 12, 18, 0.45);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  border-color: rgba(255, 255, 255, 0.25);
+}
+
+.chapter-page .inner-voice__npc {
+  color: #f4f0e6;
+}
+
+.chapter-page .inner-voice__scene,
+.chapter-page .inner-voice__label {
+  color: rgba(244, 240, 230, 0.55);
+}
+
+.chapter-page .inner-voice__surface,
+.chapter-page .inner-voice__truth {
+  color: rgba(244, 240, 230, 0.85);
+}
+
+.chapter-page .darkline-hint {
+  background: rgba(8, 12, 18, 0.5);
+  color: rgba(244, 240, 230, 0.75);
+  border-color: rgba(255, 255, 255, 0.15);
+}
+
+/* 选项卡：暗色玻璃——浮于场景之上而非问卷卡片 */
+.chapter-page .option-card {
+  background: rgba(10, 14, 20, 0.55);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  color: #f4f0e6;
+}
+
+.chapter-page .option-card:hover {
+  background: rgba(26, 33, 44, 0.72);
+  border-color: rgba(255, 255, 255, 0.34);
+}
+
+.chapter-page .option-card:active {
+  background: rgba(74, 111, 165, 0.42);
+  border-color: #8fb8ff;
+}
+
+.chapter-page .option-card:focus-visible {
+  outline: 2px solid #8fb8ff;
+  outline-offset: 2px;
+}
+
+.chapter-page .option-card__regulation {
+  color: rgba(244, 240, 230, 0.55);
+}
+
+.chapter-page .option-card__tier-badge {
+  color: rgba(244, 240, 230, 0.6);
+  border-color: rgba(255, 255, 255, 0.2);
+}
+
+.chapter-page .option-card__safe {
+  color: #bfe3c6;
+  background: rgba(46, 125, 78, 0.3);
+  border-color: rgba(120, 200, 150, 0.4);
+}
+
+/* 锁定态：更暗更淡 */
+.chapter-page .option-card[data-locked="true"],
+.chapter-page .option-card[data-locked="true"]:hover,
+.chapter-page .option-card[data-locked="true"]:active {
+  background: rgba(10, 14, 20, 0.35);
+  border-color: rgba(255, 255, 255, 0.08);
+  color: rgba(244, 240, 230, 0.4);
+}
+
+.chapter-page .option-card[data-locked="true"] .option-card__text {
+  color: rgba(244, 240, 230, 0.4);
+}
+
+.chapter-page .option-card__lock-micro,
+.chapter-page .option-card__lock-reason {
+  color: rgba(244, 240, 230, 0.45);
+}
+
+/* 触屏：点击后不残留悬停提亮 */
+@media (hover: none) {
+  .chapter-page .option-card:hover {
+    background: rgba(10, 14, 20, 0.55);
+    border-color: rgba(255, 255, 255, 0.14);
+  }
+}
+
+/* 移动端：立绘缩小、字幕字号收紧 */
+@media (max-width: 768px) {
+  .chapter-page .chapter-view {
+    padding-top: max(112px, calc(12 * var(--app-dvh)));
+  }
+
+  .chapter-page .chapter-view__narration {
+    font-size: 15px;
+  }
+
+  .chapter-page .character-portrait--cinematic .character-portrait__avatar {
+    width: 130px !important;
+    height: 155px !important;
+  }
+}
+
+/* ==================== 横屏选项横排（2026-09-18，不限高度） ====================
+   竖排 3 张选项卡在高大的横屏设备（平板/折叠屏，高度 >500px 不触发下方
+   紧凑布局）上会遮挡场景图。横屏一律改横向网格：容器够宽时 3 张一排，
+   窄屏自动折成 2 列。触摸目标 56px/15px、间距 12px 防误触。
+   注：原媒体查询已改为 html.landscape-wide 类（orientation.ts 同步），
+   以支持微信内"强制横屏"（物理竖屏 + CSS 旋转）复用同一套样式。 */
+html.landscape-wide .chapter-page .chapter-view__options {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+  gap: 12px;
+}
+
+html.landscape-wide .chapter-page .option-card {
+  padding: 12px var(--space-md);
+  min-height: 56px;
+  font-size: 15px;
+}
+
+/* ==================== 手机横屏紧凑布局（2026-09-15；类化改造 2026-09-18） ============
+   主访问形态为微信 H5 手机端；横屏下画面高度仅 ~375-430px，
+   关键帧为 3:2 横幅图天然契合。原则：内容沉底紧凑、叙事区限高可滚、
+   立绘缩小、顶部留白压缩。选项横排与触摸目标见上方横屏选项块。
+   2026-09-18：横屏触摸目标放大——"继续"可点区保底 72px；
+   原媒体查询改为 html.landscape-compact 类（orientation.ts 同步）。 */
+/* 容器：压缩顶部留白，内容更靠下铺满 */
+html.landscape-compact .chapter-page .chapter-view {
+  padding-top: 100px;
+  padding-bottom: var(--space-md);
+  max-width: 960px;
+}
+
+/* 场记板标题更紧凑 */
+html.landscape-compact .chapter-page .chapter-view__header {
+  top: max(58px, calc(52px + env(safe-area-inset-top)));
+  left: var(--space-md);
+}
+
+html.landscape-compact .chapter-page .chapter-view__title {
+  font-size: 14px;
+}
+
+html.landscape-compact .chapter-page .chapter-view__chapter {
+  font-size: 11px;
+}
+
+/* 立绘进一步缩小并绝对定位于左下（不占整行高度） */
+html.landscape-compact .chapter-page .character-portrait--cinematic .character-portrait__avatar {
+  width: 90px !important;
+  height: 105px !important;
+}
+
+html.landscape-compact .chapter-page .character-portrait--cinematic .character-portrait__name {
+  font-size: 10px;
+}
+
+html.landscape-compact .chapter-page .chapter-view__speaker {
+  position: absolute;
+  left: var(--space-md);
+  bottom: 0;
+  margin: 0;
+  z-index: 2;
+  pointer-events: none;
+}
+
+/* 叙事字幕条：限高可滚、字号收紧 */
+html.landscape-active .chapter-page .chapter-view__narration {
+  font-size: 14px;
+  line-height: 1.65;
+}
+.chapter-view__text {
+  position: relative;
+}
+html.landscape-active .chapter-view__text {
+  max-height: max(56px, calc(34 * var(--app-dvh) - 40px));
+  overflow-y: auto;
+  overflow-anchor: none;
+  overscroll-behavior: contain;
+}
+html.landscape-compact .chapter-page .chapter-view__narration {
+  font-size: 12.5px;
+  line-height: 1.6;
+  padding: var(--space-sm) var(--space-md);
+  margin-bottom: var(--space-sm);
+}
+
+/* "继续"可点区保底高度：拍数少时字幕条也有足够触发范围 */
+html.landscape-compact .chapter-page .chapter-view__narration--continuable {
+  min-height: 72px;
+}
+
+/* 横屏"继续"提示：底部醒目可点横条 */
+html.landscape-compact .chapter-page .chapter-view__continue-hint {
+  padding: var(--space-xs) var(--space-md);
+  font-size: 13px;
+}
+
+html.landscape-compact .chapter-page .stage-monologue,
+html.landscape-compact .chapter-page .inner-voice {
+  padding: var(--space-xs) var(--space-md);
+  margin-bottom: var(--space-sm);
+  font-size: 12px;
+}
+
+/* 后果时刻收拍条：限高紧凑 */
+html.landscape-compact .consequence-beat {
+  padding: var(--space-md);
+  padding-bottom: max(var(--space-md), env(safe-area-inset-bottom));
+}
+
+html.landscape-compact .consequence-beat__bar {
+  padding: var(--space-sm) var(--space-md);
+}
+
+html.landscape-compact .consequence-beat__text {
+  font-size: 14px;
+  line-height: 1.65;
+}
+
+/* 不占正文高度；sticky 兼容 CSS 旋转后的 root 滚动容器。 */
+.game-controls-anchor {
+  position: sticky;
+  top: 0;
+  height: 0;
+  z-index: calc(var(--z-transition) + 1);
+}
+.game-controls {
+  position: absolute;
+  top: max(4px, env(safe-area-inset-top));
+  left: max(8px, env(safe-area-inset-left));
+  right: max(8px, env(safe-area-inset-right));
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  pointer-events: none;
+}
+
+.game-controls__right {
+  display: flex;
+  gap: var(--space-xs);
+}
+
+.game-control {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 44px;
+  height: 44px;
+  flex-shrink: 0;
+  pointer-events: auto;
+  border: 1px solid rgba(255, 255, 255, 0.28);
+  border-radius: 8px;
+  background: rgba(8, 12, 18, 0.62);
+  color: rgba(255, 255, 255, 0.92);
+  padding: 0;
+  min-height: 44px;
+  font-size: 12px;
+  line-height: 1.2;
+  cursor: pointer;
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+}
+
+.game-control:hover,
+.game-control:focus-visible {
+  background: rgba(8, 12, 18, 0.84);
+  outline: 2px solid rgba(255, 255, 255, 0.7);
+  outline-offset: 2px;
+}
+
+.fullscreen-control {
+  position: relative;
+  display: inline-flex;
+}
+.fullscreen-control__message {
+  position: absolute;
+  top: calc(100% + 6px);
+  right: 0;
+  width: min(280px, 80vw);
+  z-index: calc(var(--z-transition) + 2);
+  padding: 10px 12px;
+  border-radius: var(--radius-sm);
+  background: rgba(8, 12, 18, 0.94);
+  color: #fff;
+  font-size: 12px;
+  line-height: 1.6;
+  text-align: left;
+}
+html.landscape-compact .game-control {
+  padding: 0;
+}
+
+.orientation-switch .orientation-switch__btn {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 44px;
+  height: 44px;
+  min-width: 44px;
+  padding: 0;
+  border-radius: 8px;
+}
+
+[data-tooltip]::after {
+  content: attr(data-tooltip);
+  position: absolute;
+  top: calc(100% + 7px);
+  right: 0;
+  padding: 5px 9px;
+  border-radius: 4px;
+  background: #202722;
+  color: #fff;
+  font-size: 12px;
+  line-height: 1.6;
+  white-space: nowrap;
+  pointer-events: none;
+  opacity: 0;
+  z-index: var(--z-tooltip);
+}
+.game-controls > [data-tooltip]::after { left: 0; right: auto; }
+[data-tooltip]:focus-visible::after { opacity: 1; }
+@media (hover: hover) {
+  [data-tooltip]:hover::after { opacity: 1; }
+}
+
+/* 无图回退：场景图加载失败时保证可读。 */
+
+.chapter-page .scene-background--no-image .chapter-view__chapter,
+.chapter-page .scene-background--no-image .chapter-view__title {
+  color: var(--text-primary);
+  text-shadow: none;
+}
+
+.chapter-page .scene-background--no-image .chapter-view__narration {
+  background: var(--bg-surface);
+  border-color: var(--border-subtle);
+  color: var(--text-primary);
+  text-shadow: none;
+}
+
+.chapter-page .scene-background--no-image .option-card {
+  background: var(--bg-surface);
+  border-color: var(--border-default);
+  color: var(--text-primary);
+  backdrop-filter: none;
+  -webkit-backdrop-filter: none;
+}
+
+.chapter-page .scene-background--no-image .option-card:hover {
+  background: var(--bg-muted);
+  border-color: var(--border-strong);
+}
+
+.chapter-page .scene-background--no-image .option-card[data-locked="true"],
+.chapter-page .scene-background--no-image .option-card[data-locked="true"]:hover {
+  background: var(--locked-bg);
+  border-color: var(--locked-border);
+  color: var(--locked-text);
+}
+
+.chapter-page .scene-background--no-image .option-card[data-locked="true"] .option-card__text,
+.chapter-page .scene-background--no-image .option-card__lock-micro,
+.chapter-page .scene-background--no-image .option-card__lock-reason {
+  color: var(--locked-text);
+}
+
+.chapter-page .scene-background--no-image .option-card__regulation,
+.chapter-page .scene-background--no-image .option-card__tier-badge,
+.chapter-page .scene-background--no-image .darkline-hint,
+.chapter-page .scene-background--no-image .chapter-view__nested-hint {
+  color: var(--text-tertiary);
+  border-color: var(--border-subtle);
+}
+
+.chapter-page .scene-background--no-image .stage-monologue,
+.chapter-page .scene-background--no-image .inner-voice {
+  background: var(--bg-muted);
+  border-color: var(--border-subtle);
+}
+
+.chapter-page .scene-background--no-image .stage-monologue__text,
+.chapter-page .scene-background--no-image .inner-voice__surface,
+.chapter-page .scene-background--no-image .inner-voice__truth {
+  color: var(--text-secondary);
+}
+
+.chapter-page .scene-background--no-image .inner-voice__npc {
+  color: var(--text-primary);
+}
+
+/* 多拍叙事（2026-09-14）：段落间距 + 继续提示 + 选项区末拍淡入 */
+.chapter-view__beat {
+  margin: 0 0 var(--space-sm);
+}
+
+.chapter-view__beat:last-of-type {
+  margin-bottom: 0;
+}
+
+.chapter-view__narration--continuable {
+  cursor: pointer;
+}
+
+.chapter-view__continue-hint {
+  display: block;
+  margin-top: var(--space-sm);
+  padding: var(--space-sm);
+  text-align: center;
+  font-size: 15px;
+  color: rgba(244, 240, 230, 0.6);
+  animation: continue-hint-pulse 1.6s ease-in-out infinite;
+}
+
+@keyframes continue-hint-pulse {
+  0%, 100% { opacity: 0.45; transform: translateY(0); }
+  50% { opacity: 1; transform: translateY(2px); }
+}
+
+@keyframes chapter-choices-enter {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.chapter-view__choices {
+  animation: chapter-choices-enter var(--duration-scene-enter) ease-out both;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .chapter-view__choices {
+    animation: none !important;
+  }
+
+  .chapter-view__continue-hint {
+    animation: none !important;
+  }
+}
+
+/* 无图回退：继续提示用浅色体系配色 */
+.chapter-page .scene-background--no-image .chapter-view__continue-hint {
+  color: var(--text-tertiary);
+}
+
+/* 后果时刻（2026-09-14）：选择后收拍——后果图 + 内心独白，点击继续 */
+.consequence-beat {
+  position: relative;
+  z-index: 2;
+  min-height: calc(100 * var(--app-vh));
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  align-items: center;
+  cursor: pointer;
+  padding: var(--space-lg) var(--space-md) var(--space-3xl);
+}
+
+.consequence-beat__bar {
+  max-width: 780px;
+  width: 100%;
+  background: rgba(8, 12, 18, 0.55);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: var(--radius-md);
+  padding: var(--space-md) var(--space-lg);
+  animation: chapter-choices-enter var(--duration-scene-enter) ease-out both;
+}
+
+.consequence-beat__text {
+  margin: 0;
+  font-family: var(--font-serif);
+  font-style: italic;
+  font-size: 17px;
+  line-height: 1.85;
+  color: #f4f0e6;
+  text-shadow: 0 1px 2px rgba(0, 0, 0, 0.4);
+}
+
+/* ============================ 减少动效偏好 ============================ */
+@media (prefers-reduced-motion: reduce) {
+  .chapter-view {
+    animation: none !important;
+  }
+
+  .option-card:active:not([data-locked="true"]) {
+    transform: none;
+  }
+
+  .option-card,
+  .option-card__regulation-tip,
+  .ending-view__restart,
+  .drunk-driving-overlay,
+  .drunk-driving-overlay__dismiss {
+    transition-duration: 0.01ms !important;
+    animation-duration: 0.01ms !important;
+  }
+}

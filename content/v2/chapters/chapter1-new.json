@@ -1,0 +1,36 @@
+{
+  "version": "v2.0",
+  "chapter": 1,
+  "title": "第一章·节前·萌芽（v2.0 新增选择点）",
+  "summary": "v2.0 新增内容：CP1-2B（妻子线第一环·妻子看到桌上的礼品）+ CP1-5（暗线D1·纪检组收到匿名举报信）。v2 扩展说明：option.effect.relations 为新增关系值字段（张伟信任/妻子怀疑/钱芳纠缠/组织关注，变化范围 -2~+2），需在 v2 schema 中扩展；darkLines 为暗线片段数组，玩家不可见、二周目解锁，与 choicePoints 并列存放。",
+  "choicePoints": [
+    {
+      "id": "CP1-2B",
+      "chapter": 1,
+      "title": "妻子看到桌上的礼品",
+      "narration": "晚上回到家，王雅芝正在收拾客厅，目光落在墙角那盒没拆的月饼和两罐茶叶上。她擦着手走过来，语气平常：『这些是什么？谁送的？咱家今年没买这个牌子的月饼啊。』你换鞋的动作顿了一下。",
+      "presentIf": "receivedCount>=1",
+      "options": [
+        { "id": "A", "type": "green", "text": "如实说明：『节前人家表示的心意，我想着不合适，明天就退回去。』和妻子商量后退回。", "effect": { "integrity": 4, "relations": { "wifeSuspicion": -1 } } },
+        { "id": "B", "type": "yellow", "text": "『同事给的，正常节礼往来，谁家过节不收点月饼。』岔开话题去陪儿子写作业。", "effect": { "integrity": -2, "relations": { "wifeSuspicion": 1 } } },
+        { "id": "C", "type": "orange", "text": "『单位发的福利，你别多问，帮我收好就行。』顺手把东西挪进储物间。", "effect": { "integrity": -4, "relations": { "wifeSuspicion": 2 } } }
+      ],
+      "regulationRefs": ["R-DS-88"]
+    }
+  ],
+  "darkLines": [
+    {
+      "id": "CP1-5",
+      "darkLineId": "D1",
+      "chapter": 1,
+      "title": "暗线D1：纪检组收到匿名举报信",
+      "type": "darkline",
+      "perspective": "组织视角（玩家不可见）",
+      "trigger": "receivedCount>=2",
+      "unlock": "二周目解锁",
+      "showTiming": "第1章结束后展示",
+      "content": "【暗线·纪检组办公室】\n\n陈组长翻开一封匿名举报信：『移动公司李明远，节前收受管理服务对象礼品……』\n\n陈组长皱眉：『中秋节前，这种举报很多。先记录，节后关注。』\n\n（屏幕上显示：组织关注度 +1）",
+      "effects": { "relations": { "orgAttention": 1 } }
+    }
+  ]
+}

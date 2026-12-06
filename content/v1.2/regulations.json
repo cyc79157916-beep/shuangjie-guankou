@@ -1,0 +1,200 @@
+{
+  "version": "v1.2",
+  "source": "党纪法规引用清单-v1.2.md（设计侧逐条提取）",
+  "note": "引擎仅用于结局『法规对照』渲染 + 审计留痕；不解析条款含义，原样展示字段。verifyStatus 一律为待核实/待确认状态，待纪检/法务回填后方可改为『已审签』。",
+  "regulations": [
+    {
+      "id": "R-DS-33",
+      "name": "《中国共产党纪律处分条例》（2024修订）",
+      "article": "第33条",
+      "clauseTitle": "因犯罪受刑罚的处分",
+      "linkedChoicePoints": [
+        "CP4-4",
+        "E6"
+      ],
+      "applicableOutcome": "E6 依据之一（醉驾等犯罪受刑罚后党纪处分）",
+      "verifyStatus": "待纪检/法务核实（对照2024修订版《条例》）"
+    },
+    {
+      "id": "R-DS-56",
+      "name": "《中国共产党纪律处分条例》（2024修订）",
+      "article": "第56条",
+      "clauseTitle": "对抗组织审查",
+      "linkedChoicePoints": [
+        "CP5-1",
+        "CP5-3",
+        "CP5-4",
+        "CP5-5"
+      ],
+      "applicableOutcome": "E5（第56/103/128/134条）；E6 关联",
+      "verifyStatus": "待纪检/法务核实（对照2024修订版《条例》）"
+    },
+    {
+      "id": "R-DS-77",
+      "name": "《中国共产党纪律处分条例》（2024修订）",
+      "article": "第77条",
+      "clauseTitle": "跑官要官",
+      "linkedChoicePoints": [
+        "CP1-2",
+        "CP2-3"
+      ],
+      "applicableOutcome": "附录B列示（结局矩阵未单列对应，待核实归属档次）",
+      "verifyStatus": "待纪检/法务核实（对照2024修订版《条例》）"
+    },
+    {
+      "id": "R-DS-86",
+      "name": "《中国共产党纪律处分条例》（2024修订）",
+      "article": "第86条",
+      "clauseTitle": "为他人谋取利益",
+      "linkedChoicePoints": [
+        "CP2-2",
+        "CP2-3",
+        "CP2-5"
+      ],
+      "applicableOutcome": "附录B列示（利益输送依据）",
+      "verifyStatus": "待纪检/法务核实（对照2024修订版《条例》）"
+    },
+    {
+      "id": "R-DS-88",
+      "name": "《中国共产党纪律处分条例》（2024修订）",
+      "article": "第88条",
+      "clauseTitle": "违规收受礼品礼金",
+      "linkedChoicePoints": [
+        "CP1-1",
+        "CP1-3",
+        "CP1-4",
+        "CP2-1",
+        "CP2-4",
+        "CP3-1",
+        "CP3-2"
+      ],
+      "applicableOutcome": "E2（情节轻微）/ E3（第88、92条）/ E4（第88、112条）依据",
+      "verifyStatus": "待纪检/法务核实（对照2024修订版《条例》）"
+    },
+    {
+      "id": "R-DS-92",
+      "name": "《中国共产党纪律处分条例》（2024修订）",
+      "article": "第92条",
+      "clauseTitle": "违规接受宴请",
+      "linkedChoicePoints": [
+        "CP2-5",
+        "CP4-1"
+      ],
+      "applicableOutcome": "E3（第88、92条）/ E4（第88、112条）依据",
+      "verifyStatus": "待纪检/法务核实（对照2024修订版《条例》）"
+    },
+    {
+      "id": "R-DS-103",
+      "name": "《中国共产党纪律处分条例》（2024修订）",
+      "article": "第103条",
+      "clauseTitle": "赌博",
+      "linkedChoicePoints": [
+        "CP4-3"
+      ],
+      "applicableOutcome": "E5 依据（第56、103、128、134条）",
+      "verifyStatus": "待纪检/法务核实（对照2024修订版《条例》）"
+    },
+    {
+      "id": "R-DS-112",
+      "name": "《中国共产党纪律处分条例》（2024修订）",
+      "article": "第112条",
+      "clauseTitle": "违规使用公车",
+      "linkedChoicePoints": [
+        "CP2-6"
+      ],
+      "applicableOutcome": "E4 依据（第88、112条）",
+      "verifyStatus": "待纪检/法务核实（对照2024修订版《条例》）"
+    },
+    {
+      "id": "R-DS-128",
+      "name": "《中国共产党纪律处分条例》（2024修订）",
+      "article": "第128条",
+      "clauseTitle": "泄露工作秘密",
+      "linkedChoicePoints": [
+        "CP4-2"
+      ],
+      "applicableOutcome": "E5 依据（第56、103、128、134条）",
+      "verifyStatus": "待纪检/法务核实（对照2024修订版《条例》）"
+    },
+    {
+      "id": "R-DS-134",
+      "name": "《中国共产党纪律处分条例》（2024修订）",
+      "article": "第134条",
+      "clauseTitle": "生活作风",
+      "linkedChoicePoints": [
+        "CP3-3",
+        "CP4-5",
+        "CP5-4"
+      ],
+      "applicableOutcome": "E5 依据（钱芳线）；E3~E6 支线回顾单列",
+      "verifyStatus": "待纪检/法务核实（对照2024修订版《条例》）；呈现尺度见《钱芳线尺度评估-v1.2.md》"
+    },
+    {
+      "id": "R-ZYB-ALL",
+      "name": "《中央八项规定》",
+      "article": "全文精神",
+      "clauseTitle": "中央八项规定精神",
+      "linkedChoicePoints": [
+        "全案贯穿"
+      ],
+      "applicableOutcome": "贯穿全案（纪律基调依据）",
+      "verifyStatus": "待法务核实（对照现行有效规定）"
+    },
+    {
+      "id": "R-XF-133-1",
+      "name": "《刑法》",
+      "article": "第133条之一",
+      "clauseTitle": "危险驾驶罪",
+      "linkedChoicePoints": [
+        "CP4-4"
+      ],
+      "applicableOutcome": "E6（一票否决·醉驾入罪）",
+      "verifyStatus": "待法务核实（对照现行有效《刑法》）"
+    },
+    {
+      "id": "R-XF-385",
+      "name": "《刑法》",
+      "article": "第385条",
+      "clauseTitle": "受贿罪",
+      "linkedChoicePoints": [
+        "E5",
+        "E6"
+      ],
+      "applicableOutcome": "E5 / E6（受贿入罪依据）",
+      "verifyStatus": "待法务核实（对照现行有效《刑法》）"
+    },
+    {
+      "id": "R-JC-22",
+      "name": "《监察法》",
+      "article": "第22条",
+      "clauseTitle": "留置",
+      "linkedChoicePoints": [
+        "E6"
+      ],
+      "applicableOutcome": "E6（留置措施依据）",
+      "verifyStatus": "待法务核实（对照现行有效《监察法》）"
+    },
+    {
+      "id": "R-GAJ-70",
+      "name": "《治安管理处罚法》",
+      "article": "第70条",
+      "clauseTitle": "赌博",
+      "linkedChoicePoints": [
+        "CP4-3"
+      ],
+      "applicableOutcome": "CP4-3（赌博治安处罚依据）",
+      "verifyStatus": "待法务核实（对照现行有效《治安管理处罚法》）"
+    },
+    {
+      "id": "R-DS-94",
+      "name": "《中国共产党纪律处分条例》（2024修订）",
+      "article": "第94条",
+      "clauseTitle": "赌博（v3.1 审核口径）",
+      "linkedChoicePoints": [
+        "CP4-3"
+      ],
+      "applicableOutcome": "CP4-3（赌博党纪处分依据；v3.1 审核意见书指定引用第94条）",
+      "verifyStatus": "⚠️ 待纪检/法务核实（与 v1.2 清单第103条口径不一致，以最终合规复核为准）"
+    }
+  ]
+}

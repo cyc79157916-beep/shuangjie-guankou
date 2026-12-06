@@ -1,0 +1,232 @@
+{
+  "results": [
+    {
+      "name": "desktop",
+      "screen": "welcome",
+      "width": 1440,
+      "height": 1000,
+      "overflow": false,
+      "verticalOverflow": false,
+      "broken": 0
+    },
+    {
+      "name": "desktop",
+      "screen": "home",
+      "width": 1440,
+      "height": 1000,
+      "overflow": false,
+      "verticalOverflow": false,
+      "broken": 0
+    },
+    {
+      "name": "desktop",
+      "screen": "stage",
+      "width": 1440,
+      "height": 1000,
+      "overflow": false,
+      "verticalOverflow": false,
+      "broken": 0
+    },
+    {
+      "name": "desktop",
+      "screen": "ending",
+      "width": 1440,
+      "height": 1000,
+      "overflow": false,
+      "verticalOverflow": false,
+      "broken": 0
+    },
+    {
+      "name": "mobile",
+      "screen": "welcome",
+      "width": 390,
+      "height": 844,
+      "overflow": false,
+      "verticalOverflow": true,
+      "broken": 0
+    },
+    {
+      "name": "mobile",
+      "screen": "home",
+      "width": 390,
+      "height": 844,
+      "overflow": false,
+      "verticalOverflow": true,
+      "broken": 0
+    },
+    {
+      "name": "mobile",
+      "screen": "stage",
+      "width": 390,
+      "height": 844,
+      "overflow": false,
+      "verticalOverflow": true,
+      "broken": 0
+    },
+    {
+      "name": "mobile",
+      "screen": "ending",
+      "width": 390,
+      "height": 844,
+      "overflow": false,
+      "verticalOverflow": true,
+      "broken": 0
+    },
+    {
+      "name": "portrait-small",
+      "screen": "welcome",
+      "width": 375,
+      "height": 667,
+      "overflow": false,
+      "verticalOverflow": true,
+      "broken": 0
+    },
+    {
+      "name": "portrait-small",
+      "screen": "home",
+      "width": 375,
+      "height": 667,
+      "overflow": false,
+      "verticalOverflow": true,
+      "broken": 0
+    },
+    {
+      "name": "portrait-small",
+      "screen": "stage",
+      "width": 375,
+      "height": 667,
+      "overflow": false,
+      "verticalOverflow": true,
+      "broken": 0
+    },
+    {
+      "name": "portrait-small",
+      "screen": "ending",
+      "width": 375,
+      "height": 667,
+      "overflow": false,
+      "verticalOverflow": true,
+      "broken": 0
+    },
+    {
+      "name": "landscape",
+      "screen": "welcome",
+      "width": 844,
+      "height": 390,
+      "overflow": false,
+      "verticalOverflow": false,
+      "broken": 0
+    },
+    {
+      "name": "landscape",
+      "screen": "home",
+      "width": 844,
+      "height": 390,
+      "overflow": false,
+      "verticalOverflow": false,
+      "broken": 0
+    },
+    {
+      "name": "landscape",
+      "screen": "stage",
+      "width": 844,
+      "height": 390,
+      "overflow": false,
+      "verticalOverflow": false,
+      "broken": 0
+    },
+    {
+      "name": "landscape",
+      "screen": "ending",
+      "width": 844,
+      "height": 390,
+      "overflow": false,
+      "verticalOverflow": false,
+      "broken": 0
+    },
+    {
+      "name": "landscape-small",
+      "screen": "welcome",
+      "width": 667,
+      "height": 375,
+      "overflow": false,
+      "verticalOverflow": false,
+      "broken": 0
+    },
+    {
+      "name": "landscape-small",
+      "screen": "home",
+      "width": 667,
+      "height": 375,
+      "overflow": false,
+      "verticalOverflow": false,
+      "broken": 0
+    },
+    {
+      "name": "landscape-small",
+      "screen": "stage",
+      "width": 667,
+      "height": 375,
+      "overflow": false,
+      "verticalOverflow": false,
+      "broken": 0
+    },
+    {
+      "name": "landscape-small",
+      "screen": "ending",
+      "width": 667,
+      "height": 375,
+      "overflow": false,
+      "verticalOverflow": false,
+      "broken": 0
+    },
+    {
+      "name": "tablet",
+      "screen": "welcome",
+      "width": 1024,
+      "height": 768,
+      "overflow": false,
+      "verticalOverflow": false,
+      "broken": 0
+    },
+    {
+      "name": "tablet",
+      "screen": "home",
+      "width": 1024,
+      "height": 768,
+      "overflow": false,
+      "verticalOverflow": false,
+      "broken": 0
+    },
+    {
+      "name": "tablet",
+      "screen": "stage",
+      "width": 1024,
+      "height": 768,
+      "overflow": false,
+      "verticalOverflow": false,
+      "broken": 0
+    },
+    {
+      "name": "tablet",
+      "screen": "ending",
+      "width": 1024,
+      "height": 768,
+      "overflow": false,
+      "verticalOverflow": false,
+      "broken": 0
+    }
+  ],
+  "errors": [],
+  "interactions": [
+    "registration validation",
+    "registration to home",
+    "chapter selection and stage summary",
+    "ending variants",
+    "review tabs",
+    "keyboard tabs",
+    "restart",
+    "dialog"
+  ],
+  "status": "passed"
+}

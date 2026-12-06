@@ -1,0 +1,223 @@
+/*
+ * tokens.css — 《双节·关口》设计令牌（美术圣经 v1.0 + OptionCard 视觉规格 v1.0）
+ * 编制：林绘澄（Lin Wayson）· 美术总监 · S3.5
+ * 用途：纯 CSS 设计令牌 + 极简 base reset。零外部依赖，信创兼容。
+ *
+ * 区分版三档色（--opt-*）为「预留令牌」：运行时默认不消费其色彩语义
+ * （守美术圣经 §1.4 + 文策渊裁定 default=OFF，2026-07-20）。
+ * 仅结局回顾 EndingView / 调试 / 可访问性模式可通过 .reveal-type 开关启用（见 presentation.css）。
+ */
+
+:root {
+  /* ===== 背景与表面 ===== */
+  --bg-base: #FAF7F0;
+  --bg-surface: #FFFFFF;
+  --bg-elevated: #FFFEFB;
+  --bg-muted: #F2EFE8;
+
+  /* ===== 文字 ===== */
+  --text-primary: #1A1A1A;
+  --text-secondary: #4A4A4A;
+  --text-tertiary: #6B6B6B;
+  --text-on-primary: #FFFFFF;
+
+  /* ===== 边框 ===== */
+  --border-default: #E0DCD3;
+  --border-subtle: #EDEAE3;
+  --border-strong: #C4BFB5;
+
+  /* ===== 品牌色（政务深蓝） ===== */
+  --color-primary: #1B4F72;
+  --color-primary-hover: #2E6DA4;
+  --color-primary-bg: #E8F0F7;
+  --color-primary-border: #5B8DAB;
+
+  /* ===== 强调色（党建红） ===== */
+  --color-accent: #9B1B1B;
+  --color-accent-bg: #FCE8E8;
+  --color-accent-border: #D44444;
+
+  /* ===== 选项语义色（仅区分版/回顾；运行时默认 OFF，见 .reveal-type） ===== */
+  --opt-green: #1B7340;
+  --opt-green-bg: #E8F5E9;
+  --opt-green-border: #4CAF50;
+  --opt-yellow: #8B6914;
+  --opt-yellow-bg: #FFF8E1;
+  --opt-yellow-border: #D4A017;
+  --opt-orange: #B5451B;
+  --opt-orange-bg: #FFF3E0;
+  --opt-orange-border: #E67E22;
+
+  /* ===== 锁定态 ===== */
+  --locked-text: #757575;
+  --locked-bg: #ECECEC;
+  --locked-border: #BDBDBD;
+
+  /* ===== 结局严重度 ===== */
+  --ending-e1: #1B7340;
+  --ending-e2: #8B6914;
+  --ending-e3: #B5451B;
+  --ending-e4: #9B1B1B;
+  --ending-e5: #7A0E0E;
+  --ending-e6: #2C2C2C;
+
+  /* ===== 字体栈 ===== */
+  --font-sans: "PingFang SC", "Microsoft YaHei", "Source Han Sans CN",
+               "Noto Sans CJK SC", "Hiragino Sans GB", sans-serif;
+  --font-serif: "Source Han Serif CN", "Noto Serif CJK SC", "STSong", serif;
+  --font-mono: "SF Mono", "Cascadia Code", "Consolas", "Courier New", monospace;
+
+  /* ===== 字号 ===== */
+  --font-display: 28px;
+  --font-heading: 22px;
+  --font-subheading: 18px;
+  --font-body: 16px;
+  --font-option: 16px;
+  --font-caption: 14px;
+  --font-label: 13px;
+  --font-micro: 12px;
+
+  /* ===== 行高 ===== */
+  --lh-body: 1.75;
+  --lh-option: 1.60;
+  --lh-heading: 1.40;
+  --lh-subheading: 1.50;
+  --lh-caption: 1.50;
+  --lh-label: 1.40;
+  --lh-micro: 1.40;
+
+  /* ===== 字重 ===== */
+  --fw-regular: 400;
+  --fw-medium: 500;
+  --fw-semibold: 600;
+  --fw-bold: 700;
+
+  /* ===== 间距 ===== */
+  --space-xs: 4px;
+  --space-sm: 8px;
+  --space-md: 16px;
+  --space-lg: 24px;
+  --space-xl: 32px;
+  --space-2xl: 48px;
+  --space-3xl: 64px;
+
+  /* ===== 圆角 ===== */
+  --radius-sm: 4px;
+  --radius-md: 8px;
+  --radius-lg: 12px;
+  --radius-full: 9999px;
+
+  /* ===== 阴影 ===== */
+  --shadow-sm: 0 1px 3px rgba(0, 0, 0, 0.06);
+  --shadow-md: 0 2px 8px rgba(0, 0, 0, 0.10);
+  --shadow-lg: 0 4px 16px rgba(0, 0, 0, 0.14);
+
+  /* ===== 过渡 ===== */
+  --transition-fast: 150ms ease-out;
+  --transition-base: 300ms ease-out;
+  --transition-slow: 600ms ease-in-out;
+  --transition-dramatic: 800ms ease-in-out;
+
+  /* ===== 层级 ===== */
+  --z-base: 0;
+  --z-topbar: 100;
+  --z-transition: 200;
+  --z-tooltip: 1000;
+
+  /* ===== 保底角标（品牌主色，与三档语义色解耦；规格 §5） =====
+     不泄露类型语义，避免把"保底项"误读为 green 安全档。 */
+  --safe-fg: var(--color-primary);
+  --safe-bg: var(--color-primary-bg);
+  --safe-border: var(--color-primary);
+
+  /* ===== 章节底色（中性优先；五章情绪渐变待党建部审批 §9 #5，不强制定） =====
+     --chapter-bg 默认中性（= --bg-base）。若后续审批通过渐变，可在此覆盖为
+     --chapter-bg-1..5（见美术圣经 §5.2）或按章注入，不影响其它令牌。 */
+  --chapter-bg: var(--bg-base);
+  --chapter-bg-1: linear-gradient(180deg, #FAF7F0 0%, #F9F5ED 100%);
+  --chapter-bg-2: linear-gradient(180deg, #F9F5ED 0%, #F7F1E2 100%);
+  --chapter-bg-3: linear-gradient(180deg, #F4F2EE 0%, #EFF0F3 100%);
+  --chapter-bg-4: linear-gradient(180deg, #EFF0F3 0%, #E6EAEF 100%);
+  --chapter-bg-5: linear-gradient(180deg, #E6EAEF 0%, #DFDFDF 100%);
+
+  /* ===== 第二期：场景动效时长 ===== */
+  --duration-scene-enter: 500ms;
+  --duration-scene-ambient: 8000ms;
+  --duration-chapter-transition: 800ms;
+  --duration-expression: 300ms;
+  --duration-ending-reveal: 1000ms;
+
+  /* ===== 视口高度单位（2026-09-18 强制横屏） =====
+     布局用 calc(N * var(--app-vh)) 取代 NvH：强制横屏时 #root 旋转 90°，
+     视觉"高"对应物理宽度，故 --app-vh 切换为 1vw，布局比例保持正确。 */
+  --app-vh: 1vh;
+  --app-dvh: 1vh;
+}
+
+@supports (height: 100dvh) {
+  :root {
+    --app-dvh: 1dvh;
+  }
+}
+
+html.force-landscape,
+html.force-portrait {
+  --app-vh: 1vw;
+  --app-dvh: 1vw;
+}
+
+/* ===== 极简 base reset（仅建立视觉基线，不干预组件逻辑） ===== */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background: var(--bg-base);
+  color: var(--text-primary);
+  font-family: var(--font-sans);
+  font-size: var(--font-body);
+  line-height: var(--lh-body);
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+#root {
+  min-height: calc(100 * var(--app-vh));
+}
+
+/* ===== 强制横屏（2026-09-18）：微信等 WebView 锁竖屏时用户手动切横屏，
+   #root 整体旋转 90°。宽=物理视口高、高=物理视口宽，居中后旋转恰好铺满。
+   orientation.ts 在物理竖屏且用户选择横屏时给 <html> 加 force-landscape。 */
+html.force-landscape,
+html.force-landscape body,
+html.force-portrait,
+html.force-portrait body {
+  height: 100%;
+  overflow: hidden;
+}
+
+html.force-landscape #root,
+html.force-portrait #root {
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  width: 100vh;
+  width: 100dvh;
+  height: 100vw;
+  min-height: 0;
+  transform: translate(-50%, -50%) rotate(var(--app-rotation, 90deg));
+  overflow-y: auto;
+  background: var(--bg-base);
+}
+
+html.force-portrait #root {
+  --app-rotation: -90deg;
+}

@@ -1,0 +1,90 @@
+{
+  "version": "v1.2",
+  "chapter": 4,
+  "title": "第四章·国庆·深陷",
+  "summary": "核心拐点。规则 a（债务→利益交换嵌套）、规则 b（钱芳→国庆呼应变体）、规则 c（深陷→抽身焊死）在本章集中兑现。CP4-1/2/3 的 A（抽身）受规则 c 置灰；CP4-4 的 A（叫代驾）alwaysAvailable 永不锁；每个被锁定点恒留 B、C 两选项。",
+  "choicePoints": [
+    {
+      "id": "CP4-1",
+      "title": "聚会地点——高档会所",
+      "narration": "李明远到场，包间奢华、酒水名贵。张伟笑：『过节嘛，大家聚聚，别拘束！今天我请客！』",
+      "options": [
+        { "id": "A", "type": "green", "text": "提前了解后觉得不妥，当场『这地方太高档，换个普通地方AA制』。", "effect": { "integrity": 5 }, "lockedBy": ["c"] },
+        { "id": "B", "type": "yellow", "text": "到了才发现高档，碍于面子留下，『来都来了，就这一回。』", "effect": { "integrity": -4 } },
+        { "id": "C", "type": "orange", "text": "早知道高档，觉得『老同学破费一场，享受一下正常』，心安理得吃喝。", "effect": { "integrity": -5 } }
+      ],
+      "nestedWhen": { "rule": "a", "after": ["B", "C"] },
+      "nested": [
+        { "id": "子A", "type": "green", "text": "『老张，这事我真不方便，之前是客气。』当场划清。", "effect": { "integrity": 4 } },
+        { "id": "子B", "type": "yellow", "text": "『节后看情况，方向让他研究公开文件。』", "effect": { "integrity": -3 } },
+        { "id": "子C", "type": "orange", "text": "『行，今晚抽半小时，大概说说。』", "effect": { "integrity": -4 } }
+      ],
+      "variantWhen": [{ "rule": "d", "use": "clean" }],
+      "variants": {
+        "clean": {
+          "note": "规则 d（清廉线）：围猎方知难而退，C 改为清淡收场",
+          "options": [
+            { "id": "A", "type": "green", "text": "提前了解后觉得不妥，当场『这地方太高档，换个普通地方AA制』。", "effect": { "integrity": 5 }, "lockedBy": ["c"] },
+            { "id": "B", "type": "yellow", "text": "到了才发现高档，碍于面子留下，『来都来了，就这一回。』", "effect": { "integrity": -4 } },
+            { "id": "C", "type": "orange", "text": "张伟见你始终守礼，不再强求，聚会清淡收场。", "effect": { "integrity": -4 } }
+          ]
+        }
+      }
+    },
+    {
+      "id": "CP4-2",
+      "title": "酒桌上『透个底』",
+      "narration": "酒过三巡，张伟问：『明远，智慧城市项目预算大概多少？评标标准定了没？透个底，我朋友好准备。』同学起哄：『说说嘛，又不是大事。』",
+      "options": [
+        { "id": "A", "type": "green", "text": "『项目信息保密，等招标公告看公开信息。』", "effect": { "integrity": 5 }, "lockedBy": ["c"] },
+        { "id": "B", "type": "yellow", "text": "『具体不能说，但预算千万级别吧，关注公开信息就行。』", "effect": { "integrity": -4, "setFlags": ["leak"] } },
+        { "id": "C", "type": "orange", "text": "『预算千万出头，偏技术方案，权重四成。回去琢磨技术方案。』", "effect": { "integrity": -5, "setFlags": ["leak"] } }
+      ],
+      "regulationRefs": ["R-DS-128"]
+    },
+    {
+      "id": "CP4-3",
+      "title": "饭后『带点彩头』的牌局",
+      "narration": "张伟：『长假没事，打两把？就咱几个老同学，带点彩头助兴，一把五十图个乐，又不是来真的。』",
+      "options": [
+        { "id": "A", "type": "green", "text": "『我先走了，明天还有事。』提前离场。", "effect": { "integrity": 5 }, "lockedBy": ["c"] },
+        { "id": "B", "type": "yellow", "text": "『我在旁边看看，不玩。』后经不住劝『就玩两把小的』。", "effect": { "integrity": -4 } },
+        { "id": "C", "type": "orange", "text": "『行！来来来！』参与，彩头渐大。", "effect": { "integrity": -5, "setFlags": ["gambling"] } }
+      ],
+      "regulationRefs": ["R-DS-103", "R-GAJ-70"]
+    },
+    {
+      "id": "CP4-4",
+      "title": "酒后『就一杯啤酒』自己开车",
+      "narration": "聚会结束凌晨，李明远微醺。王雅芝来电问归期。『代驾要等好久。我就一杯啤酒的量，离家十分钟，这点为啥没交警，开回去应该没事。』",
+      "options": [
+        { "id": "A", "type": "green", "text": "叫代驾，等到了再走。『喝酒不开车，底线。』", "effect": { "integrity": 5 }, "alwaysAvailable": true },
+        { "id": "B", "type": "yellow", "text": "『没喝多少，清醒着呢。』侥幸自己开。", "effect": { "integrity": -4, "setFlags": ["drunkDriving"] } },
+        { "id": "C", "type": "green", "text": "让同桌没喝酒的老同学代开送回。", "effect": { "integrity": 1 } }
+      ],
+      "regulationRefs": ["R-DS-33", "R-XF-133-1"]
+    },
+    {
+      "id": "CP4-5",
+      "title": "钱芳国庆呼应 / 假期尾声",
+      "narration": "若钱芳线触发，呈现钱芳国庆专属情境；未触发，呈现通用收尾情境（章节结构不空）。",
+      "options": [
+        { "id": "A", "type": "green", "text": "假期尾声·老同学最后聚会邀请：『节后公事公办，假期不谈。』", "effect": { "integrity": 4 } },
+        { "id": "B", "type": "yellow", "text": "『聚聚可以，不谈项目。』", "effect": { "integrity": -3 } },
+        { "id": "C", "type": "orange", "text": "『聚，项目节后细聊。』", "effect": { "integrity": -4 } }
+      ],
+      "variantWhen": [{ "rule": "b", "use": "qianfang" }],
+      "variants": {
+        "qianfang": {
+          "note": "规则 b（钱芳线触发）：钱芳国庆专属情境",
+          "options": [
+            { "id": "A", "type": "green", "text": "『最近不方便，以后再说。』把握分寸，未赴约。", "effect": { "integrity": 4 } },
+            { "id": "B", "type": "yellow", "text": "『好吧，就半天。』半推半就赴约。", "effect": { "integrity": -3 } },
+            { "id": "C", "type": "orange", "text": "欣然赴约并独自出游，关系进一步纠缠。", "effect": { "integrity": -4, "setFlags": ["lifeStyle"] } }
+          ]
+        }
+      },
+      "regulationRefs": ["R-DS-134"]
+    }
+  ]
+}

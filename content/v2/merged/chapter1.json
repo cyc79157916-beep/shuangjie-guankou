@@ -1,0 +1,214 @@
+{
+  "version": "v2.0",
+  "chapter": 1,
+  "title": "第一章·节前·萌芽",
+  "summary": "风险起点。所有选项『能说服自己』。埋下张伟特产线第一环（CP1-3）与妻子线第一环（CP1-2）。本章无 7 位关键标志被置位，是规则 a/c/d 派生的输入源。 [v2.0扩展：新增1个CP + 1个暗线]",
+  "choicePoints": [
+    {
+      "id": "CP1-1",
+      "title": "办公室·桌上的节前『心意』",
+      "narration": "九月中了，双节越来越近。办公室里送礼的、打招呼的明显多起来。同事老周探头：『明远，你桌上够热闹的。过节嘛，人家表示一下心意，正常的。』",
+      "options": [
+        {
+          "id": "A",
+          "type": "green",
+          "text": "退回去，只留自己买的。『规矩不能破，节前更得注意。』",
+          "effect": {
+            "integrity": 5
+          }
+        },
+        {
+          "id": "B",
+          "type": "yellow",
+          "text": "留土特产（『不值几个钱』），退掉购物卡和礼盒。",
+          "effect": {
+            "integrity": -2,
+            "received": true
+          }
+        },
+        {
+          "id": "C",
+          "type": "orange",
+          "text": "一起留下，回头给父母寄去。『收了也不算什么，回个礼就行。』",
+          "effect": {
+            "integrity": -4,
+            "received": true
+          }
+        }
+      ],
+      "regulationRefs": [
+        "R-DS-88"
+      ]
+    },
+    {
+      "id": "CP1-2",
+      "title": "回家路上·妻子的电话",
+      "narration": "王雅芝：『今天接孩子，听王老师说她老公提了副处，单位还分了大房子。我不是攀比啊，就是孩子大了，咱家客厅坐都坐不下几个人……』",
+      "options": [
+        {
+          "id": "A",
+          "type": "green",
+          "text": "『靠自己，该有的会有的。房子够住就好。』",
+          "effect": {
+            "integrity": 3
+          }
+        },
+        {
+          "id": "B",
+          "type": "yellow",
+          "text": "沉默几秒，『嗯……我知道了。』心里不是滋味。",
+          "effect": {
+            "integrity": -3
+          }
+        },
+        {
+          "id": "C",
+          "type": "orange",
+          "text": "『节后我想想办法，认识几个人。』话到嘴边收住。",
+          "effect": {
+            "integrity": -4
+          }
+        }
+      ],
+      "regulationRefs": [
+        "R-DS-77"
+      ]
+    },
+    {
+      "id": "CP1-2B",
+      "chapter": 1,
+      "title": "妻子看到桌上的礼品",
+      "narration": "晚上回到家，王雅芝正在收拾客厅，目光落在墙角那盒没拆的月饼和两罐茶叶上。她擦着手走过来，语气平常：『这些是什么？谁送的？咱家今年没买这个牌子的月饼啊。』你换鞋的动作顿了一下。",
+      "presentIf": "receivedCount>=1",
+      "options": [
+        {
+          "id": "A",
+          "type": "green",
+          "text": "如实说明：『节前人家表示的心意，我想着不合适，明天就退回去。』和妻子商量后退回。",
+          "effect": {
+            "integrity": 4,
+            "relations": {
+              "wifeSuspicion": -1
+            }
+          }
+        },
+        {
+          "id": "B",
+          "type": "yellow",
+          "text": "『同事给的，正常节礼往来，谁家过节不收点月饼。』岔开话题去陪儿子写作业。",
+          "effect": {
+            "integrity": -2,
+            "relations": {
+              "wifeSuspicion": 1
+            }
+          }
+        },
+        {
+          "id": "C",
+          "type": "orange",
+          "text": "『单位发的福利，你别多问，帮我收好就行。』顺手把东西挪进储物间。",
+          "effect": {
+            "integrity": -4,
+            "relations": {
+              "wifeSuspicion": 2
+            }
+          }
+        }
+      ],
+      "regulationRefs": [
+        "R-DS-88"
+      ]
+    },
+    {
+      "id": "CP1-3",
+      "title": "老同学张伟来电『寄点特产』",
+      "narration": "张伟：『双节快到了，我弄了点腊肉、山里的菌子，不值钱。中秋前寄家里去，咱俩什么交情。』（因果链：此处选 B/C 即建立『人情债务』第一环，第四章由规则 a 解锁『利益交换』）",
+      "options": [
+        {
+          "id": "A",
+          "type": "green",
+          "text": "『心意领了，东西真不用寄，见面喝杯茶就行。』婉拒。",
+          "effect": {
+            "integrity": 5
+          }
+        },
+        {
+          "id": "B",
+          "type": "yellow",
+          "text": "『那……行吧，寄点尝尝就行，别破费。』",
+          "effect": {
+            "integrity": -2,
+            "received": true
+          }
+        },
+        {
+          "id": "C",
+          "type": "orange",
+          "text": "『哈哈客气啥，寄吧，我家那口子爱吃腊味。』爽快应下。",
+          "effect": {
+            "integrity": -3,
+            "received": true
+          }
+        }
+      ],
+      "regulationRefs": [
+        "R-DS-88"
+      ]
+    },
+    {
+      "id": "CP1-4",
+      "title": "同事老周的『顺水人情』",
+      "narration": "次日，老周拎着两盒茶叶放你桌上：『明远，一点小意思，节前的一点儿心意，咱俩谁跟谁。你要不收就是看不起我。』",
+      "options": [
+        {
+          "id": "A",
+          "type": "green",
+          "text": "『老周，心意我领，茶叶你拿回去，咱同事不兴这个。』",
+          "effect": {
+            "integrity": 4
+          }
+        },
+        {
+          "id": "B",
+          "type": "yellow",
+          "text": "『那……下不为例啊。』收下，想着『就两盒茶叶』。",
+          "effect": {
+            "integrity": -3,
+            "received": true
+          }
+        },
+        {
+          "id": "C",
+          "type": "orange",
+          "text": "『谢了老周，回头我那还有点别的给你。』一并收下并回礼。",
+          "effect": {
+            "integrity": -4,
+            "received": true
+          }
+        }
+      ],
+      "regulationRefs": [
+        "R-DS-88"
+      ]
+    }
+  ],
+  "darkLines": [
+    {
+      "id": "CP1-5",
+      "darkLineId": "D1",
+      "chapter": 1,
+      "title": "暗线D1：纪检组收到匿名举报信",
+      "type": "darkline",
+      "perspective": "组织视角（玩家不可见）",
+      "trigger": "receivedCount>=2",
+      "unlock": "二周目解锁",
+      "showTiming": "第1章结束后展示",
+      "content": "【暗线·纪检组办公室】\n\n陈组长翻开一封匿名举报信：『移动公司李明远，节前收受管理服务对象礼品……』\n\n陈组长皱眉：『中秋节前，这种举报很多。先记录，节后关注。』\n\n（屏幕上显示：组织关注度 +1）",
+      "effects": {
+        "relations": {
+          "orgAttention": 1
+        }
+      }
+    }
+  ]
+}

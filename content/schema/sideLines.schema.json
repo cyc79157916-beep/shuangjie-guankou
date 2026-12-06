@@ -1,0 +1,45 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "https://shuangjie-guanqian.local/schema/sideLines.schema.json",
+  "title": "SideLines（支线三级呼应锚点）",
+  "description": "用于校验 content/v1.2/sideLines.json 等支线载体。状态（未触发/苗头/深陷）由引擎从 GameState 推导，不存本文件。",
+  "type": "object",
+  "required": ["version", "source", "note", "sideLines"],
+  "additionalProperties": true,
+  "properties": {
+    "version": { "type": "string" },
+    "source": { "type": "string" },
+    "note": { "type": "string" },
+    "sideLines": {
+      "type": "array",
+      "description": "支线数组",
+      "items": {
+        "type": "object",
+        "required": ["id", "name", "icon", "anchors", "reviewTitle"],
+        "additionalProperties": true,
+        "properties": {
+          "id": { "type": "string", "description": "支线 id，如 qianfang" },
+          "name": { "type": "string", "description": "支线名称" },
+          "icon": { "type": "string", "description": "展示图标（emoji）" },
+          "triggeredByRule": { "type": "string", "description": "若为解锁型支线，指明触发它的规则 id，如 b" },
+          "stateDerivation": { "type": "string", "description": "状态推导说明（未触发/苗头/深陷）" },
+          "scaleNote": { "type": "string", "description": "呈现尺度把关说明" },
+          "anchors": {
+            "type": "array",
+            "description": "三级呼应锚点：埋线/推进/判定/呼应/收束",
+            "items": {
+              "type": "object",
+              "required": ["stage", "choicePoint"],
+              "additionalProperties": true,
+              "properties": {
+                "stage": { "type": "string", "description": "阶段，如 埋线/第一级呼应" },
+                "choicePoint": { "type": "string", "description": "关联选择点 id，如 CP3-3；全程铺垫可写（全程）" }
+              }
+            }
+          },
+          "reviewTitle": { "type": "string", "description": "结局『支线回顾』中的一句话摘要" }
+        }
+      }
+    }
+  }
+}

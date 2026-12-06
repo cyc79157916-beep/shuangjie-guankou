@@ -1,0 +1,110 @@
+{
+  "version": "v3.0",
+  "note": "暗线片段：组织视角，玩家不可见。二周目解锁，让玩家恍然大悟『原来组织一直在看着我』。",
+  "darklines": [
+    {
+      "id": "D1",
+      "title": "纪检组收到匿名举报信",
+      "perspective": "organization",
+      "scene": "纪检组办公室",
+      "chapter": 2,
+      "displayTiming": "第2章结束后展示",
+      "unlockPlaythrough": 2,
+      "conditionText": "收受次数≥2",
+      "condition": { "key": "receivedCount", "op": ">=", "value": 2 },
+      "content": "【暗线·纪检组办公室】\n\n陈组长拆开一封没有署名的举报信：\n『移动公司李明远，节前多次收受管理服务对象礼品……』\n\n他把信归进节前信访件：\n『中秋前后，这种举报很多。先登记在册，节后重点关注。』\n\n登记簿上，『李明远』三个字下面，被划了一道横线。\n\n（屏幕上显示：组织关注度 +1）",
+      "effect": { "relationKey": "orgAttention", "delta": 1 }
+    },
+    {
+      "id": "D2",
+      "title": "同事向纪检反映",
+      "perspective": "organization",
+      "scene": "纪检组办公室",
+      "chapter": 2,
+      "displayTiming": "第2章结束后展示",
+      "unlockPlaythrough": 2,
+      "conditionText": "组织关注度≥2",
+      "condition": { "key": "orgAttention", "op": ">=", "value": 2 },
+      "content": "【暗线·纪检组办公室】\n\n一位同事敲门进来：\n『陈组长，我想反映个情况。最近李经理跟一些老板走得很近，中秋节期间经常出入高档场所……』\n\n陈组长记录：『好，我们知道了。你先回去，注意保密。』\n\n（屏幕上显示：组织关注度 +1）",
+      "effect": { "relationKey": "orgAttention", "delta": 1 }
+    },
+    {
+      "id": "D3",
+      "title": "妻子偷偷查看手机",
+      "perspective": "wife",
+      "scene": "李明远家中",
+      "chapter": 2,
+      "displayTiming": "第2章结束后展示",
+      "unlockPlaythrough": 2,
+      "conditionText": "妻子怀疑度≥2",
+      "condition": { "key": "wifeSuspicion", "op": ">=", "value": 2 },
+      "content": "【暗线·李明远家中】\n\n深夜，李明远熟睡。王雅芝轻轻拿起他的手机，翻看微信聊天记录。\n\n看到张伟发来的消息：『哥，项目的事拜托了。』\n看到钱芳发来的消息：『李哥，今晚聊得开心😊』\n\n王雅芝的手在颤抖，眼泪在眼眶里打转。\n\n（屏幕上显示：妻子怀疑度 +1）",
+      "effect": { "relationKey": "wifeSuspicion", "delta": 1 }
+    },
+    {
+      "id": "D4",
+      "title": "钱芳向闺蜜透露",
+      "perspective": "qianfang",
+      "scene": "咖啡厅",
+      "chapter": 3,
+      "displayTiming": "第3章结束后展示",
+      "unlockPlaythrough": 2,
+      "conditionText": "钱芳纠缠度≥1",
+      "condition": { "key": "qianfangEntangle", "op": ">=", "value": 1 },
+      "content": "【暗线·咖啡厅】\n\n钱芳和闺蜜聊天：\n『我最近认识了一个移动公司的领导，人挺好的，就是有点谨慎。不过没关系，我有的是耐心……』\n\n闺蜜：『你可别玩火啊。』\n钱芳笑：『放心，我有分寸。』\n\n（屏幕上显示：钱芳纠缠度 +1）",
+      "effect": { "relationKey": "qianfangEntangle", "delta": 1 }
+    },
+    {
+      "id": "D5",
+      "title": "纪检组重点关注名单",
+      "perspective": "organization",
+      "scene": "纪检组会议室",
+      "chapter": 3,
+      "displayTiming": "第3章结束后展示",
+      "unlockPlaythrough": 2,
+      "conditionText": "组织关注度≥3",
+      "condition": { "key": "orgAttention", "op": ">=", "value": 3 },
+      "content": "【暗线·纪检组会议室】\n\n陈组长在会议上：\n『双节期间，我们要重点关注以下几个人：移动公司李明远，多次收受礼品，与管理服务对象接触频繁……节后我们逐一约谈。』\n\n（屏幕上显示：组织关注度 +1）",
+      "effect": { "relationKey": "orgAttention", "delta": 1 }
+    },
+    {
+      "id": "D6",
+      "title": "酒驾执法记录",
+      "perspective": "organization",
+      "scene": "交警执法记录仪",
+      "chapter": 4,
+      "displayTiming": "第4章结束后展示（unlockPlaythrough=1，一周目即可触发）",
+      "unlockPlaythrough": 1,
+      "conditionText": "酒驾标志已置位",
+      "condition": { "key": "drunkDriving", "op": "==", "value": true },
+      "content": "【暗线·交警执法记录仪】\n\n时间：10月3日 01:12\n地点：XX路段\n\n交警：『请吹气。』\n李明远吹气，仪器显示：128mg/100ml。\n\n交警：『你涉嫌醉酒驾驶机动车，请跟我们回去接受调查。』\n\n（屏幕上显示：酒驾标志已置位，剧情路径锁定E6；现实处理须结合事实、情节和证据依法认定。）",
+      "effect": { "relationKey": "orgAttention", "delta": 3 }
+    },
+    {
+      "id": "D7",
+      "title": "张伟向朋友炫耀",
+      "perspective": "zhangwei",
+      "scene": "酒局",
+      "chapter": 4,
+      "displayTiming": "第4章结束后展示",
+      "unlockPlaythrough": 2,
+      "conditionText": "张伟信任值≥3",
+      "condition": { "key": "zhangweiTrust", "op": ">=", "value": 3 },
+      "content": "【暗线·酒局】\n\n张伟和朋友喝酒：\n『李明远？他已经上道了。我让他办点事，他不好意思拒绝。这就叫『放长线钓大鱼』，哈哈哈……』\n\n朋友：『你不怕他反水？』\n张伟：『他敢吗？他收了我那么多东西，已经回不去了。』\n\n（屏幕上显示：张伟信任值 +1）",
+      "effect": { "relationKey": "zhangweiTrust", "delta": 1 }
+    },
+    {
+      "id": "D8",
+      "title": "纪检组汇总证据链",
+      "perspective": "organization",
+      "scene": "纪检组会议室",
+      "chapter": 5,
+      "displayTiming": "第5章结局判定前展示",
+      "unlockPlaythrough": 2,
+      "conditionText": "结局判定前恒触发",
+      "condition": { "key": "always", "op": "==", "value": true },
+      "content": "【暗线·纪检组会议室】\n\n陈组长整理材料：\n『李明远，收受礼品礼金多次，泄露项目信息，参与赌博，酒后驾驶，与管理服务对象不正当交往……』\n\n『证据链完整，建议给予相应处分。』\n\n（屏幕上显示：结局判定中……）",
+      "effect": { "relationKey": "orgAttention", "delta": 0 }
+    }
+  ]
+}

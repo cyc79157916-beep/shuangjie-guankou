@@ -1,0 +1,777 @@
+/* ============================ 第二期：场景背景系统 ============================ */
+
+/* 场景背景容器 */
+.scene-background {
+  position: relative;
+  min-height: calc(100 * var(--app-vh));
+  overflow: hidden;
+}
+
+/* 背景图层 */
+.scene-background__image {
+  position: absolute;
+  inset: 0;
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  transition: opacity var(--duration-scene-enter) ease-out;
+  z-index: 0;
+}
+
+/* 关键帧/场景切换的双层交叉淡化（2026-09-14）：新图淡入，旧图垫底下层 */
+.scene-background__image--previous {
+  z-index: 0;
+}
+
+.scene-background__image--current {
+  z-index: 1;
+  animation: scene-image-fade-in 0.55s ease-out both;
+}
+
+@keyframes scene-image-fade-in {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .scene-background__image--current {
+    animation: none !important;
+  }
+}
+
+/* CSS模拟场景（Demo用，后续替换为AI生成图） */
+.scene-background__simulation {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* 离线包资源缺失提示：图片 404 且 file:// 直开时展示（见 SceneBackground） */
+.scene-background__asset-hint {
+  position: absolute;
+  top: var(--space-md);
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 5;
+  max-width: min(520px, 86vw);
+  margin: 0;
+  padding: var(--space-sm) var(--space-md);
+  background: var(--bg-surface);
+  border: 1px solid var(--border-strong);
+  border-radius: var(--radius-md);
+  box-shadow: 0 2px 12px rgba(0, 0, 0, 0.12);
+  color: var(--text-primary);
+  font-size: 14px;
+  line-height: 1.6;
+  text-align: center;
+}
+
+/* 办公室场景模拟 */
+.scene-sim-office {
+  position: relative;
+  width: 100%;
+  height: 100%;
+}
+
+.scene-sim-office .sim-desk {
+  position: absolute;
+  bottom: 20%;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 60%;
+  height: 15%;
+  background: linear-gradient(180deg, #8B6914 0%, #A0785A 100%);
+  border-radius: 4px;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+}
+
+.scene-sim-office .sim-gifts {
+  position: absolute;
+  bottom: 35%;
+  left: 30%;
+  width: 80px;
+  height: 80px;
+  background: linear-gradient(135deg, #C41E3A 0%, #8B0000 100%);
+  border-radius: 8px;
+  box-shadow: 0 4px 12px rgba(196,30,58,0.3);
+}
+
+.scene-sim-office .sim-gifts::after {
+  content: '';
+  position: absolute;
+  top: 10px;
+  left: 10px;
+  right: 10px;
+  bottom: 10px;
+  background: #D4A574;
+  border-radius: 4px;
+}
+
+.scene-sim-office .sim-window {
+  position: absolute;
+  top: 10%;
+  left: 10%;
+  width: 25%;
+  height: 40%;
+  background: linear-gradient(180deg, #B8D4E3 0%, #87CEEB 100%);
+  border-radius: 8px;
+  box-shadow: inset 0 0 20px rgba(255,255,255,0.5);
+}
+
+/* 中秋场景模拟 */
+.scene-sim-mid-autumn {
+  position: relative;
+  width: 100%;
+  height: 100%;
+}
+
+.scene-sim-mid-autumn .sim-table {
+  position: absolute;
+  bottom: 25%;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 50%;
+  height: 20%;
+  background: radial-gradient(ellipse, #A0785A 0%, #8B6914 100%);
+  border-radius: 50%;
+  box-shadow: 0 8px 30px rgba(0,0,0,0.15);
+}
+
+.scene-sim-mid-autumn .sim-mooncake {
+  position: absolute;
+  bottom: 40%;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 60px;
+  height: 60px;
+  background: radial-gradient(circle, #D4A574 0%, #8B6914 100%);
+  border-radius: 50%;
+  box-shadow: 0 4px 15px rgba(139,105,20,0.4);
+}
+
+.scene-sim-mid-autumn .sim-lantern {
+  position: absolute;
+  top: 15%;
+  right: 15%;
+  width: 60px;
+  height: 80px;
+  background: linear-gradient(180deg, #C41E3A 0%, #8B0000 100%);
+  border-radius: 50% 50% 50% 50% / 60% 60% 40% 40%;
+  box-shadow: 0 0 30px rgba(196,30,58,0.4);
+}
+
+/* 酒驾场景模拟 */
+.scene-sim-car-drunk {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  background: #0E0F12;
+}
+
+.scene-sim-car-drunk .sim-steering {
+  position: absolute;
+  bottom: 15%;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 300px;
+  height: 80px;
+  background: radial-gradient(ellipse, #2C2C2C 0%, #1A1A1A 100%);
+  border-radius: 50%;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.5);
+}
+
+.scene-sim-car-drunk .sim-dashboard {
+  position: absolute;
+  bottom: 35%;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 400px;
+  height: 60px;
+  background: linear-gradient(180deg, #1A1A1A 0%, #0A0A0A 100%);
+  border-radius: 8px;
+  box-shadow: inset 0 2px 10px rgba(0,0,0,0.5);
+}
+
+.scene-sim-car-drunk .sim-police-lights {
+  position: absolute;
+  top: 20%;
+  left: 0;
+  right: 0;
+  height: 100px;
+  background: linear-gradient(90deg, 
+    transparent 0%, 
+    rgba(231,76,60,0.3) 25%, 
+    rgba(52,152,219,0.3) 50%, 
+    rgba(231,76,60,0.3) 75%, 
+    transparent 100%
+  );
+  animation: police-flash 1s ease-in-out infinite;
+}
+
+@keyframes police-flash {
+  0%, 100% { opacity: 0.3; }
+  50% { opacity: 0.6; }
+}
+
+/* 氛围动效层 */
+.scene-background__ambient {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  z-index: 1;
+}
+
+.scene-background__ambient--subtle {
+  background: radial-gradient(
+    ellipse at center,
+    transparent 0%,
+    rgba(0,0,0,0.03) 100%
+  );
+  animation: subtle-pulse 8s ease-in-out infinite;
+}
+
+.scene-background__ambient--dramatic {
+  background: radial-gradient(
+    ellipse at center,
+    transparent 0%,
+    rgba(0,0,0,0.1) 100%
+  );
+  animation: dramatic-pulse 4s ease-in-out infinite;
+}
+
+@keyframes subtle-pulse {
+  0%, 100% { opacity: 0.5; }
+  50% { opacity: 0.8; }
+}
+
+@keyframes dramatic-pulse {
+  0%, 100% { opacity: 0.3; }
+  50% { opacity: 0.6; }
+}
+
+/* 内容层 */
+.scene-background__content {
+  position: relative;
+  z-index: 2;
+  min-height: calc(100 * var(--app-vh));
+  /* 2026-09-14 电影化改造：场景图全屏可见，不再浅色洗白。
+     顶部轻压暗供"场记板"标题阅读，底部字幕区局部压暗（暗色渐变），
+     章节色调（--chapter-scrim）降为低透明度色彩分级而非遮罩。 */
+  background:
+    linear-gradient(
+      180deg,
+      rgba(8, 10, 14, 0.32) 0%,
+      rgba(8, 10, 14, 0) 18%,
+      rgba(8, 10, 14, 0) 45%,
+      rgba(8, 10, 14, 0.34) 62%,
+      rgba(8, 10, 14, 0.62) 80%,
+      rgba(8, 10, 14, 0.78) 100%
+    ),
+    linear-gradient(
+      180deg,
+      rgba(var(--chapter-scrim, 250, 247, 240), 0.05) 0%,
+      rgba(var(--chapter-scrim, 250, 247, 240), 0.10) 100%
+    );
+}
+
+/* 无图回退（加载失败/无配置）：恢复原浅色幕布保证可读性 */
+.scene-background--no-image .scene-background__content {
+  background: linear-gradient(
+    180deg,
+    rgba(var(--chapter-scrim, 250, 247, 240), 0.15) 0%,
+    rgba(var(--chapter-scrim, 250, 247, 240), 0.7) 22%,
+    rgba(var(--chapter-scrim, 250, 247, 240), 0.93) 42%,
+    rgba(var(--chapter-scrim, 250, 247, 240), 0.96) 100%
+  );
+}
+
+/* 模块3：章节差异化底色（五章渐变，呼应剧情节奏：暖日常 → 暖金团圆 → 冷灰暗涌 → 暗哑深陷 → 肃灰代价）*/
+.chapter-page[data-chapter='1'] {
+  --chapter-scrim: 250, 247, 240; /* 第一章·节前：暖米白（平稳日常） */
+}
+.chapter-page[data-chapter='2'] {
+  --chapter-scrim: 251, 241, 220; /* 第二章·中秋：暖金（节日团圆） */
+}
+.chapter-page[data-chapter='3'] {
+  --chapter-scrim: 238, 242, 247; /* 第三章·空档：冷灰蓝（暗涌） */
+}
+.chapter-page[data-chapter='4'] {
+  --chapter-scrim: 240, 234, 230; /* 第四章·国庆：暗哑暖灰（失控深陷） */
+}
+.chapter-page[data-chapter='5'] {
+  --chapter-scrim: 235, 237, 240; /* 第五章·节后：肃灰（代价终局） */
+}
+
+/* 场景过渡 */
+.scene-transition {
+  opacity: 0;
+  transform: translateY(10px);
+  transition: 
+    opacity var(--duration-scene-enter) ease-out,
+    transform var(--duration-scene-enter) ease-out;
+}
+
+.scene-transition--visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* ============================ 章节过渡组件 ============================ */
+
+.chapter-transition {
+  position: fixed;
+  inset: 0;
+  z-index: var(--z-transition);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  background: var(--bg-base);
+  opacity: 0;
+  transition: opacity var(--duration-chapter-transition) ease-in-out;
+  cursor: pointer;
+}
+
+.chapter-transition--visible {
+  opacity: 1;
+}
+
+.chapter-transition--exiting {
+  opacity: 0;
+}
+
+.chapter-transition__bg {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(180deg, var(--bg-base) 0%, var(--bg-muted) 100%);
+}
+
+.chapter-transition__content {
+  position: relative;
+  text-align: center;
+  z-index: 1;
+}
+
+.chapter-transition__number {
+  display: block;
+  font-size: var(--font-caption);
+  color: var(--color-primary);
+  letter-spacing: 0.2em;
+  margin-bottom: var(--space-md);
+  text-transform: uppercase;
+}
+
+.chapter-transition__divider {
+  width: 60px;
+  height: 2px;
+  background: var(--color-primary);
+  margin: 0 auto var(--space-lg);
+}
+
+.chapter-transition__title {
+  font-family: var(--font-serif);
+  font-size: var(--font-display);
+  font-weight: var(--fw-bold);
+  color: var(--text-primary);
+  margin: 0 0 var(--space-md);
+}
+
+.chapter-transition__date {
+  font-size: var(--font-body);
+  color: var(--text-tertiary);
+  margin: 0 0 var(--space-xl);
+}
+
+/* P4 状态化转场：按廉洁值/关键标志分档的过渡叙事句（严肃克制，中性不着色） */
+.chapter-transition__narrative {
+  max-width: 32em;
+  margin: calc(-1 * var(--space-md)) auto var(--space-xl);
+  font-size: var(--font-body);
+  line-height: 1.8;
+  color: var(--text-secondary);
+}
+
+.chapter-transition__hint {
+  font-size: var(--font-caption);
+  color: var(--text-tertiary);
+  opacity: 0.7;
+  animation: hint-blink 2s ease-in-out infinite;
+}
+
+@keyframes hint-blink {
+  0%, 100% { opacity: 0.4; }
+  50% { opacity: 0.8; }
+}
+
+.chapter-transition__progress {
+  position: absolute;
+  bottom: var(--space-2xl);
+  display: flex;
+  gap: var(--space-sm);
+}
+
+.chapter-transition__dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: var(--border-default);
+  transition: all var(--transition-fast);
+}
+
+.chapter-transition__dot--active {
+  background: var(--color-primary);
+  transform: scale(1.2);
+}
+
+.chapter-transition__dot--completed {
+  background: var(--color-primary);
+  opacity: 0.5;
+}
+
+/* 模块3：带场景图的过渡页——暗色压图，文字反白 */
+.chapter-transition--has-image .chapter-transition__number {
+  color: rgba(255, 255, 255, 0.85);
+}
+
+.chapter-transition--has-image .chapter-transition__divider {
+  background: rgba(255, 255, 255, 0.85);
+}
+
+.chapter-transition--has-image .chapter-transition__title {
+  color: #FFFFFF;
+  text-shadow: 0 2px 12px rgba(0, 0, 0, 0.4);
+}
+
+.chapter-transition--has-image .chapter-transition__date {
+  color: rgba(255, 255, 255, 0.75);
+}
+
+.chapter-transition--has-image .chapter-transition__narrative {
+  color: rgba(255, 255, 255, 0.85);
+}
+
+.chapter-transition--has-image .chapter-transition__hint {
+  color: rgba(255, 255, 255, 0.8);
+}
+
+.chapter-transition--has-image .chapter-transition__dot {
+  background: rgba(255, 255, 255, 0.4);
+}
+
+.chapter-transition--has-image .chapter-transition__dot--active,
+.chapter-transition--has-image .chapter-transition__dot--completed {
+  background: #FFFFFF;
+}
+
+/* ============================ 角色头像组件 ============================ */
+
+.character-portrait {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--space-xs);
+}
+
+.character-portrait__avatar {
+  position: relative;
+  border-radius: 50%;
+  overflow: hidden;
+  background: var(--bg-muted);
+  border: 3px solid var(--character-color, var(--border-default));
+  transition: all var(--duration-expression) ease-out;
+}
+
+.character-portrait__avatar--transitioning {
+  opacity: 0.5;
+  transform: scale(0.95);
+}
+
+.character-portrait__image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.character-portrait__placeholder {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  font-weight: var(--fw-bold);
+}
+
+.character-portrait__name {
+  font-size: var(--font-caption);
+  color: var(--text-secondary);
+  font-weight: var(--fw-medium);
+}
+
+/* 尺寸变体 */
+.character-portrait--small .character-portrait__avatar {
+  width: 48px;
+  height: 48px;
+}
+
+.character-portrait--medium .character-portrait__avatar {
+  width: 80px;
+  height: 80px;
+}
+
+.character-portrait--large .character-portrait__avatar {
+  width: 120px;
+  height: 120px;
+}
+
+/* 电影化变体（2026-09-14）：视觉小说式半身像——去圆框、底部渐隐融入场景 */
+.character-portrait--cinematic {
+  align-items: flex-start;
+}
+
+.character-portrait--cinematic .character-portrait__avatar {
+  width: 220px;
+  height: 260px;
+  border-radius: 12px 12px 0 0;
+  border: none;
+  background: transparent;
+  -webkit-mask-image: linear-gradient(180deg, #000 72%, transparent 100%);
+  mask-image: linear-gradient(180deg, #000 72%, transparent 100%);
+  filter: drop-shadow(0 8px 24px rgba(0, 0, 0, 0.45));
+}
+
+.character-portrait--cinematic .character-portrait__name {
+  color: rgba(244, 240, 230, 0.85);
+  text-shadow: 0 1px 3px rgba(0, 0, 0, 0.6);
+  letter-spacing: 0.06em;
+  margin-top: calc(-1 * var(--space-md));
+}
+
+/* 角色对话指示器 */
+.character-speaker {
+  display: flex;
+  align-items: center;
+  gap: var(--space-sm);
+  padding: var(--space-sm);
+  background: var(--bg-muted);
+  border-radius: var(--radius-md);
+  margin-bottom: var(--space-md);
+}
+
+.character-speaker--speaking {
+  background: var(--color-primary-bg);
+  border-left: 3px solid var(--color-primary);
+}
+
+.character-speaker__indicator {
+  color: var(--color-primary);
+  font-size: var(--font-caption);
+}
+
+/* ============================ 结局视觉组件 ============================ */
+
+.ending-visual {
+  position: relative;
+  padding: var(--space-2xl);
+  background: var(--ending-bg-color, var(--bg-muted));
+  border-radius: var(--radius-lg);
+  opacity: 0;
+  transform: translateY(20px);
+  transition: all var(--duration-ending-reveal) ease-out;
+}
+
+.ending-visual--visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.ending-visual__bg {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(135deg, 
+    var(--ending-bg-color, var(--bg-muted)) 0%, 
+    var(--bg-surface) 100%
+  );
+  border-radius: var(--radius-lg);
+}
+
+/* 结局插画（public/assets/endings/e1~e6-ai.svg，按结局 id 选图） */
+.ending-visual__image {
+  position: relative;
+  display: block;
+  width: 100%;
+  max-width: 320px;
+  height: auto;
+  margin: 0 auto var(--space-lg);
+  border-radius: var(--radius-md);
+}
+
+.ending-visual__icon {
+  position: relative;
+  width: 80px;
+  height: 80px;
+  margin: 0 auto var(--space-lg);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--ending-color, var(--color-primary));
+  border-radius: 50%;
+  color: white;
+  font-size: 40px;
+}
+
+.ending-visual__content {
+  position: relative;
+  text-align: center;
+}
+
+.ending-visual__title {
+  font-family: var(--font-serif);
+  font-size: var(--font-heading);
+  font-weight: var(--fw-bold);
+  color: var(--ending-color, var(--text-primary));
+  margin: 0 0 var(--space-md);
+}
+
+.ending-visual__description {
+  font-size: var(--font-body);
+  color: var(--text-secondary);
+  line-height: var(--lh-body);
+  margin: 0;
+}
+
+.ending-visual__decoration {
+  display: flex;
+  justify-content: center;
+  gap: var(--space-sm);
+  margin-top: var(--space-lg);
+}
+
+.ending-visual__line {
+  width: 40px;
+  height: 3px;
+  background: var(--ending-color, var(--color-primary));
+  border-radius: 2px;
+  opacity: 0.5;
+}
+
+/* 结局覆盖层 */
+.ending-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: var(--z-transition);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  opacity: 0;
+  transition: opacity var(--duration-ending-reveal) ease-out;
+}
+
+.ending-overlay--visible {
+  opacity: 1;
+}
+
+.ending-overlay__bg {
+  position: absolute;
+  inset: 0;
+  background: var(--ending-bg-color, var(--bg-base));
+}
+
+.ending-overlay__content {
+  position: relative;
+  z-index: 1;
+  max-width: 600px;
+  padding: var(--space-xl);
+}
+
+.ending-overlay__close {
+  position: absolute;
+  top: var(--space-lg);
+  right: var(--space-lg);
+  width: 40px;
+  height: 40px;
+  border: none;
+  background: var(--bg-surface);
+  border-radius: 50%;
+  font-size: 24px;
+  color: var(--text-secondary);
+  cursor: pointer;
+  transition: all var(--transition-fast);
+}
+
+.ending-overlay__close:hover {
+  background: var(--bg-muted);
+  color: var(--text-primary);
+}
+
+/* 结局徽章 */
+.ending-badge {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  background: var(--ending-color, var(--color-primary));
+  color: white;
+  font-weight: var(--fw-bold);
+}
+
+.ending-badge--small {
+  width: 24px;
+  height: 24px;
+  font-size: 12px;
+}
+
+.ending-badge--medium {
+  width: 40px;
+  height: 40px;
+  font-size: 18px;
+}
+
+.ending-badge--large {
+  width: 64px;
+  height: 64px;
+  font-size: 28px;
+}
+
+/* ============================ 响应式调整 ============================ */
+
+@media (max-width: 768px) {
+  .scene-sim-office .sim-desk {
+    width: 80%;
+  }
+  
+  .scene-sim-office .sim-window {
+    width: 40%;
+  }
+  
+  .chapter-transition__title {
+    font-size: var(--font-heading);
+  }
+  
+  .ending-visual {
+    padding: var(--space-lg);
+  }
+  
+  .ending-visual__icon {
+    width: 60px;
+    height: 60px;
+    font-size: 30px;
+  }
+}
+
+/* ============================ 减少动效偏好 ============================ */
+
+@media (prefers-reduced-motion: reduce) {
+  .scene-background__ambient,
+  .scene-sim-car-drunk .sim-police-lights,
+  .chapter-transition__hint {
+    animation: none !important;
+  }
+  
+  .scene-transition,
+  .chapter-transition,
+  .ending-visual,
+  .character-portrait__avatar {
+    transition-duration: 0.01ms !important;
+  }
+}

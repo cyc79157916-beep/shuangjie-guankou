@@ -1,0 +1,90 @@
+# CI 流水线配置 · 《双节·关口》
+#
+# 两种方案任选其一：
+#   方案 A：GitHub Actions（如有 GitHub 企业版/内网 Gitea）
+#   方案 B：npm scripts + Git hooks（零外部依赖，内网首选）
+#
+# === 方案 A：GitHub Actions ===
+# 文件路径：.github/workflows/ci.yml
+
+name: CI
+
+on:
+  push:
+    branches: [main, develop]
+  pull_request:
+    branches: [main, develop]
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+          cache: 'npm'
+
+      # spike 风险#3 缓解：npm ci 锁定依赖版本
+      - name: Install dependencies (locked)
+        run: npm ci
+
+      - name: Type check
+        run: npm run typecheck
+
+      - name: Lint
+        run: npm run lint
+
+      - name: Unit tests
+        run: npm run test:unit
+
+      - name: Integration tests (含穷举验证)
+        run: npm run test:integration
+
+      - name: Coverage report
+        run: npm run test:coverage
+
+      # CI 门禁：覆盖率不达标则失败
+      - name: Check coverage thresholds
+        run: |
+          node -e "
+            const summary = require('./tests/coverage-report/coverage-summary.json');
+            const failed = [];
+            for (const [file, data] of Object.entries(summary)) {
+              if (data.lines.pct < 90) failed.push(file + ' lines: ' + data.lines.pct + '%');
+              if (data.branches.pct < 90) failed.push(file + ' branches: ' + data.branches.pct + '%');
+            }
+            if (failed.length) { console.error('覆盖率不达标：\n' + failed.join('\n')); process.exit(1); }
+          "
+
+      - name: Upload coverage report
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: coverage-report
+          path: tests/coverage-report/
+
+# === 方案 B：npm scripts（内网/无 CI 服务器时用） ===
+#
+# 在 package.json 中配置：
+# {
+#   "scripts": {
+#     "dev": "vite",
+#     "build": "tsc && vite build",
+#     "typecheck": "tsc --noEmit",
+#     "lint": "eslint src/ tests/",
+#     "test": "vitest run",
+#     "test:unit": "vitest run tests/unit/",
+#     "test:integration": "vitest run tests/integration/",
+#     "test:coverage": "vitest run --coverage",
+#     "test:watch": "vitest",
+#     "precommit": "npm run typecheck && npm run test:unit && npm run test:integration",
+#     "prepush": "npm run precommit && npm run test:coverage"
+#   }
+# }
+#
+# 手动跑全量验证（等同 CI）：
+#   npm run prepush
+#
+# spike 风险#3 缓解：使用 npm ci 而非 npm install（锁定 package-lock.json）

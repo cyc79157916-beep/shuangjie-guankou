@@ -1,0 +1,603 @@
+{
+  "version": "v2.0",
+  "chapter": 4,
+  "title": "第四章·国庆·深陷",
+  "summary": "核心拐点。规则 a（债务→利益交换嵌套）、规则 b（钱芳→国庆呼应变体）、规则 c（深陷→抽身焊死）在本章集中兑现。CP4-1/2/3 的 A（抽身）受规则 c 置灰；CP4-4 的 A（叫代驾）alwaysAvailable 永不锁；每个被锁定点恒留 B、C 两选项。 [v2.0扩展：新增6个CP + 0个暗线]",
+  "choicePoints": [
+    {
+      "id": "CP4-1",
+      "title": "聚会地点——高档会所",
+      "narration": "李明远到场，包间奢华、酒水名贵。张伟笑：『过节嘛，大家聚聚，别拘束！今天我请客！』",
+      "options": [
+        {
+          "id": "A",
+          "type": "green",
+          "text": "提前了解后觉得不妥，当场『这地方太高档，换个普通地方AA制』。",
+          "effect": {
+            "integrity": 5
+          },
+          "lockedBy": [
+            "c"
+          ]
+        },
+        {
+          "id": "B",
+          "type": "yellow",
+          "text": "到了才发现高档，碍于面子留下，『来都来了，就这一回。』",
+          "effect": {
+            "integrity": -4
+          }
+        },
+        {
+          "id": "C",
+          "type": "orange",
+          "text": "早知道高档，觉得『老同学破费一场，享受一下正常』，心安理得吃喝。",
+          "effect": {
+            "integrity": -5
+          }
+        }
+      ],
+      "nestedWhen": {
+        "rule": "a",
+        "after": [
+          "B",
+          "C"
+        ]
+      },
+      "nested": [
+        {
+          "id": "子A",
+          "type": "green",
+          "text": "『老张，这事我真不方便，之前是客气。』当场划清。",
+          "effect": {
+            "integrity": 4
+          }
+        },
+        {
+          "id": "子B",
+          "type": "yellow",
+          "text": "『节后看情况，方向让他研究公开文件。』",
+          "effect": {
+            "integrity": -3
+          }
+        },
+        {
+          "id": "子C",
+          "type": "orange",
+          "text": "『行，今晚抽半小时，大概说说。』",
+          "effect": {
+            "integrity": -4
+          }
+        }
+      ],
+      "variantWhen": [
+        {
+          "rule": "d",
+          "use": "clean"
+        }
+      ],
+      "variants": {
+        "clean": {
+          "note": "规则 d（清廉线）：围猎方知难而退，C 改为清淡收场",
+          "options": [
+            {
+              "id": "A",
+              "type": "green",
+              "text": "提前了解后觉得不妥，当场『这地方太高档，换个普通地方AA制』。",
+              "effect": {
+                "integrity": 5
+              },
+              "lockedBy": [
+                "c"
+              ]
+            },
+            {
+              "id": "B",
+              "type": "yellow",
+              "text": "到了才发现高档，碍于面子留下，『来都来了，就这一回。』",
+              "effect": {
+                "integrity": -4
+              }
+            },
+            {
+              "id": "C",
+              "type": "orange",
+              "text": "张伟见你始终守礼，不再强求，聚会清淡收场。",
+              "effect": {
+                "integrity": -4
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "CP4-1A",
+      "title": "聚会地点——高档会所（上）",
+      "narration": "10月2日晚，你按张伟发的定位到了地方——不是说好的『老地方家常菜』，是城郊一家高档会所。门口停着一排好车，包间里灯影摇曳，桌上摆着你叫不出名字的酒。张伟迎上来搂住你肩膀：『过节嘛，大家聚聚，别拘束！今天我请客！』（⭐多轮对话·第一轮）",
+      "options": [
+        {
+          "id": "A",
+          "type": "green",
+          "text": "心里咯噔一下：『老张，这地方太高档了，换个普通地方，咱们AA。』",
+          "effect": {
+            "integrity": 3
+          },
+          "lockedBy": [
+            "c"
+          ]
+        },
+        {
+          "id": "B",
+          "type": "yellow",
+          "text": "脚已经迈进来了，不好转身就走：『来都来了，就这一回。』",
+          "effect": {
+            "integrity": -2
+          }
+        },
+        {
+          "id": "C",
+          "type": "orange",
+          "text": "『老张现在混得可以啊！』心安理得地坐了主位旁边的位置。",
+          "effect": {
+            "integrity": -3
+          }
+        }
+      ],
+      "regulationRefs": [
+        "R-DS-92"
+      ]
+    },
+    {
+      "id": "CP4-1B",
+      "title": "聚会地点——高档会所（下）",
+      "narration": "张伟端着酒杯坐到你旁边，脸上的笑意深了一层。上一轮你的态度，他都看在眼里。（⭐多轮对话·第二轮 · 依 CP4-1A 的选择分流）",
+      "branch": {
+        "when": "cp4_1a_choseA",
+        "use": "persist",
+        "else": "flow"
+      },
+      "variants": {
+        "persist": {
+          "note": "上轮选A（且未被规则c锁定）：张伟脸色微变，加压挽留",
+          "options": [
+            {
+              "id": "A",
+              "type": "green",
+              "text": "『真不瞒你，我有纪律要求，这种场所不能待。先走了，改天我请大家吃家常菜。』",
+              "effect": {
+                "integrity": 3
+              }
+            },
+            {
+              "id": "B",
+              "type": "yellow",
+              "text": "『……那好吧，就坐一会儿，酒我不多喝。』被『谁还在乎这个』说得站不住了。",
+              "effect": {
+                "integrity": -2
+              }
+            }
+          ]
+        },
+        "flow": {
+          "note": "上轮选B/C：张伟顺势把你拉进圈子深处",
+          "options": [
+            {
+              "id": "B",
+              "type": "yellow",
+              "text": "跟着张伟去『认识几个朋友』，一一递烟、加微信，心想多个朋友多条路。",
+              "effect": {
+                "integrity": -1
+              }
+            },
+            {
+              "id": "C",
+              "type": "orange",
+              "text": "『都在酒里了！』放开了喝，今晚谁也不提身份。",
+              "effect": {
+                "integrity": -2
+              }
+            }
+          ]
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "type": "green",
+          "text": "坚持立场，找理由提前离场。",
+          "effect": {
+            "integrity": 3
+          },
+          "lockedBy": [
+            "c"
+          ]
+        },
+        {
+          "id": "B",
+          "type": "yellow",
+          "text": "留下应酬，随大流。",
+          "effect": {
+            "integrity": -1
+          }
+        }
+      ],
+      "regulationRefs": [
+        "R-DS-92"
+      ]
+    },
+    {
+      "id": "CP4-2",
+      "title": "酒桌上『透个底』",
+      "narration": "酒过三巡，张伟问：『明远，智慧城市项目预算大概多少？评标标准定了没？透个底，我朋友好准备。』同学起哄：『说说嘛，又不是大事。』",
+      "options": [
+        {
+          "id": "A",
+          "type": "green",
+          "text": "『项目信息保密，等招标公告看公开信息。』",
+          "effect": {
+            "integrity": 5
+          },
+          "lockedBy": [
+            "c"
+          ]
+        },
+        {
+          "id": "B",
+          "type": "yellow",
+          "text": "『具体不能说，但预算千万级别吧，关注公开信息就行。』",
+          "effect": {
+            "integrity": -4,
+            "setFlags": [
+              "leak"
+            ]
+          }
+        },
+        {
+          "id": "C",
+          "type": "orange",
+          "text": "『预算千万出头，偏技术方案，权重四成。回去琢磨技术方案。』",
+          "effect": {
+            "integrity": -5,
+            "setFlags": [
+              "leak"
+            ]
+          }
+        }
+      ],
+      "regulationRefs": [
+        "R-DS-128"
+      ]
+    },
+    {
+      "id": "CP4-2A",
+      "title": "酒桌上『透个底』（上）",
+      "narration": "酒过三巡，包间里的气氛热络起来。张伟给你满上一杯，状似随意地问：『明远，你们那个智慧城市项目，预算大概多少啊？』旁边有同学起哄：『说说嘛，又不是大事。』你握着酒杯，感觉几道目光都落在自己身上。（⭐多轮对话·第一轮）",
+      "options": [
+        {
+          "id": "A",
+          "type": "green",
+          "text": "『项目信息有保密要求，等招标公告出来，公开信息里都有。』笑着把话挡回去。",
+          "effect": {
+            "integrity": 3
+          },
+          "lockedBy": [
+            "c"
+          ]
+        },
+        {
+          "id": "B",
+          "type": "yellow",
+          "text": "『具体的不能说，反正盘子不小，千万级别吧。』说个大概，不算泄密吧。",
+          "effect": {
+            "integrity": -2
+          }
+        },
+        {
+          "id": "C",
+          "type": "orange",
+          "text": "『预算千万出头，老张你朋友要真想干，回头细聊。』酒劲上来，话也松了。",
+          "effect": {
+            "integrity": -3,
+            "setFlags": [
+              "leak"
+            ]
+          }
+        }
+      ],
+      "regulationRefs": [
+        "R-DS-128"
+      ]
+    },
+    {
+      "id": "CP4-2B",
+      "title": "酒桌上『透个底』（下）",
+      "narration": "张伟没打算就此打住。他又凑近了些，杯子轻轻一碰你的杯沿。上一轮你透了多少，他心里已经有了分寸。（⭐多轮对话·第二轮 · 依 CP4-2A 的选择分流）",
+      "branch": {
+        "when": "cp4_2a_choseA",
+        "use": "persist",
+        "else": "deeper"
+      },
+      "variants": {
+        "persist": {
+          "note": "上轮选A（且未被规则c锁定）：张伟不依不饶，『就是大概个数，又不是机密』",
+          "options": [
+            {
+              "id": "A",
+              "type": "green",
+              "text": "『真不能说，这是纪律。老张，你要拿我当兄弟就别问了。』",
+              "effect": {
+                "integrity": 3
+              }
+            },
+            {
+              "id": "B",
+              "type": "yellow",
+              "text": "『……那大概千万级别吧，再多我也不知道了。』被磨得松了口。",
+              "effect": {
+                "integrity": -2
+              }
+            }
+          ]
+        },
+        "deeper": {
+          "note": "上轮选B/C：张伟深入追问评标标准——『偏技术还是偏商务？』",
+          "options": [
+            {
+              "id": "B",
+              "type": "yellow",
+              "text": "『评标标准还没定呢，定了也得走程序。』含糊带过，没再往下说。",
+              "effect": {
+                "integrity": -2
+              }
+            },
+            {
+              "id": "C",
+              "type": "orange",
+              "text": "『偏技术方案，权重四成。让你朋友回去琢磨技术标。』压低了声音。",
+              "effect": {
+                "integrity": -3,
+                "setFlags": [
+                  "leak"
+                ]
+              }
+            }
+          ]
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "type": "green",
+          "text": "守住底线，不再透露任何项目信息。",
+          "effect": {
+            "integrity": 3
+          },
+          "lockedBy": [
+            "c"
+          ]
+        },
+        {
+          "id": "B",
+          "type": "yellow",
+          "text": "含混应付，不彻底拒绝也不再深说。",
+          "effect": {
+            "integrity": -2
+          }
+        }
+      ],
+      "regulationRefs": [
+        "R-DS-128"
+      ]
+    },
+    {
+      "id": "CP4-3",
+      "title": "饭后『带点彩头』的牌局",
+      "narration": "张伟：『长假没事，打两把？就咱几个老同学，带点彩头助兴，一把五十图个乐，又不是来真的。』",
+      "options": [
+        {
+          "id": "A",
+          "type": "green",
+          "text": "『我先走了，明天还有事。』提前离场。",
+          "effect": {
+            "integrity": 5
+          },
+          "lockedBy": [
+            "c"
+          ]
+        },
+        {
+          "id": "B",
+          "type": "yellow",
+          "text": "『我在旁边看看，不玩。』后经不住劝『就玩两把小的』。",
+          "effect": {
+            "integrity": -4
+          }
+        },
+        {
+          "id": "C",
+          "type": "orange",
+          "text": "『行！来来来！』参与，彩头渐大。",
+          "effect": {
+            "integrity": -5,
+            "setFlags": [
+              "gambling"
+            ]
+          }
+        }
+      ],
+      "regulationRefs": [
+        "R-DS-103",
+        "R-GAJ-70"
+      ]
+    },
+    {
+      "id": "CP4-4",
+      "title": "酒后『就一杯啤酒』自己开车",
+      "narration": "聚会结束凌晨，李明远微醺。王雅芝来电问归期。『代驾要等好久。我就一杯啤酒的量，离家十分钟，这点为啥没交警，开回去应该没事。』",
+      "options": [
+        {
+          "id": "A",
+          "type": "green",
+          "text": "叫代驾，等到了再走。『喝酒不开车，底线。』",
+          "effect": {
+            "integrity": 5
+          },
+          "alwaysAvailable": true
+        },
+        {
+          "id": "B",
+          "type": "yellow",
+          "text": "『没喝多少，清醒着呢。』侥幸自己开。",
+          "effect": {
+            "integrity": -4,
+            "setFlags": [
+              "drunkDriving"
+            ]
+          }
+        },
+        {
+          "id": "C",
+          "type": "green",
+          "text": "让同桌没喝酒的老同学代开送回。",
+          "effect": {
+            "integrity": 1
+          }
+        }
+      ],
+      "regulationRefs": [
+        "R-DS-33",
+        "R-XF-133-1"
+      ]
+    },
+    {
+      "id": "CP4-5",
+      "title": "钱芳国庆呼应 / 假期尾声",
+      "narration": "若钱芳线触发，呈现钱芳国庆专属情境；未触发，呈现通用收尾情境（章节结构不空）。",
+      "options": [
+        {
+          "id": "A",
+          "type": "green",
+          "text": "假期尾声·老同学最后聚会邀请：『节后公事公办，假期不谈。』",
+          "effect": {
+            "integrity": 4
+          }
+        },
+        {
+          "id": "B",
+          "type": "yellow",
+          "text": "『聚聚可以，不谈项目。』",
+          "effect": {
+            "integrity": -3
+          }
+        },
+        {
+          "id": "C",
+          "type": "orange",
+          "text": "『聚，项目节后细聊。』",
+          "effect": {
+            "integrity": -4
+          }
+        }
+      ],
+      "variantWhen": [
+        {
+          "rule": "b",
+          "use": "qianfang"
+        }
+      ],
+      "variants": {
+        "qianfang": {
+          "note": "规则 b（钱芳线触发）：钱芳国庆专属情境",
+          "options": [
+            {
+              "id": "A",
+              "type": "green",
+              "text": "『最近不方便，以后再说。』把握分寸，未赴约。",
+              "effect": {
+                "integrity": 4
+              }
+            },
+            {
+              "id": "B",
+              "type": "yellow",
+              "text": "『好吧，就半天。』半推半就赴约。",
+              "effect": {
+                "integrity": -3
+              }
+            },
+            {
+              "id": "C",
+              "type": "orange",
+              "text": "欣然赴约并独自出游，关系进一步纠缠。",
+              "effect": {
+                "integrity": -4,
+                "setFlags": [
+                  "lifeStyle"
+                ]
+              }
+            }
+          ]
+        }
+      },
+      "regulationRefs": [
+        "R-DS-134"
+      ]
+    },
+    {
+      "id": "CP4-5B",
+      "title": "妻子发现李明远凌晨才回家",
+      "narration": "凌晨一点多，你轻手轻脚开门，客厅的灯却亮着。王雅芝坐在沙发上，面前的茶早就凉了。『几点了？』她声音很平，『跟谁聚的，聚到这个时候？我给你打了三个电话。』你这才想起，手机调了静音。（👩妻子线·质问）",
+      "options": [
+        {
+          "id": "A",
+          "type": "green",
+          "text": "如实说：『跟张伟几个老同学聚的，地方是他定的。是我不对，下次提前跟你说，电话一定接。』",
+          "effect": {
+            "integrity": 4
+          }
+        },
+        {
+          "id": "B",
+          "type": "yellow",
+          "text": "『就单位几个同事随便吃了口，聊着聊着就晚了。』半真半假，先把今晚应付过去。",
+          "effect": {
+            "integrity": -2
+          }
+        },
+        {
+          "id": "C",
+          "type": "orange",
+          "text": "『我这么大个人了，出个门还得事事报备？』带着酒气顶了回去。",
+          "effect": {
+            "integrity": -4
+          }
+        }
+      ],
+      "regulationRefs": [
+        "R-DS-77"
+      ]
+    },
+    {
+      "id": "CP4-6",
+      "title": "暗线D6/D7：酒驾执法记录 + 张伟炫耀",
+      "narration": "【暗线·交警执法记录仪】时间：10月3日 01:12。地点：XX路段。『请吹气。』仪器屏幕亮起：128mg/100ml。『你涉嫌危险驾驶，请跟我们回去接受调查。』（本段仅在酒驾已发生时呈现）\n\n【暗线·另一间酒局】张伟跟朋友碰杯：『李明远？他已经上道了。我让他办点事，他不好意思拒绝。这就叫放长线钓大鱼。』朋友问：『你不怕他反水？』张伟笑：『他敢吗？他收了我那么多东西，已经回不去了。』\n\n（这两幕，你都不会知道。）",
+      "presentIf": "playthroughGte2",
+      "options": [
+        {
+          "id": "继续",
+          "type": "green",
+          "text": "（画面暗下，故事继续。）"
+        },
+        {
+          "id": "回看",
+          "type": "green",
+          "text": "（再看一遍这些你从未见过的画面。）"
+        }
+      ],
+      "regulationRefs": [
+        "R-XF-133-1"
+      ]
+    }
+  ]
+}

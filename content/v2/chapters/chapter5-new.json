@@ -1,0 +1,87 @@
+{
+  "version": "v2.0",
+  "chapter": 5,
+  "title": "第五章·节后·代价与终局（新增CP）",
+  "summary": "v2 新增：CP5-2B 妻子摊牌（妻子线收束，承接 CP5-2）；CP5-4B 组织谈话深化（陈组长详细询问，玩家选择应对策略，pathB 分支）；CP5-7 暗线D8（纪检组汇总证据链，结局判定前，二周目解锁，纯展示）；CP5-8 周目差异内容（二周目/三周目依 playthrough 分流）。",
+  "choicePoints": [
+    {
+      "id": "CP5-2B",
+      "title": "妻子摊牌",
+      "narration": "夜里，王雅芝把几张购物卡、两张酒票和你的手机一起摆在茶几上。屏幕亮着，停留在钱芳的聊天界面。『明远，我什么都知道了。』她的声音出奇地平静，『东西是哪来的，这个人是谁，你心里清楚。我不吵也不闹——你自己选择吧。是跟我说实话，还是继续骗下去。』（👩妻子线·收束，承接 CP5-2）",
+      "skipIf": "receivedCountIsZero",
+      "options": [
+        { "id": "A", "type": "green", "text": "坐下来，把这个双节的事一件件说清楚：『是我不对。这些东西明天我就退、就交。』", "effect": { "integrity": 5 } },
+        { "id": "B", "type": "yellow", "text": "『东西就是正常节礼往来，那个人就是普通同学。你别多想。』承认一半，藏住一半。", "effect": { "integrity": -3 } },
+        { "id": "C", "type": "orange", "text": "『你翻我手机？』恼羞成怒，『我行得正坐得端，用不着跟你解释。』摔门进了书房。", "effect": { "integrity": -4 } }
+      ],
+      "regulationRefs": ["R-DS-77", "R-DS-88"]
+    },
+    {
+      "id": "CP5-4B",
+      "title": "组织谈话深化",
+      "narration": "纪检组谈话室。陈组长把一份材料推过来，语气不重，话却一句是一句：『李明远同志，今天请你来，是有些情况需要你说明。我们掌握的，可能比你想象的要多——双节期间的礼品往来、和管理服务对象的接触，还有10月3日凌晨的一些事。组织找你谈，是给你主动说明的机会。怎么把握，看你自己。』（🔍暗线兑现 · 承接 CP5-1 路径B）",
+      "branch": { "when": "integrityGe50AndNoFlags", "use": "light", "else": "deep" },
+      "variants": {
+        "light": {
+          "note": "廉洁值≥50 且无关键标志：提醒式谈话，问题尚轻",
+          "options": [
+            { "id": "A", "type": "green", "text": "主动把双节期间的往来梳理成清单，哪笔该退、哪笔该交，当场表态。", "effect": { "integrity": 5 } },
+            { "id": "B", "type": "yellow", "text": "『我就是跟朋友聚了聚，没什么大问题。』觉得组织小题大做。", "effect": { "integrity": -3 } }
+          ]
+        },
+        "deep": {
+          "note": "廉洁值<50 或有标志：陈组长逐条询问已掌握的线索",
+          "options": [
+            { "id": "A", "type": "green", "text": "『我主动向组织交代。』从第一份礼品说起，不隐瞒、不推卸，提交书面说明。", "effect": { "integrity": 6 } },
+            { "id": "B", "type": "yellow", "text": "只认组织已经点出来的，没点到的绝口不提，能少一桩是一桩。", "effect": { "integrity": -3 } },
+            { "id": "C", "type": "orange", "text": "『那些都是正常人情往来，举报是有人整我。』否认关键情节，把责任推给『有人诬陷』。", "effect": { "integrity": -5, "setFlags": ["defyInspect"] } }
+          ]
+        }
+      },
+      "options": [
+        { "id": "A", "type": "green", "text": "主动交代，如实说明。", "effect": { "integrity": 6 } },
+        { "id": "B", "type": "yellow", "text": "避重就轻，只认已被点出的部分。", "effect": { "integrity": -3 } },
+        { "id": "C", "type": "orange", "text": "否认关键情节，对抗谈话。", "effect": { "integrity": -5, "setFlags": ["defyInspect"] } }
+      ],
+      "regulationRefs": ["R-DS-56"]
+    },
+    {
+      "id": "CP5-7",
+      "title": "暗线D8：纪检组汇总证据链",
+      "narration": "【暗线·纪检组会议室】假期最后一个晚上，陈组长的桌上摊着一沓材料：匿名举报信、同事反映的记录、会所的消费流水、执法记录仪截图、钱芳的问询笔录。他一份份理齐，在汇总表上写下：『李明远，收受礼品礼金多次，涉嫌泄露项目信息，与管理服务对象不正当交往……证据链基本完整。』笔尖顿了顿，又添上一句：『其本人在谈话中的态度，作为量纪重要参考。』\n\n（结局判定中……）",
+      "presentIf": "playthroughGte2",
+      "options": [
+        { "id": "继续", "type": "green", "text": "（画面暗下，走向终局。）" },
+        { "id": "回看", "type": "green", "text": "（再看一遍这份关于你的卷宗。）" }
+      ],
+      "regulationRefs": ["R-DS-56"]
+    },
+    {
+      "id": "CP5-8",
+      "title": "周目差异：多周目回望",
+      "narration": "窗外烟花散尽。这一周目，你以李明远的身份走过了这个双节的每一个关口。而在你看不见的地方——另一双眼睛、另一段对话、另一份材料，始终在同步推进。是否回望那些你曾经看不见的角落？",
+      "branch": { "when": "playthroughGte2", "use": "ngPlus", "else": "firstRun" },
+      "variants": {
+        "firstRun": {
+          "note": "一周目：不剧透暗线，仅留下悬念，引导二周目",
+          "options": [
+            { "id": "A", "type": "green", "text": "『这个双节过去了，但有些事好像没看清。』——带着疑问，走向结局。" },
+            { "id": "B", "type": "green", "text": "『该做的选择都做了，就这样吧。』——平静地走向结局。" }
+          ]
+        },
+        "ngPlus": {
+          "note": "二周目/三周目：解锁暗线回望（三周目追加 NPC 内心戏入口），纯展示无数值写入",
+          "options": [
+            { "id": "A", "type": "green", "text": "回望那些暗处的画面：纪检组的灯光、妻子深夜翻手机的手、张伟酒局上的笑、钱芳的咖啡杯。" },
+            { "id": "B", "type": "green", "text": "不再回望。这一次，你想看看自己走出的结局。" }
+          ]
+        }
+      },
+      "options": [
+        { "id": "A", "type": "green", "text": "回望这个双节的每个关口。" },
+        { "id": "B", "type": "green", "text": "径直走向结局。" }
+      ],
+      "regulationRefs": []
+    }
+  ]
+}

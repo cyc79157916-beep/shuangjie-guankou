@@ -1,0 +1,36 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "https://shuangjie-guanqian.local/schema/regulations.schema.json",
+  "title": "Regulations（党纪法规引用清单）",
+  "description": "用于校验 content/v1.2/regulations.json 等党纪法规引用载体。引擎仅原样展示字段用于『法规对照』与审计留痕，不解析条款含义。",
+  "type": "object",
+  "required": ["version", "source", "note", "regulations"],
+  "additionalProperties": true,
+  "properties": {
+    "version": { "type": "string", "description": "内容版本，如 v1.2" },
+    "source": { "type": "string", "description": "数据来源说明" },
+    "note": { "type": "string", "description": "使用/审核注意" },
+    "regulations": {
+      "type": "array",
+      "description": "法规条目数组",
+      "items": {
+        "type": "object",
+        "required": ["id", "name", "article", "clauseTitle", "linkedChoicePoints", "applicableOutcome", "verifyStatus"],
+        "additionalProperties": true,
+        "properties": {
+          "id": { "type": "string", "description": "法规条目唯一 id，如 R-DS-88" },
+          "name": { "type": "string", "description": "法规名称" },
+          "article": { "type": "string", "description": "条款，如 第88条" },
+          "clauseTitle": { "type": "string", "description": "条款标题" },
+          "linkedChoicePoints": {
+            "type": "array",
+            "description": "关联的选择点 id 或结局 id（如 E6）",
+            "items": { "type": "string" }
+          },
+          "applicableOutcome": { "type": "string", "description": "适用结局/档次说明" },
+          "verifyStatus": { "type": "string", "description": "审核状态，待纪检/法务核实" }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,3016 @@
+{
+  "version": "phase3-dialogue-assets-2026-09-23",
+  "status": "已生成 177/177",
+  "items": {
+    "dialogue-ch1-CP1-1-o2-1": {
+      "id": "dialogue-ch1-CP1-1-o2-1",
+      "file": "dialogue-ch1-CP1-1-o2-1.wav",
+      "speaker": "李明远",
+      "status": "generated",
+      "bytes": 130764,
+      "durationMs": 2700,
+      "voice": "Chinese (Mandarin)_Reliable_Executive",
+      "speed": 1.04,
+      "emotion": "calm",
+      "voiceModify": {
+        "pitch": -4,
+        "intensity": -2,
+        "timbre": -18
+      },
+      "fingerprint": "6f6dac279a2f07dea88753b868a9a1cbda03e6644b1891dacd29d4ddaa8d68a1"
+    },
+    "dialogue-ch1-CP1-1-o3-1": {
+      "id": "dialogue-ch1-CP1-1-o3-1",
+      "file": "dialogue-ch1-CP1-1-o3-1.wav",
+      "speaker": "李明远",
+      "status": "generated",
+      "bytes": 109278,
+      "durationMs": 2252,
+      "voice": "Chinese (Mandarin)_Reliable_Executive",
+      "speed": 1.04,
+      "emotion": "calm",
+      "voiceModify": {
+        "pitch": -4,
+        "intensity": -2,
+        "timbre": -18
+      },
+      "fingerprint": "3996a44fb9f45adb9345209bbaa978f7888306f818354d7feac0fa5693ced73a"
+    },
+    "dialogue-ch1-CP1-1-o1-1": {
+      "id": "dialogue-ch1-CP1-1-o1-1",
+      "file": "dialogue-ch1-CP1-1-o1-1.wav",
+      "speaker": "李明远",
+      "status": "generated",
+      "bytes": 111564,
+      "durationMs": 2300,
+      "voice": "Chinese (Mandarin)_Reliable_Executive",
+      "speed": 1.04,
+      "emotion": "calm",
+      "voiceModify": {
+        "pitch": -4,
+        "intensity": -2,
+        "timbre": -18
+      },
+      "fingerprint": "b3211eb3d0ba8f3b5518849bf71aa3b84c33458fc0f64e275dafcb4ac062d7f3"
+    },
+    "dialogue-ch1-CP1-1-n1": {
+      "id": "dialogue-ch1-CP1-1-n1",
+      "file": "dialogue-ch1-CP1-1-n1.wav",
+      "speaker": "老周",
+      "status": "generated",
+      "bytes": 255564,
+      "durationMs": 5300,
+      "voice": "Chinese (Mandarin)_Reliable_Executive",
+      "speed": 1.04,
+      "emotion": "calm",
+      "voiceModify": {
+        "pitch": -4,
+        "intensity": -2,
+        "timbre": -18
+      },
+      "fingerprint": "453f67fdbfb93dc7b2dfc49af70206cd019658218a60ce4c1ad90089fe82383d"
+    },
+    "dialogue-ch1-CP1-2-o1-1": {
+      "id": "dialogue-ch1-CP1-2-o1-1",
+      "file": "dialogue-ch1-CP1-2-o1-1.wav",
+      "speaker": "李明远",
+      "status": "generated",
+      "bytes": 116364,
+      "durationMs": 2400,
+      "voice": "Chinese (Mandarin)_Reliable_Executive",
+      "speed": 1.04,
+      "emotion": "calm",
+      "voiceModify": {
+        "pitch": -4,
+        "intensity": -2,
+        "timbre": -18
+      },
+      "fingerprint": "65bdc4a0892dda5ddd69c2e9e86a558dc1b702917a3f9a1976188fbc7b465019"
+    },
+    "dialogue-ch1-CP1-2-n2": {
+      "id": "dialogue-ch1-CP1-2-n2",
+      "file": "dialogue-ch1-CP1-2-n2.wav",
+      "speaker": "王雅芝",
+      "status": "generated",
+      "bytes": 284364,
+      "durationMs": 5900,
+      "voice": "Chinese (Mandarin)_Wise_Women",
+      "speed": 1.02,
+      "emotion": "calm",
+      "voiceModify": {
+        "pitch": -2,
+        "intensity": -1,
+        "timbre": -8
+      },
+      "fingerprint": "836c95b0a2883b2ba9b82d13f02ce8e1482db1f2b85abc79bf7d26aa5db527da"
+    },
+    "dialogue-ch1-CP1-2-o2-1": {
+      "id": "dialogue-ch1-CP1-2-o2-1",
+      "file": "dialogue-ch1-CP1-2-o2-1.wav",
+      "speaker": "李明远",
+      "status": "generated",
+      "bytes": 82764,
+      "durationMs": 1700,
+      "voice": "Chinese (Mandarin)_Reliable_Executive",
+      "speed": 1.04,
+      "emotion": "calm",
+      "voiceModify": {
+        "pitch": -4,
+        "intensity": -2,
+        "timbre": -18
+      },
+      "fingerprint": "395b3a47b5f8fc9bb3d12c559ef90cdfbbd071e9c7518fcf918fe1241ffc2318"
+    },
+    "dialogue-ch1-CP1-2-n1": {
+      "id": "dialogue-ch1-CP1-2-n1",
+      "file": "dialogue-ch1-CP1-2-n1.wav",
+      "speaker": "王雅芝",
+      "status": "generated",
+      "bytes": 303564,
+      "durationMs": 6300,
+      "voice": "Chinese (Mandarin)_Wise_Women",
+      "speed": 1.02,
+      "emotion": "calm",
+      "voiceModify": {
+        "pitch": -2,
+        "intensity": -1,
+        "timbre": -8
+      },
+      "fingerprint": "33fa079d37d9435f0a0088b981a3a4673c066228e6d9a25bbde5f0d7e146afd7"
+    },
+    "dialogue-ch1-CP1-2-o3-1": {
+      "id": "dialogue-ch1-CP1-2-o3-1",
+      "file": "dialogue-ch1-CP1-2-o3-1.wav",
+      "speaker": "李明远",
+      "status": "generated",
+      "bytes": 101964,
+      "durationMs": 2100,
+      "voice": "Chinese (Mandarin)_Reliable_Executive",
+      "speed": 1.04,
+      "emotion": "calm",
+      "voiceModify": {
+        "pitch": -4,
+        "intensity": -2,
+        "timbre": -18
+      },
+      "fingerprint": "89c05d4045400f36e4dbaf39b2bb49ecbd60fe7acde1c8b319c7444cbddedec1"
+    },
+    "dialogue-ch1-CP1-3-n1": {
+      "id": "dialogue-ch1-CP1-3-n1",
+      "file": "dialogue-ch1-CP1-3-n1.wav",
+      "speaker": "张伟",
+      "status": "generated",
+      "bytes": 120422,
+      "durationMs": 2484,
+      "voice": "Chinese (Mandarin)_Radio_Host",
+      "speed": 1.06,
+      "emotion": "fluent",
+      "voiceModify": {
+        "pitch": 0,
+        "intensity": 4,
+        "timbre": 0
+      },
+      "fingerprint": "f762eb1bd16d91177212843f046a9850dc4d6270de0ff63bdbb46fc4cae8fd1b"
+    },
+    "dialogue-ch1-CP1-3-n2": {
+      "id": "dialogue-ch1-CP1-3-n2",
+      "file": "dialogue-ch1-CP1-3-n2.wav",
+      "speaker": "张伟",
+      "status": "generated",
+      "bytes": 375656,
+      "durationMs": 7801,
+      "voice": "Chinese (Mandarin)_Radio_Host",
+      "speed": 1.06,
+      "emotion": "fluent",
+      "voiceModify": {
+        "pitch": 0,
+        "intensity": 4,
+        "timbre": 0
+      },
+      "fingerprint": "33906d7dada0b823cb0e58549d6bbec4a3d403f0122c70d88cde21ca233fe233"
+    },
+    "dialogue-ch1-CP1-3-o1-1": {
+      "id": "dialogue-ch1-CP1-3-o1-1",
+      "file": "dialogue-ch1-CP1-3-o1-1.wav",
+      "speaker": "李明远",
+      "status": "generated",
+      "bytes": 125964,
+      "durationMs": 2600,
+      "voice": "Chinese (Mandarin)_Reliable_Executive",
+      "speed": 1.04,
+      "emotion": "calm",
+      "voiceModify": {
+        "pitch": -4,
+        "intensity": -2,
+        "timbre": -18
+      },
+      "fingerprint": "58a6c2366febdbab9c5e944faab18886a2920c1b363c9584e3459b1bf4a3cf88"
+    },
+    "dialogue-ch1-CP1-3-o2-1": {
+      "id": "dialogue-ch1-CP1-3-o2-1",
+      "file": "dialogue-ch1-CP1-3-o2-1.wav",
+      "speaker": "李明远",
+      "status": "generated",
+      "bytes": 178764,
+      "durationMs": 3700,
+      "voice": "Chinese (Mandarin)_Reliable_Executive",
+      "speed": 1.04,
+      "emotion": "calm",
+      "voiceModify": {
+        "pitch": -4,
+        "intensity": -2,
+        "timbre": -18
+      },
+      "fingerprint": "affd5fba650ea463781e62bdcaa67ec2fcbed638ed299d1ea7f283c21caf2a01"
+    },
+    "dialogue-ch1-CP1-4-n1": {
+      "id": "dialogue-ch1-CP1-4-n1",
+      "file": "dialogue-ch1-CP1-4-n1.wav",
+      "speaker": "副部长",
+      "status": "generated",
+      "bytes": 245964,
+      "durationMs": 5100,
+      "voice": "Chinese (Mandarin)_Reliable_Executive",
+      "speed": 0.95,
+      "emotion": "calm",
+      "voiceModify": {
+        "pitch": -8,
+        "intensity": -6,
+        "timbre": -24
+      },
+      "fingerprint": "790a068ff2f43620ab5ec25584e9f6dc45af97a4b6aea5a0707c258f565c9f81"
+    },
+    "dialogue-ch1-CP1-3-o3-1": {
+      "id": "dialogue-ch1-CP1-3-o3-1",
+      "file": "dialogue-ch1-CP1-3-o3-1.wav",
+      "speaker": "李明远",
+      "status": "generated",
+      "bytes": 164364,
+      "durationMs": 3400,
+      "voice": "Chinese (Mandarin)_Reliable_Executive",
+      "speed": 1.04,
+      "emotion": "calm",
+      "voiceModify": {
+        "pitch": -4,
+        "intensity": -2,
+        "timbre": -18
+      },
+      "fingerprint": "33a1185eaaf445636a17c6b7ef113c4b88e003f3cb36e8f7c8f71be35d79836b"
+    },
+    "dialogue-ch1-CP1-4-o1-1": {
+      "id": "dialogue-ch1-CP1-4-o1-1",
+      "file": "dialogue-ch1-CP1-4-o1-1.wav",
+      "speaker": "李明远",
+      "status": "generated",
+      "bytes": 63564,
+      "durationMs": 1300,
+      "voice": "Chinese (Mandarin)_Reliable_Executive",
+      "speed": 1.04,
+      "emotion": "calm",
+      "voiceModify": {
+        "pitch": -4,
+        "intensity": -2,
+        "timbre": -18
+      },
+      "fingerprint": "9eadd1e320230ac718fa7d6ac439df57358edd061659dd4779fe36ab32c72871"
+    },
+    "dialogue-ch1-CP1-4-o3-1": {
+      "id": "dialogue-ch1-CP1-4-o3-1",
+      "file": "dialogue-ch1-CP1-4-o3-1.wav",
+      "speaker": "李明远",
+      "status": "generated",
+      "bytes": 46304,
+      "durationMs": 940,
+      "voice": "Chinese (Mandarin)_Reliable_Executive",
+      "speed": 1.04,
+      "emotion": "calm",
+      "voiceModify": {
+        "pitch": -4,
+        "intensity": -2,
+        "timbre": -18
+      },
+      "fingerprint": "c5efd58dda1763e69ed1be1660dfa5b3560581ba08f3665700216963a3f9eb02"
+    },
+    "dialogue-ch1-CP1-4-o2-1": {
+      "id": "dialogue-ch1-CP1-4-o2-1",
+      "file": "dialogue-ch1-CP1-4-o2-1.wav",
+      "speaker": "李明远",
+      "status": "generated",
+      "bytes": 125964,
+      "durationMs": 2600,
+      "voice": "Chinese (Mandarin)_Reliable_Executive",
+      "speed": 1.04,
+      "emotion": "calm",
+      "voiceModify": {
+        "pitch": -4,
+        "intensity": -2,
+        "timbre": -18
+      },
+      "fingerprint": "f1c0d325ab1df6cec027bacadcd6f4db457aba43c3191fbe626dca2e983d663a"
+    },
+    "dialogue-ch1-CP1-2B-n1": {
+      "id": "dialogue-ch1-CP1-2B-n1",
+      "file": "dialogue-ch1-CP1-2B-n1.wav",
+      "speaker": "王雅芝",
+      "status": "generated",
+      "bytes": 217164,
+      "durationMs": 4500,
+      "voice": "Chinese (Mandarin)_Wise_Women",
+      "speed": 1.02,
+      "emotion": "calm",
+      "voiceModify": {
+        "pitch": -2,
+        "intensity": -1,
+        "timbre": -8
+      },
+      "fingerprint": "8bdfee8fafdc83ca20a807e53fa57ca9d19bee45f0e84832f346bfc46ff82c93"
+    },
+    "dialogue-ch1-CP1-2B-o1-1": {
+      "id": "dialogue-ch1-CP1-2B-o1-1",
+      "file": "dialogue-ch1-CP1-2B-o1-1.wav",
+      "speaker": "李明远",
+      "status": "generated",
+      "bytes": 159564,
+      "durationMs": 3300,
+      "voice": "Chinese (Mandarin)_Reliable_Executive",
+      "speed": 1.04,
+      "emotion": "calm",
+      "voiceModify": {
+        "pitch": -4,
+        "intensity": -2,
+        "timbre": -18
+      },
+      "fingerprint": "0b19fe3ce22ef307e3998ee70ad3200dfbc0220063223b9be1b5981cf8bf4f90"
+    },
+    "dialogue-ch1-CP1-2B-o2-1": {
+      "id": "dialogue-ch1-CP1-2B-o2-1",
+      "file": "dialogue-ch1-CP1-2B-o2-1.wav",
+      "speaker": "李明远",
+      "status": "generated",
+      "bytes": 135564,
+      "durationMs": 2800,
+      "voice": "Chinese (Mandarin)_Reliable_Executive",
+      "speed": 1.04,
+      "emotion": "calm",
+      "voiceModify": {
+        "pitch": -4,
+        "intensity": -2,
+        "timbre": -18
+      },
+      "fingerprint": "397e52d4de397d136ffef2fb865bcb43b14a566f8c7bd3b1d46e2bf2bebbfec0"
+    },
+    "dialogue-ch1-CP1-2B-o3-1": {
+      "id": "dialogue-ch1-CP1-2B-o3-1",
+      "file": "dialogue-ch1-CP1-2B-o3-1.wav",
+      "speaker": "李明远",
+      "status": "generated",
+      "bytes": 120980,
+      "durationMs": 2496,
+      "voice": "Chinese (Mandarin)_Reliable_Executive",
+      "speed": 1.04,
+      "emotion": "calm",
+      "voiceModify": {
+        "pitch": -4,
+        "intensity": -2,
+        "timbre": -18
+      },
+      "fingerprint": "90418a0dc4f3629adef039695ae04cfb6acc31f6e29958ae57276c29d9638ec0"
+    },
+    "dialogue-ch1-CP1-5-n1": {
+      "id": "dialogue-ch1-CP1-5-n1",
+      "file": "dialogue-ch1-CP1-5-n1.wav",
+      "speaker": "老周",
+      "status": "generated",
+      "bytes": 97164,
+      "durationMs": 2000,
+      "voice": "Chinese (Mandarin)_Reliable_Executive",
+      "speed": 1.04,
+      "emotion": "calm",
+      "voiceModify": {
+        "pitch": -4,
+        "intensity": -2,
+        "timbre": -18
+      },
+      "fingerprint": "dff94fc17d630d814581ffad8175cce04df1aa3da478d04bea091eb3268bb585"
+    },
+    "dialogue-ch1-CP1-5-n2": {
+      "id": "dialogue-ch1-CP1-5-n2",
+      "file": "dialogue-ch1-CP1-5-n2.wav",
+      "speaker": "张伟",
+      "status": "generated",
+      "bytes": 85872,
+      "durationMs": 1764,
+      "voice": "Chinese (Mandarin)_Radio_Host",
+      "speed": 1.06,
+      "emotion": "fluent",
+      "voiceModify": {
+        "pitch": 0,
+        "intensity": 4,
+        "timbre": 0
+      },
+      "fingerprint": "2430c8a46c89822e31e9e5aa53034c8f3c0c3674eca7f962bb64f14f511a5a01"
+    },
+    "dialogue-ch1-CP1-5-n3": {
+      "id": "dialogue-ch1-CP1-5-n3",
+      "file": "dialogue-ch1-CP1-5-n3.wav",
+      "speaker": "副部长",
+      "status": "generated",
+      "bytes": 193164,
+      "durationMs": 4000,
+      "voice": "Chinese (Mandarin)_Reliable_Executive",
+      "speed": 0.95,
+      "emotion": "calm",
+      "voiceModify": {
+        "pitch": -8,
+        "intensity": -6,
+        "timbre": -24
+      },
+      "fingerprint": "943950a83e8dacb6c22a4686b44f0891c8832d4bf4339b3ccc18267843bf797c"
+    },
+    "dialogue-ch1-CP1-5-o1-1": {
+      "id": "dialogue-ch1-CP1-5-o1-1",
+      "file": "dialogue-ch1-CP1-5-o1-1.wav",
+      "speaker": "李明远",
+      "status": "generated",
+      "bytes": 193164,
+      "durationMs": 4000,
+      "voice": "Chinese (Mandarin)_Reliable_Executive",
+      "speed": 1.04,
+      "emotion": "calm",
+      "voiceModify": {
+        "pitch": -4,
+        "intensity": -2,
+        "timbre": -18
+      },
+      "fingerprint": "6311fca47a3429db895cc084d276836efa3a4eca0d9f7050b883fdb673134a1b"
+    },
+    "dialogue-ch1-CP1-5-o2-1": {
+      "id": "dialogue-ch1-CP1-5-o2-1",
+      "file": "dialogue-ch1-CP1-5-o2-1.wav",
+      "speaker": "李明远",
+      "status": "generated",
+      "bytes": 154764,
+      "durationMs": 3200,
+      "voice": "Chinese (Mandarin)_Reliable_Executive",
+      "speed": 1.04,
+      "emotion": "calm",
+      "voiceModify": {
+        "pitch": -4,
+        "intensity": -2,
+        "timbre": -18
+      },
+      "fingerprint": "4251462be52568e5e230643aa0cc32d9c8566b003442d78d46a38e0be8c07954"
+    },
+    "dialogue-ch2-CP2-1-n1": {
+      "id": "dialogue-ch2-CP2-1-n1",
+      "file": "dialogue-ch2-CP2-1-n1.wav",
+      "speaker": "王雅芝",
+      "status": "generated",
+      "bytes": 298764,
+      "durationMs": 6200,
+      "voice": "Chinese (Mandarin)_Wise_Women",
+      "speed": 1.02,
+      "emotion": "calm",
+      "voiceModify": {
+        "pitch": -2,
+        "intensity": -1,
+        "timbre": -8
+      },
+      "fingerprint": "91d9ae87731666914c75f98f57f05b8ac5b710a3feeb7e9016e22dcbd6820e9b"
+    },
+    "dialogue-ch2-CP2-1-n2": {
+      "id": "dialogue-ch2-CP2-1-n2",
+      "file": "dialogue-ch2-CP2-1-n2.wav",
+      "speaker": "王雅芝",
+      "status": "generated",
+      "bytes": 159564,
+      "durationMs": 3300,
+      "voice": "Chinese (Mandarin)_Wise_Women",
+      "speed": 1.02,
+      "emotion": "calm",
+      "voiceModify": {
+        "pitch": -2,
+        "intensity": -1,
+        "timbre": -8
+      },
+      "fingerprint": "5f8b80d8b378d73965f343b8c7decfa32e500f7bb071fce102dbc899a55f5f59"
+    },
+    "dialogue-ch2-CP2-1-o1-1": {
+      "id": "dialogue-ch2-CP2-1-o1-1",
+      "file": "dialogue-ch2-CP2-1-o1-1.wav",
+      "speaker": "李明远",
+      "status": "generated",
+      "bytes": 121164,
+      "durationMs": 2500,
+      "voice": "Chinese (Mandarin)_Reliable_Executive",
+      "speed": 1.04,
+      "emotion": "calm",
+      "voiceModify": {
+        "pitch": -4,
+        "intensity": -2,
+        "timbre": -18
+      },
+      "fingerprint": "d7d95e3df5c544fc8753ec5b6ef07dcf3e42bc56f0c5e6abf32ce210c52cc704"
+    },
+    "dialogue-ch2-CP2-1-o3-1": {
+      "id": "dialogue-ch2-CP2-1-o3-1",
+      "file": "dialogue-ch2-CP2-1-o3-1.wav",
+      "speaker": "李明远",
+      "status": "generated",
+      "bytes": 97164,
+      "durationMs": 2000,
+      "voice": "Chinese (Mandarin)_Reliable_Executive",
+      "speed": 1.04,
+      "emotion": "calm",
+      "voiceModify": {
+        "pitch": -4,
+        "intensity": -2,
+        "timbre": -18
+      },
+      "fingerprint": "ccbb175b0a0ca745561a9dc8ec6796ae80a8ca46d80b42db8a55f06667060ae1"
+    },
+    "dialogue-ch2-CP2-1-o2-1": {
+      "id": "dialogue-ch2-CP2-1-o2-1",
+      "file": "dialogue-ch2-CP2-1-o2-1.wav",
+      "speaker": "李明远",
+      "status": "generated",
+      "bytes": 149964,
+      "durationMs": 3100,
+      "voice": "Chinese (Mandarin)_Reliable_Executive",
+      "speed": 1.04,
+      "emotion": "calm",
+      "voiceModify": {
+        "pitch": -4,
+        "intensity": -2,
+        "timbre": -18
+      },
+      "fingerprint": "d5a7ee0e4d67884e662b1c0160164cbf06cc7602d6da54cea13aed95a03f68e9"
+    },
+    "dialogue-ch2-CP2-2A-n1": {
+      "id": "dialogue-ch2-CP2-2A-n1",
+      "file": "dialogue-ch2-CP2-2A-n1.wav",
+      "speaker": "张伟",
+      "status": "generated",
+      "bytes": 309898,
+      "durationMs": 6431,
+      "voice": "Chinese (Mandarin)_Radio_Host",
+      "speed": 1.06,
+      "emotion": "fluent",
+      "voiceModify": {
+        "pitch": 0,
+        "intensity": 4,
+        "timbre": 0
+      },
+      "fingerprint": "f0964fb7867a99d36e256dacf092cdcca7f642bf08a2d18a9e37e5a581a8e8c8"
+    },
+    "dialogue-ch2-CP2-2A-n2": {
+      "id": "dialogue-ch2-CP2-2A-n2",
+      "file": "dialogue-ch2-CP2-2A-n2.wav",
+      "speaker": "张伟",
+      "status": "generated",
+      "bytes": 107048,
+      "durationMs": 2205,
+      "voice": "Chinese (Mandarin)_Radio_Host",
+      "speed": 1.06,
+      "emotion": "fluent",
+      "voiceModify": {
+        "pitch": 0,
+        "intensity": 4,
+        "timbre": 0
+      },
+      "fingerprint": "759a5814fb6fc183c5b1a890283afc9aaf36ced2a6435b232d7568fcf9d0634a"
+    },
+    "dialogue-ch2-CP2-2A-o1-1": {
+      "id": "dialogue-ch2-CP2-2A-o1-1",
+      "file": "dialogue-ch2-CP2-2A-o1-1.wav",
+      "speaker": "李明远",
+      "status": "generated",
+      "bytes": 135564,
+      "durationMs": 2800,
+      "voice": "Chinese (Mandarin)_Reliable_Executive",
+      "speed": 1.04,
+      "emotion": "calm",
+      "voiceModify": {
+        "pitch": -4,
+        "intensity": -2,
+        "timbre": -18
+      },
+      "fingerprint": "6deb225dfa191287db90a2a102e1f41a631305de650a1e702c62dca9db8daeb1"
+    },
+    "dialogue-ch2-CP2-2A-o2-1": {
+      "id": "dialogue-ch2-CP2-2A-o2-1",
+      "file": "dialogue-ch2-CP2-2A-o2-1.wav",
+      "speaker": "李明远",
+      "status": "generated",
+      "bytes": 92364,
+      "durationMs": 1900,
+      "voice": "Chinese (Mandarin)_Reliable_Executive",
+      "speed": 1.04,
+      "emotion": "calm",
+      "voiceModify": {
+        "pitch": -4,
+        "intensity": -2,
+        "timbre": -18
+      },
+      "fingerprint": "adb5df0b51981406a5969cfb24ba3cc27ec97cc409df97c765f02ecfedf32bb6"
+    },
+    "dialogue-ch2-CP2-2A-o3-1": {
+      "id": "dialogue-ch2-CP2-2A-o3-1",
+      "file": "dialogue-ch2-CP2-2A-o3-1.wav",
+      "speaker": "李明远",
+      "status": "generated",
+      "bytes": 164364,
+      "durationMs": 3400,
+      "voice": "Chinese (Mandarin)_Reliable_Executive",
+      "speed": 1.04,
+      "emotion": "calm",
+      "voiceModify": {
+        "pitch": -4,
+        "intensity": -2,
+        "timbre": -18
+      },
+      "fingerprint": "dc3cf22adceaf654d006dcf5af0f664464bbc58bb837015e8a559858b3ff39da"
+    },
+    "dialogue-ch2-CP2-2B-o1-1": {
+      "id": "dialogue-ch2-CP2-2B-o1-1",
+      "file": "dialogue-ch2-CP2-2B-o1-1.wav",
+      "speaker": "李明远",
+      "status": "generated",
+      "bytes": 106764,
+      "durationMs": 2200,
+      "voice": "Chinese (Mandarin)_Reliable_Executive",
+      "speed": 1.04,
+      "emotion": "calm",
+      "voiceModify": {
+        "pitch": -4,
+        "intensity": -2,
+        "timbre": -18
+      },
+      "fingerprint": "d85afed3ea42b79229b7673ff7e5aa86ae1c1b86424cb7f2d2598c45b3ccaf0f"
+    },
+    "dialogue-ch2-CP2-2B-o2-1": {
+      "id": "dialogue-ch2-CP2-2B-o2-1",
+      "file": "dialogue-ch2-CP2-2B-o2-1.wav",
+      "speaker": "李明远",
+      "status": "generated",
+      "bytes": 92364,
+      "durationMs": 1900,
+      "voice": "Chinese (Mandarin)_Reliable_Executive",
+      "speed": 1.04,
+      "emotion": "calm",
+      "voiceModify": {
+        "pitch": -4,
+        "intensity": -2,
+        "timbre": -18
+      },
+      "fingerprint": "201d71549b6f754bd8f879dfaa466a77edcb755d3a71b1c01e43969cced76258"
+    },
+    "dialogue-ch2-CP2-3-n1": {
+      "id": "dialogue-ch2-CP2-3-n1",
+      "file": "dialogue-ch2-CP2-3-n1.wav",
+      "speaker": "张伟",
+      "status": "generated",
+      "bytes": 118750,
+      "durationMs": 2449,
+      "voice": "Chinese (Mandarin)_Radio_Host",
+      "speed": 1.06,
+      "emotion": "fluent",
+      "voiceModify": {
+        "pitch": 0,
+        "intensity": 4,
+        "timbre": 0
+      },
+      "fingerprint": "3b87fed2d6e80ff342019187fb947243310a0cd94704fe88691e8b53cc456bb3"
+    },
+    "dialogue-ch2-CP2-3-n2": {
+      "id": "dialogue-ch2-CP2-3-n2",
+      "file": "dialogue-ch2-CP2-3-n2.wav",
+      "speaker": "张伟",
+      "status": "generated",
+      "bytes": 289164,
+      "durationMs": 6000,
+      "voice": "Chinese (Mandarin)_Radio_Host",
+      "speed": 1.06,
+      "emotion": "fluent",
+      "voiceModify": {
+        "pitch": 0,
+        "intensity": 4,
+        "timbre": 0
+      },
+      "fingerprint": "35f51acf7301c35d50f84b5c410ac230e0ce3bfc554879cb46801b1bb8a5fb66"
+    },
+    "dialogue-ch2-CP2-3-o1-1": {
+      "id": "dialogue-ch2-CP2-3-o1-1",
+      "file": "dialogue-ch2-CP2-3-o1-1.wav",
+      "speaker": "李明远",
+      "status": "generated",
+      "bytes": 145164,
+      "durationMs": 3000,
+      "voice": "Chinese (Mandarin)_Reliable_Executive",
+      "speed": 1.04,
+      "emotion": "calm",
+      "voiceModify": {
+        "pitch": -4,
+        "intensity": -2,
+        "timbre": -18
+      },
+      "fingerprint": "3459d3159d05d7104c0876bb2fee2840fadaee3906413b9d48b4b74150e976df"
+    },
+    "dialogue-ch2-CP2-3-o2-1": {
+      "id": "dialogue-ch2-CP2-3-o2-1",
+      "file": "dialogue-ch2-CP2-3-o2-1.wav",
+      "speaker": "李明远",
+      "status": "generated",
+      "bytes": 178764,
+      "durationMs": 3700,
+      "voice": "Chinese (Mandarin)_Reliable_Executive",
+      "speed": 1.04,
+      "emotion": "calm",
+      "voiceModify": {
+        "pitch": -4,
+        "intensity": -2,
+        "timbre": -18
+      },
+      "fingerprint": "3201c46639dca949f2b57836557539bc2ced8526479323f8fee56d8255446cf3"
+    },
+    "dialogue-ch2-CP2-3-o3-1": {
+      "id": "dialogue-ch2-CP2-3-o3-1",
+      "file": "dialogue-ch2-CP2-3-o3-1.wav",
+      "speaker": "李明远",
+      "status": "generated",
+      "bytes": 245964,
+      "durationMs": 5100,
+      "voice": "Chinese (Mandarin)_Reliable_Executive",
+      "speed": 1.04,
+      "emotion": "calm",
+      "voiceModify": {
+        "pitch": -4,
+        "intensity": -2,
+        "timbre": -18
+      },
+      "fingerprint": "1865b134ccb9117fd820dd0ed3f72024556544ef013e6d9cd4e707ca580fed3e"
+    },
+    "dialogue-ch2-CP2-3-n3": {
+      "id": "dialogue-ch2-CP2-3-n3",
+      "file": "dialogue-ch2-CP2-3-n3.wav",
+      "speaker": "张伟",
+      "status": "generated",
+      "bytes": 186182,
+      "durationMs": 3854,
+      "voice": "Chinese (Mandarin)_Radio_Host",
+      "speed": 1.06,
+      "emotion": "fluent",
+      "voiceModify": {
+        "pitch": 0,
+        "intensity": 4,
+        "timbre": 0
+      },
+      "fingerprint": "1193c017192737813a40f69ba9218e64130ba555232afb3440dcfbd82e4001af"
+    },
+    "dialogue-ch2-CP2-4-n2": {
+      "id": "dialogue-ch2-CP2-4-n2",
+      "file": "dialogue-ch2-CP2-4-n2.wav",
+      "speaker": "刘总",
+      "status": "generated",
+      "bytes": 121538,
+      "durationMs": 2507,
+      "voice": "Chinese (Mandarin)_Humorous_Elder",
+      "speed": 1.02,
+      "emotion": "fluent",
+      "voiceModify": {
+        "pitch": 0,
+        "intensity": 2,
+        "timbre": 0
+      },
+      "fingerprint": "b21218c46afed38446280b0f8c58e795f8f8e326dd849deafd89f80a25b64a07"
+    },
+    "dialogue-ch2-CP2-4-o1-1": {
+      "id": "dialogue-ch2-CP2-4-o1-1",
+      "file": "dialogue-ch2-CP2-4-o1-1.wav",
+      "speaker": "李明远",
+      "status": "generated",
+      "bytes": 121164,
+      "durationMs": 2500,
+      "voice": "Chinese (Mandarin)_Reliable_Executive",
+      "speed": 1.04,
+      "emotion": "calm",
+      "voiceModify": {
+        "pitch": -4,
+        "intensity": -2,
+        "timbre": -18
+      },
+      "fingerprint": "11a19a0822adb83f3aa76d01f758c8258886604e4e2d2551fadcdffdf465b9e6"
+    },
+    "dialogue-ch2-CP2-4-o2-1": {
+      "id": "dialogue-ch2-CP2-4-o2-1",
+      "file": "dialogue-ch2-CP2-4-o2-1.wav",
+      "speaker": "李明远",
+      "status": "generated",
+      "bytes": 63564,
+      "durationMs": 1300,
+      "voice": "Chinese (Mandarin)_Reliable_Executive",
+      "speed": 1.04,
+      "emotion": "calm",
+      "voiceModify": {
+        "pitch": -4,
+        "intensity": -2,
+        "timbre": -18
+      },
+      "fingerprint": "b58d5724c4f9ae6f0bb1993e9c7d21c9da325d6c02114fd77ed5f87d8d7de43a"
+    },
+    "dialogue-ch2-CP2-4-o3-1": {
+      "id": "dialogue-ch2-CP2-4-o3-1",
+      "file": "dialogue-ch2-CP2-4-o3-1.wav",
+      "speaker": "李明远",
+      "status": "generated",
+      "bytes": 145164,
+      "durationMs": 3000,
+      "voice": "Chinese (Mandarin)_Reliable_Executive",
+      "speed": 1.04,
+      "emotion": "calm",
+      "voiceModify": {
+        "pitch": -4,
+        "intensity": -2,
+        "timbre": -18
+      },
+      "fingerprint": "bebcc78f95c1638aece5f851c5734bf131414156242de848c3022e892c36bc44"
+    },
+    "dialogue-ch2-CP2-5-n1": {
+      "id": "dialogue-ch2-CP2-5-n1",
+      "file": "dialogue-ch2-CP2-5-n1.wav",
+      "speaker": "老周",
+      "status": "generated",
+      "bytes": 197964,
+      "durationMs": 4100,
+      "voice": "Chinese (Mandarin)_Reliable_Executive",
+      "speed": 1.04,
+      "emotion": "calm",
+      "voiceModify": {
+        "pitch": -4,
+        "intensity": -2,
+        "timbre": -18
+      },
+      "fingerprint": "6079173df751a6766c0a48bd0c904ebd2c83ad436a1efc0b6fc138cd0b5f0d9c"
+    },
+    "dialogue-ch2-CP2-5-n2": {
+      "id": "dialogue-ch2-CP2-5-n2",
+      "file": "dialogue-ch2-CP2-5-n2.wav",
+      "speaker": "老周",
+      "status": "generated",
+      "bytes": 231564,
+      "durationMs": 4800,
+      "voice": "Chinese (Mandarin)_Reliable_Executive",
+      "speed": 1.04,
+      "emotion": "calm",
+      "voiceModify": {
+        "pitch": -4,
+        "intensity": -2,
+        "timbre": -18
+      },
+      "fingerprint": "5ea20ea8084e28287cb6f80382e3577acd6a3bfd20bfaf46aa20c3929e7f17ba"
+    },
+    "dialogue-ch2-CP2-5-o1-1": {
+      "id": "dialogue-ch2-CP2-5-o1-1",
+      "file": "dialogue-ch2-CP2-5-o1-1.wav",
+      "speaker": "李明远",
+      "status": "generated",
+      "bytes": 111564,
+      "durationMs": 2300,
+      "voice": "Chinese (Mandarin)_Reliable_Executive",
+      "speed": 1.04,
+      "emotion": "calm",
+      "voiceModify": {
+        "pitch": -4,
+        "intensity": -2,
+        "timbre": -18
+      },
+      "fingerprint": "ab4170ed19d7b2778ea9301be9e38cc06ad78d3c4feec72493a8fb4b175ff938"
+    },
+    "dialogue-ch2-CP2-5-o2-1": {
+      "id": "dialogue-ch2-CP2-5-o2-1",
+      "file": "dialogue-ch2-CP2-5-o2-1.wav",
+      "speaker": "李明远",
+      "status": "generated",
+      "bytes": 97164,
+      "durationMs": 2000,
+      "voice": "Chinese (Mandarin)_Reliable_Executive",
+      "speed": 1.04,
+      "emotion": "calm",
+      "voiceModify": {
+        "pitch": -4,
+        "intensity": -2,
+        "timbre": -18
+      },
+      "fingerprint": "179b540963a064b2b5d4630f4de34c6dfb55cf030c6d13aeb988bc7e0933691d"
+    },
+    "dialogue-ch2-CP2-6-n1": {
+      "id": "dialogue-ch2-CP2-6-n1",
+      "file": "dialogue-ch2-CP2-6-n1.wav",
+      "speaker": "刘总",
+      "status": "generated",
+      "bytes": 99246,
+      "durationMs": 2043,
+      "voice": "Chinese (Mandarin)_Humorous_Elder",
+      "speed": 1.02,
+      "emotion": "fluent",
+      "voiceModify": {
+        "pitch": 0,
+        "intensity": 2,
+        "timbre": 0
+      },
+      "fingerprint": "81de570f2dd24287a1873b6dea72fa8891c71ef35a19040593130a40cd2336d0"
+    },
+    "dialogue-ch2-CP2-6-n2": {
+      "id": "dialogue-ch2-CP2-6-n2",
+      "file": "dialogue-ch2-CP2-6-n2.wav",
+      "speaker": "王雅芝",
+      "status": "generated",
+      "bytes": 130764,
+      "durationMs": 2700,
+      "voice": "Chinese (Mandarin)_Wise_Women",
+      "speed": 1.02,
+      "emotion": "calm",
+      "voiceModify": {
+        "pitch": -2,
+        "intensity": -1,
+        "timbre": -8
+      },
+      "fingerprint": "0c234364ab4f5401c7f0214064fd6a2420e0bc089acb89819ab3d36143428f00"
+    },
+    "dialogue-ch2-CP2-6-o1-1": {
+      "id": "dialogue-ch2-CP2-6-o1-1",
+      "file": "dialogue-ch2-CP2-6-o1-1.wav",
+      "speaker": "李明远",
+      "status": "generated",
+      "bytes": 116364,
+      "durationMs": 2400,
+      "voice": "Chinese (Mandarin)_Reliable_Executive",
+      "speed": 1.04,
+      "emotion": "calm",
+      "voiceModify": {
+        "pitch": -4,
+        "intensity": -2,
+        "timbre": -18
+      },
+      "fingerprint": "4a53febb9d2f8ef7e7bfd0d54efdbbab58a3e8280acf8fc13760796ebf30f522"
+    },
+    "dialogue-ch2-CP2-5-o3-1": {
+      "id": "dialogue-ch2-CP2-5-o3-1",
+      "file": "dialogue-ch2-CP2-5-o3-1.wav",
+      "speaker": "李明远",
+      "status": "generated",
+      "bytes": 125964,
+      "durationMs": 2600,
+      "voice": "Chinese (Mandarin)_Reliable_Executive",
+      "speed": 1.04,
+      "emotion": "calm",
+      "voiceModify": {
+        "pitch": -4,
+        "intensity": -2,
+        "timbre": -18
+      },
+      "fingerprint": "3d8434b4e286341e1bcf1cd537e6edcf94a2017ff78fee9c65f1eed446f2e603"
+    },
+    "dialogue-ch2-CP2-6-o2-1": {
+      "id": "dialogue-ch2-CP2-6-o2-1",
+      "file": "dialogue-ch2-CP2-6-o2-1.wav",
+      "speaker": "李明远",
+      "status": "generated",
+      "bytes": 130764,
+      "durationMs": 2700,
+      "voice": "Chinese (Mandarin)_Reliable_Executive",
+      "speed": 1.04,
+      "emotion": "calm",
+      "voiceModify": {
+        "pitch": -4,
+        "intensity": -2,
+        "timbre": -18
+      },
+      "fingerprint": "e2641cd82d3762d4394db329245471a9e9d2e47f7e74251c12e937627826c563"
+    },
+    "dialogue-ch2-CP2-6-o3-1": {
+      "id": "dialogue-ch2-CP2-6-o3-1",
+      "file": "dialogue-ch2-CP2-6-o3-1.wav",
+      "speaker": "李明远",
+      "status": "generated",
+      "bytes": 159564,
+      "durationMs": 3300,
+      "voice": "Chinese (Mandarin)_Reliable_Executive",
+      "speed": 1.04,
+      "emotion": "calm",
+      "voiceModify": {
+        "pitch": -4,
+        "intensity": -2,
+        "timbre": -18
+      },
+      "fingerprint": "49ba4363c9c68f985b1ba88177b26cd28592927d81f97f525c094a901c1e72f2"
+    },
+    "dialogue-ch3-CP3-1-n2": {
+      "id": "dialogue-ch3-CP3-1-n2",
+      "file": "dialogue-ch3-CP3-1-n2.wav",
+      "speaker": "李明远",
+      "status": "generated",
+      "bytes": 183564,
+      "durationMs": 3800,
+      "voice": "Chinese (Mandarin)_Reliable_Executive",
+      "speed": 1.04,
+      "emotion": "calm",
+      "voiceModify": {
+        "pitch": -4,
+        "intensity": -2,
+        "timbre": -18
+      },
+      "fingerprint": "3af3b310b6a51596c77daf9dcd6426ca9e085d79e247340d1a0136b67b18e5ea"
+    },
+    "dialogue-ch3-CP3-2-n1": {
+      "id": "dialogue-ch3-CP3-2-n1",
+      "file": "dialogue-ch3-CP3-2-n1.wav",
+      "speaker": "赵刚",
+      "status": "generated",
+      "bytes": 251940,
+      "durationMs": 5224,
+      "voice": "Chinese (Mandarin)_Radio_Host",
+      "speed": 1.06,
+      "emotion": "fluent",
+      "voiceModify": {
+        "pitch": 0,
+        "intensity": 4,
+        "timbre": 0
+      },
+      "fingerprint": "dd109fb0a1d9341a5d04b7bb8f38e68f80cd4e9baf35dd5be1ced6dd6917472a"
+    },
+    "dialogue-ch3-CP3-2-n2": {
+      "id": "dialogue-ch3-CP3-2-n2",
+      "file": "dialogue-ch3-CP3-2-n2.wav",
+      "speaker": "赵刚",
+      "status": "generated",
+      "bytes": 151630,
+      "durationMs": 3134,
+      "voice": "Chinese (Mandarin)_Radio_Host",
+      "speed": 1.06,
+      "emotion": "fluent",
+      "voiceModify": {
+        "pitch": 0,
+        "intensity": 4,
+        "timbre": 0
+      },
+      "fingerprint": "abc44337e6d21c00280c19262eadd9fd78c8d7bcc6e6d8736119ad455280cc65"
+    },
+    "dialogue-ch3-CP3-2-o1-1": {
+      "id": "dialogue-ch3-CP3-2-o1-1",
+      "file": "dialogue-ch3-CP3-2-o1-1.wav",
+      "speaker": "李明远",
+      "status": "generated",
+      "bytes": 169164,
+      "durationMs": 3500,
+      "voice": "Chinese (Mandarin)_Reliable_Executive",
+      "speed": 1.04,
+      "emotion": "calm",
+      "voiceModify": {
+        "pitch": -4,
+        "intensity": -2,
+        "timbre": -18
+      },
+      "fingerprint": "d152d8158c190002b1c664873946ddf9486a6d864f5e7846933536afec35ff50"
+    },
+    "dialogue-ch3-CP3-2-o2-1": {
+      "id": "dialogue-ch3-CP3-2-o2-1",
+      "file": "dialogue-ch3-CP3-2-o2-1.wav",
+      "speaker": "李明远",
+      "status": "generated",
+      "bytes": 135564,
+      "durationMs": 2800,
+      "voice": "Chinese (Mandarin)_Reliable_Executive",
+      "speed": 1.04,
+      "emotion": "calm",
+      "voiceModify": {
+        "pitch": -4,
+        "intensity": -2,
+        "timbre": -18
+      },
+      "fingerprint": "1ec41740bbc3d07220d28b83258b035df78fc38ecf223130e0597d597441a4a6"
+    },
+    "dialogue-ch3-CP3-2-o3-1": {
+      "id": "dialogue-ch3-CP3-2-o3-1",
+      "file": "dialogue-ch3-CP3-2-o3-1.wav",
+      "speaker": "李明远",
+      "status": "generated",
+      "bytes": 149964,
+      "durationMs": 3100,
+      "voice": "Chinese (Mandarin)_Reliable_Executive",
+      "speed": 1.04,
+      "emotion": "calm",
+      "voiceModify": {
+        "pitch": -4,
+        "intensity": -2,
+        "timbre": -18
+      },
+      "fingerprint": "5f6f0ee7e97b5cd11335272c85085e7bd2fc942350828addca48e13b052763a2"
+    },
+    "dialogue-ch3-CP3-3-n1": {
+      "id": "dialogue-ch3-CP3-3-n1",
+      "file": "dialogue-ch3-CP3-3-n1.wav",
+      "speaker": "老周",
+      "status": "generated",
+      "bytes": 97164,
+      "durationMs": 2000,
+      "voice": "Chinese (Mandarin)_Reliable_Executive",
+      "speed": 1.04,
+      "emotion": "calm",
+      "voiceModify": {
+        "pitch": -4,
+        "intensity": -2,
+        "timbre": -18
+      },
+      "fingerprint": "dab1ab9d222d8bccd50d11687cb191cb7bf305f23ad3248860d026768f70202b"
+    },
+    "dialogue-ch3-CP3-3-n3": {
+      "id": "dialogue-ch3-CP3-3-n3",
+      "file": "dialogue-ch3-CP3-3-n3.wav",
+      "speaker": "钱芳",
+      "status": "generated",
+      "bytes": 129896,
+      "durationMs": 2681,
+      "voice": "Chinese (Mandarin)_Warm_Girl",
+      "speed": 1.08,
+      "emotion": "fluent",
+      "voiceModify": {
+        "pitch": 2,
+        "intensity": 3,
+        "timbre": 5
+      },
+      "fingerprint": "2265fa5cb7ed81a433e65b07949cfc1a1aa55d25c8b93d53e42d352215b1e122"
+    },
+    "dialogue-ch3-CP3-3-n2": {
+      "id": "dialogue-ch3-CP3-3-n2",
+      "file": "dialogue-ch3-CP3-3-n2.wav",
+      "speaker": "钱芳",
+      "status": "generated",
+      "bytes": 171692,
+      "durationMs": 3552,
+      "voice": "Chinese (Mandarin)_Warm_Girl",
+      "speed": 1.08,
+      "emotion": "fluent",
+      "voiceModify": {
+        "pitch": 2,
+        "intensity": 3,
+        "timbre": 5
+      },
+      "fingerprint": "b87c288f087f60d423c9159a04555453e932ba96bde637f8d8081b84585b8fd4"
+    },
+    "dialogue-ch3-CP3-3-o2-1": {
+      "id": "dialogue-ch3-CP3-3-o2-1",
+      "file": "dialogue-ch3-CP3-3-o2-1.wav",
+      "speaker": "李明远",
+      "status": "generated",
+      "bytes": 149964,
+      "durationMs": 3100,
+      "voice": "Chinese (Mandarin)_Reliable_Executive",
+      "speed": 1.04,
+      "emotion": "calm",
+      "voiceModify": {
+        "pitch": -4,
+        "intensity": -2,
+        "timbre": -18
+      },
+      "fingerprint": "5acf59a5976f5008ee0f34caceb29807a7182f829e3415f6982de761d3efe4fb"
+    },
+    "dialogue-ch3-CP3-3-o3-1": {
+      "id": "dialogue-ch3-CP3-3-o3-1",
+      "file": "dialogue-ch3-CP3-3-o3-1.wav",
+      "speaker": "李明远",
+      "status": "generated",
+      "bytes": 97164,
+      "durationMs": 2000,
+      "voice": "Chinese (Mandarin)_Reliable_Executive",
+      "speed": 1.04,
+      "emotion": "calm",
+      "voiceModify": {
+        "pitch": -4,
+        "intensity": -2,
+        "timbre": -18
+      },
+      "fingerprint": "dc4041075baa62919855e77583acabe7d1a2e2203db78b24b86258722061080c"
+    },
+    "dialogue-ch3-CP3-3B-n1": {
+      "id": "dialogue-ch3-CP3-3B-n1",
+      "file": "dialogue-ch3-CP3-3B-n1.wav",
+      "speaker": "钱芳",
+      "status": "generated",
+      "bytes": 76954,
+      "durationMs": 1578,
+      "voice": "Chinese (Mandarin)_Warm_Girl",
+      "speed": 1.08,
+      "emotion": "fluent",
+      "voiceModify": {
+        "pitch": 2,
+        "intensity": 3,
+        "timbre": 5
+      },
+      "fingerprint": "73516c7a55215ec1370e4692fee369e6049ceebd961d8db3feb970470cc2df34"
+    },
+    "dialogue-ch3-CP3-3B-n2": {
+      "id": "dialogue-ch3-CP3-3B-n2",
+      "file": "dialogue-ch3-CP3-3B-n2.wav",
+      "speaker": "钱芳",
+      "status": "generated",
+      "bytes": 200114,
+      "durationMs": 4144,
+      "voice": "Chinese (Mandarin)_Warm_Girl",
+      "speed": 1.08,
+      "emotion": "fluent",
+      "voiceModify": {
+        "pitch": 2,
+        "intensity": 3,
+        "timbre": 5
+      },
+      "fingerprint": "e39dc320247e1f60325a722d3c78025ed0a7d9107fb56373dee39f57c30bc964"
+    },
+    "dialogue-ch3-CP3-3B-n3": {
+      "id": "dialogue-ch3-CP3-3B-n3",
+      "file": "dialogue-ch3-CP3-3B-n3.wav",
+      "speaker": "钱芳",
+      "status": "generated",
+      "bytes": 173364,
+      "durationMs": 3587,
+      "voice": "Chinese (Mandarin)_Warm_Girl",
+      "speed": 1.08,
+      "emotion": "fluent",
+      "voiceModify": {
+        "pitch": 2,
+        "intensity": 3,
+        "timbre": 5
+      },
+      "fingerprint": "25e62f3ac63e9d4111b41e91d22f899111f1130920e772399181a0bee4bc2a39"
+    },
+    "dialogue-ch3-CP3-3B-o1-1": {
+      "id": "dialogue-ch3-CP3-3B-o1-1",
+      "file": "dialogue-ch3-CP3-3B-o1-1.wav",
+      "speaker": "李明远",
+      "status": "generated",
+      "bytes": 125964,
+      "durationMs": 2600,
+      "voice": "Chinese (Mandarin)_Reliable_Executive",
+      "speed": 1.04,
+      "emotion": "calm",
+      "voiceModify": {
+        "pitch": -4,
+        "intensity": -2,
+        "timbre": -18
+      },
+      "fingerprint": "505aa421b36f52ca05873073004961654da1b7d05b0deb93b554440576642a71"
+    },
+    "dialogue-ch3-CP3-3B-o2-1": {
+      "id": "dialogue-ch3-CP3-3B-o2-1",
+      "file": "dialogue-ch3-CP3-3B-o2-1.wav",
+      "speaker": "李明远",
+      "status": "generated",
+      "bytes": 82764,
+      "durationMs": 1700,
+      "voice": "Chinese (Mandarin)_Reliable_Executive",
+      "speed": 1.04,
+      "emotion": "calm",
+      "voiceModify": {
+        "pitch": -4,
+        "intensity": -2,
+        "timbre": -18
+      },
+      "fingerprint": "e117833f8a5be4d4abf3dec0a9fb0eb70fd001a5a8e39e6cd5f121630f63ee16"
+    },
+    "dialogue-ch3-CP3-3B-o3-1": {
+      "id": "dialogue-ch3-CP3-3B-o3-1",
+      "file": "dialogue-ch3-CP3-3B-o3-1.wav",
+      "speaker": "李明远",
+      "status": "generated",
+      "bytes": 92364,
+      "durationMs": 1900,
+      "voice": "Chinese (Mandarin)_Reliable_Executive",
+      "speed": 1.04,
+      "emotion": "calm",
+      "voiceModify": {
+        "pitch": -4,
+        "intensity": -2,
+        "timbre": -18
+      },
+      "fingerprint": "7a94db3a20b0686d857389e781f19aae45ac90cdcf64611743f5cefa715bc2b5"
+    },
+    "dialogue-ch3-CP3-4-n1": {
+      "id": "dialogue-ch3-CP3-4-n1",
+      "file": "dialogue-ch3-CP3-4-n1.wav",
+      "speaker": "老周",
+      "status": "generated",
+      "bytes": 375564,
+      "durationMs": 7800,
+      "voice": "Chinese (Mandarin)_Reliable_Executive",
+      "speed": 1.04,
+      "emotion": "calm",
+      "voiceModify": {
+        "pitch": -4,
+        "intensity": -2,
+        "timbre": -18
+      },
+      "fingerprint": "089a521a547e7c348acbdd9b3d25c36cc7bf959ae71ebec21212bc18b5ed6397"
+    },
+    "dialogue-ch3-CP3-4-n2": {
+      "id": "dialogue-ch3-CP3-4-n2",
+      "file": "dialogue-ch3-CP3-4-n2.wav",
+      "speaker": "老周",
+      "status": "generated",
+      "bytes": 149964,
+      "durationMs": 3100,
+      "voice": "Chinese (Mandarin)_Reliable_Executive",
+      "speed": 1.04,
+      "emotion": "calm",
+      "voiceModify": {
+        "pitch": -4,
+        "intensity": -2,
+        "timbre": -18
+      },
+      "fingerprint": "e19a3878044edec13f972ce912dbb7729c965380d5eb8cb40093badfdadd88c7"
+    },
+    "dialogue-ch3-CP3-4-o1-1": {
+      "id": "dialogue-ch3-CP3-4-o1-1",
+      "file": "dialogue-ch3-CP3-4-o1-1.wav",
+      "speaker": "李明远",
+      "status": "generated",
+      "bytes": 231564,
+      "durationMs": 4800,
+      "voice": "Chinese (Mandarin)_Reliable_Executive",
+      "speed": 1.04,
+      "emotion": "calm",
+      "voiceModify": {
+        "pitch": -4,
+        "intensity": -2,
+        "timbre": -18
+      },
+      "fingerprint": "4f134112508bd8283146ce7d873f91acbc42a0d770de07f974033f463dbe7ff5"
+    },
+    "dialogue-ch3-CP3-4-o3-1": {
+      "id": "dialogue-ch3-CP3-4-o3-1",
+      "file": "dialogue-ch3-CP3-4-o3-1.wav",
+      "speaker": "李明远",
+      "status": "generated",
+      "bytes": 236364,
+      "durationMs": 4900,
+      "voice": "Chinese (Mandarin)_Reliable_Executive",
+      "speed": 1.04,
+      "emotion": "calm",
+      "voiceModify": {
+        "pitch": -4,
+        "intensity": -2,
+        "timbre": -18
+      },
+      "fingerprint": "8041138fe326a7734099dfa6b6ecdb04ea17b8dcea448eb96b5259b771e48289"
+    },
+    "dialogue-ch3-CP3-5-n1": {
+      "id": "dialogue-ch3-CP3-5-n1",
+      "file": "dialogue-ch3-CP3-5-n1.wav",
+      "speaker": "张伟",
+      "status": "generated",
+      "bytes": 132126,
+      "durationMs": 2728,
+      "voice": "Chinese (Mandarin)_Radio_Host",
+      "speed": 1.06,
+      "emotion": "fluent",
+      "voiceModify": {
+        "pitch": 0,
+        "intensity": 4,
+        "timbre": 0
+      },
+      "fingerprint": "259a9b16caf7e762d8b3c92cbec6cc125ff9a197a2063776896e0754c48d708d"
+    },
+    "dialogue-ch3-CP3-5-n2": {
+      "id": "dialogue-ch3-CP3-5-n2",
+      "file": "dialogue-ch3-CP3-5-n2.wav",
+      "speaker": "刘总",
+      "status": "generated",
+      "bytes": 157760,
+      "durationMs": 3262,
+      "voice": "Chinese (Mandarin)_Humorous_Elder",
+      "speed": 1.02,
+      "emotion": "fluent",
+      "voiceModify": {
+        "pitch": 0,
+        "intensity": 2,
+        "timbre": 0
+      },
+      "fingerprint": "8961449eb06ba97cd113050a2b9605d010b51d46db0c9fb53ecb8b8e0c9a5ca5"
+    },
+    "dialogue-ch3-CP3-4-o2-1": {
+      "id": "dialogue-ch3-CP3-4-o2-1",
+      "file": "dialogue-ch3-CP3-4-o2-1.wav",
+      "speaker": "李明远",
+      "status": "generated",
+      "bytes": 106764,
+      "durationMs": 2200,
+      "voice": "Chinese (Mandarin)_Reliable_Executive",
+      "speed": 1.04,
+      "emotion": "calm",
+      "voiceModify": {
+        "pitch": -4,
+        "intensity": -2,
+        "timbre": -18
+      },
+      "fingerprint": "f259c902aa0ba31ee724a8167e558b4e0018f182e61b4e97228b60f03442e54d"
+    },
+    "dialogue-ch3-CP3-5-n3": {
+      "id": "dialogue-ch3-CP3-5-n3",
+      "file": "dialogue-ch3-CP3-5-n3.wav",
+      "speaker": "钱芳",
+      "status": "generated",
+      "bytes": 103148,
+      "durationMs": 2124,
+      "voice": "Chinese (Mandarin)_Warm_Girl",
+      "speed": 1.08,
+      "emotion": "fluent",
+      "voiceModify": {
+        "pitch": 2,
+        "intensity": 3,
+        "timbre": 5
+      },
+      "fingerprint": "42a779a602e44255d12e49a5523f95fbfa707e61436ee7345c1c1aef41db2a1b"
+    },
+    "dialogue-ch4-CP4-1A-n1": {
+      "id": "dialogue-ch4-CP4-1A-n1",
+      "file": "dialogue-ch4-CP4-1A-n1.wav",
+      "speaker": "张伟",
+      "status": "generated",
+      "bytes": 165004,
+      "durationMs": 3413,
+      "voice": "Chinese (Mandarin)_Radio_Host",
+      "speed": 1.06,
+      "emotion": "fluent",
+      "voiceModify": {
+        "pitch": 0,
+        "intensity": 4,
+        "timbre": 0
+      },
+      "fingerprint": "b160efd797a03f324c8317eb66e7c5bb9a669411ed3b0559968992af751ef087"
+    },
+    "dialogue-ch4-CP4-1A-n2": {
+      "id": "dialogue-ch4-CP4-1A-n2",
+      "file": "dialogue-ch4-CP4-1A-n2.wav",
+      "speaker": "张伟",
+      "status": "generated",
+      "bytes": 134354,
+      "durationMs": 2774,
+      "voice": "Chinese (Mandarin)_Radio_Host",
+      "speed": 1.06,
+      "emotion": "fluent",
+      "voiceModify": {
+        "pitch": 0,
+        "intensity": 4,
+        "timbre": 0
+      },
+      "fingerprint": "1e2283bac04da1a34e67ad9f79c097adef32a7112ab8c152ef92c6ebc535fbbf"
+    },
+    "dialogue-ch4-CP4-1A-o1-1": {
+      "id": "dialogue-ch4-CP4-1A-o1-1",
+      "file": "dialogue-ch4-CP4-1A-o1-1.wav",
+      "speaker": "李明远",
+      "status": "generated",
+      "bytes": 125964,
+      "durationMs": 2600,
+      "voice": "Chinese (Mandarin)_Reliable_Executive",
+      "speed": 1.04,
+      "emotion": "calm",
+      "voiceModify": {
+        "pitch": -4,
+        "intensity": -2,
+        "timbre": -18
+      },
+      "fingerprint": "7381bff1a0a22d1574864826bfd6e99e4a1f4609a45cea60ea1e9a784c441a33"
+    },
+    "dialogue-ch4-CP4-1A-o2-1": {
+      "id": "dialogue-ch4-CP4-1A-o2-1",
+      "file": "dialogue-ch4-CP4-1A-o2-1.wav",
+      "speaker": "李明远",
+      "status": "generated",
+      "bytes": 81414,
+      "durationMs": 1671,
+      "voice": "Chinese (Mandarin)_Reliable_Executive",
+      "speed": 1.04,
+      "emotion": "calm",
+      "voiceModify": {
+        "pitch": -4,
+        "intensity": -2,
+        "timbre": -18
+      },
+      "fingerprint": "fd7a88872f722bdc6f77804b400c81ec887ba5c838597556795035469a163a5a"
+    },
+    "dialogue-ch4-CP4-1A-o3-1": {
+      "id": "dialogue-ch4-CP4-1A-o3-1",
+      "file": "dialogue-ch4-CP4-1A-o3-1.wav",
+      "speaker": "李明远",
+      "status": "generated",
+      "bytes": 114850,
+      "durationMs": 2368,
+      "voice": "Chinese (Mandarin)_Reliable_Executive",
+      "speed": 1.04,
+      "emotion": "calm",
+      "voiceModify": {
+        "pitch": -4,
+        "intensity": -2,
+        "timbre": -18
+      },
+      "fingerprint": "aa07945443005df5ef61684fff14937b1babd8d3903d4a8e272acb9aecd4069d"
+    },
+    "dialogue-ch4-CP4-1B-n1": {
+      "id": "dialogue-ch4-CP4-1B-n1",
+      "file": "dialogue-ch4-CP4-1B-n1.wav",
+      "speaker": "张伟",
+      "status": "generated",
+      "bytes": 190082,
+      "durationMs": 3935,
+      "voice": "Chinese (Mandarin)_Radio_Host",
+      "speed": 1.06,
+      "emotion": "fluent",
+      "voiceModify": {
+        "pitch": 0,
+        "intensity": 4,
+        "timbre": 0
+      },
+      "fingerprint": "1d9d2d272d3bdf77936047e414dc3e732a1ddea6e45d1bf100665e1c6055f9cf"
+    },
+    "dialogue-ch4-CP4-1B-o1-1": {
+      "id": "dialogue-ch4-CP4-1B-o1-1",
+      "file": "dialogue-ch4-CP4-1B-o1-1.wav",
+      "speaker": "李明远",
+      "status": "generated",
+      "bytes": 89772,
+      "durationMs": 1845,
+      "voice": "Chinese (Mandarin)_Reliable_Executive",
+      "speed": 1.04,
+      "emotion": "calm",
+      "voiceModify": {
+        "pitch": -4,
+        "intensity": -2,
+        "timbre": -18
+      },
+      "fingerprint": "38c31f94637f9307e41758ba0839ed8cde97bcb24193048d03d0dfe00885b22d"
+    },
+    "dialogue-ch4-CP4-1B-o2-1": {
+      "id": "dialogue-ch4-CP4-1B-o2-1",
+      "file": "dialogue-ch4-CP4-1B-o2-1.wav",
+      "speaker": "李明远",
+      "status": "generated",
+      "bytes": 101964,
+      "durationMs": 2100,
+      "voice": "Chinese (Mandarin)_Reliable_Executive",
+      "speed": 1.04,
+      "emotion": "calm",
+      "voiceModify": {
+        "pitch": -4,
+        "intensity": -2,
+        "timbre": -18
+      },
+      "fingerprint": "4bc672325d24444a36c229ea234503d054a064df8c80774afe2a11bfb1306474"
+    },
+    "dialogue-ch4-CP4-2A-n1": {
+      "id": "dialogue-ch4-CP4-2A-n1",
+      "file": "dialogue-ch4-CP4-2A-n1.wav",
+      "speaker": "刘总",
+      "status": "generated",
+      "bytes": 83084,
+      "durationMs": 1706,
+      "voice": "Chinese (Mandarin)_Humorous_Elder",
+      "speed": 1.02,
+      "emotion": "fluent",
+      "voiceModify": {
+        "pitch": 0,
+        "intensity": 2,
+        "timbre": 0
+      },
+      "fingerprint": "0c8b51692bff7385bd4c932c30fe209a52d0802d0764ad5a820d31bb1496d669"
+    },
+    "dialogue-ch4-CP4-2A-n2": {
+      "id": "dialogue-ch4-CP4-2A-n2",
+      "file": "dialogue-ch4-CP4-2A-n2.wav",
+      "speaker": "张伟",
+      "status": "generated",
+      "bytes": 294294,
+      "durationMs": 6106,
+      "voice": "Chinese (Mandarin)_Radio_Host",
+      "speed": 1.06,
+      "emotion": "fluent",
+      "voiceModify": {
+        "pitch": 0,
+        "intensity": 4,
+        "timbre": 0
+      },
+      "fingerprint": "be2aa17740d1b123ca2321309b6dee5cc51f78eff9d56edc4e4823ba2d2da2c9"
+    },
+    "dialogue-ch4-CP4-2A-n3": {
+      "id": "dialogue-ch4-CP4-2A-n3",
+      "file": "dialogue-ch4-CP4-2A-n3.wav",
+      "speaker": "张伟",
+      "status": "generated",
+      "bytes": 186182,
+      "durationMs": 3854,
+      "voice": "Chinese (Mandarin)_Radio_Host",
+      "speed": 1.06,
+      "emotion": "fluent",
+      "voiceModify": {
+        "pitch": 0,
+        "intensity": 4,
+        "timbre": 0
+      },
+      "fingerprint": "f65eea07f5565d96bc666a0ea5d1abdb6f2a46c8bb39747580cee9fda3a657e0"
+    },
+    "dialogue-ch4-CP4-2A-o1-1": {
+      "id": "dialogue-ch4-CP4-2A-o1-1",
+      "file": "dialogue-ch4-CP4-2A-o1-1.wav",
+      "speaker": "李明远",
+      "status": "generated",
+      "bytes": 159564,
+      "durationMs": 3300,
+      "voice": "Chinese (Mandarin)_Reliable_Executive",
+      "speed": 1.04,
+      "emotion": "calm",
+      "voiceModify": {
+        "pitch": -4,
+        "intensity": -2,
+        "timbre": -18
+      },
+      "fingerprint": "3459d3159d05d7104c0876bb2fee2840fadaee3906413b9d48b4b74150e976df"
+    },
+    "dialogue-ch4-CP4-2A-o2-1": {
+      "id": "dialogue-ch4-CP4-2A-o2-1",
+      "file": "dialogue-ch4-CP4-2A-o2-1.wav",
+      "speaker": "李明远",
+      "status": "generated",
+      "bytes": 149964,
+      "durationMs": 3100,
+      "voice": "Chinese (Mandarin)_Reliable_Executive",
+      "speed": 1.04,
+      "emotion": "calm",
+      "voiceModify": {
+        "pitch": -4,
+        "intensity": -2,
+        "timbre": -18
+      },
+      "fingerprint": "3201c46639dca949f2b57836557539bc2ced8526479323f8fee56d8255446cf3"
+    },
+    "dialogue-ch4-CP4-2A-o3-1": {
+      "id": "dialogue-ch4-CP4-2A-o3-1",
+      "file": "dialogue-ch4-CP4-2A-o3-1.wav",
+      "speaker": "李明远",
+      "status": "generated",
+      "bytes": 245964,
+      "durationMs": 5100,
+      "voice": "Chinese (Mandarin)_Reliable_Executive",
+      "speed": 1.04,
+      "emotion": "calm",
+      "voiceModify": {
+        "pitch": -4,
+        "intensity": -2,
+        "timbre": -18
+      },
+      "fingerprint": "1865b134ccb9117fd820dd0ed3f72024556544ef013e6d9cd4e707ca580fed3e"
+    },
+    "dialogue-ch4-CP4-2B-o1-1": {
+      "id": "dialogue-ch4-CP4-2B-o1-1",
+      "file": "dialogue-ch4-CP4-2B-o1-1.wav",
+      "speaker": "李明远",
+      "status": "generated",
+      "bytes": 159564,
+      "durationMs": 3300,
+      "voice": "Chinese (Mandarin)_Reliable_Executive",
+      "speed": 1.04,
+      "emotion": "fearful",
+      "voiceModify": {
+        "pitch": -4,
+        "intensity": -2,
+        "timbre": -18
+      },
+      "fingerprint": "f018fcbc726a7c082f3f2a6c59d73eaeac039812ad5e5d0be85e7fd98c7c0699"
+    },
+    "dialogue-ch4-CP4-2B-o2-1": {
+      "id": "dialogue-ch4-CP4-2B-o2-1",
+      "file": "dialogue-ch4-CP4-2B-o2-1.wav",
+      "speaker": "李明远",
+      "status": "generated",
+      "bytes": 121164,
+      "durationMs": 2500,
+      "voice": "Chinese (Mandarin)_Reliable_Executive",
+      "speed": 1.04,
+      "emotion": "calm",
+      "voiceModify": {
+        "pitch": -4,
+        "intensity": -2,
+        "timbre": -18
+      },
+      "fingerprint": "233e063b1a8cc618493e2af97362687c1bd36914d3121b8b88ca828baf702430"
+    },
+    "dialogue-ch4-CP4-3-n1": {
+      "id": "dialogue-ch4-CP4-3-n1",
+      "file": "dialogue-ch4-CP4-3-n1.wav",
+      "speaker": "老周",
+      "status": "generated",
+      "bytes": 245964,
+      "durationMs": 5100,
+      "voice": "Chinese (Mandarin)_Reliable_Executive",
+      "speed": 1.04,
+      "emotion": "calm",
+      "voiceModify": {
+        "pitch": -4,
+        "intensity": -2,
+        "timbre": -18
+      },
+      "fingerprint": "769ab97f4b057650631104c88193a483ef187688b054ae4d363e0bae0f097f5b"
+    },
+    "dialogue-ch4-CP4-3-n2": {
+      "id": "dialogue-ch4-CP4-3-n2",
+      "file": "dialogue-ch4-CP4-3-n2.wav",
+      "speaker": "张伟",
+      "status": "generated",
+      "bytes": 186182,
+      "durationMs": 3854,
+      "voice": "Chinese (Mandarin)_Radio_Host",
+      "speed": 1.06,
+      "emotion": "fluent",
+      "voiceModify": {
+        "pitch": 0,
+        "intensity": 4,
+        "timbre": 0
+      },
+      "fingerprint": "035fe63ee6db87ac824e2434c7656d8479fae19652ceceeaf936a1457fc90cab"
+    },
+    "dialogue-ch4-CP4-3-o1-1": {
+      "id": "dialogue-ch4-CP4-3-o1-1",
+      "file": "dialogue-ch4-CP4-3-o1-1.wav",
+      "speaker": "李明远",
+      "status": "generated",
+      "bytes": 111564,
+      "durationMs": 2300,
+      "voice": "Chinese (Mandarin)_Reliable_Executive",
+      "speed": 1.04,
+      "emotion": "calm",
+      "voiceModify": {
+        "pitch": -4,
+        "intensity": -2,
+        "timbre": -18
+      },
+      "fingerprint": "480c80e078148fcfc7afe597d46dc8abe2dc00d9f84a48bedc9b6ada55ccecb9"
+    },
+    "dialogue-ch4-CP4-3-o2-1": {
+      "id": "dialogue-ch4-CP4-3-o2-1",
+      "file": "dialogue-ch4-CP4-3-o2-1.wav",
+      "speaker": "李明远",
+      "status": "generated",
+      "bytes": 101964,
+      "durationMs": 2100,
+      "voice": "Chinese (Mandarin)_Reliable_Executive",
+      "speed": 1.04,
+      "emotion": "calm",
+      "voiceModify": {
+        "pitch": -4,
+        "intensity": -2,
+        "timbre": -18
+      },
+      "fingerprint": "3677aa83a8493fa99d80500df28bab2b2206231127de010a2a4a8aad9682eb6b"
+    },
+    "dialogue-ch4-CP4-3-o3-1": {
+      "id": "dialogue-ch4-CP4-3-o3-1",
+      "file": "dialogue-ch4-CP4-3-o3-1.wav",
+      "speaker": "李明远",
+      "status": "generated",
+      "bytes": 87544,
+      "durationMs": 1799,
+      "voice": "Chinese (Mandarin)_Reliable_Executive",
+      "speed": 1.04,
+      "emotion": "calm",
+      "voiceModify": {
+        "pitch": -4,
+        "intensity": -2,
+        "timbre": -18
+      },
+      "fingerprint": "12861b1e2181d04f390e60e82ff46137ffb356bf26746476b0523b20646f89d3"
+    },
+    "dialogue-ch4-CP4-4-n1": {
+      "id": "dialogue-ch4-CP4-4-n1",
+      "file": "dialogue-ch4-CP4-4-n1.wav",
+      "speaker": "王雅芝",
+      "status": "generated",
+      "bytes": 81414,
+      "durationMs": 1671,
+      "voice": "Chinese (Mandarin)_Wise_Women",
+      "speed": 1.02,
+      "emotion": "calm",
+      "voiceModify": {
+        "pitch": -2,
+        "intensity": -1,
+        "timbre": -8
+      },
+      "fingerprint": "0d8fda59bfa38d8015d1913795a6a6f06c50c64d225472c552fe0cb4a05c864d"
+    },
+    "dialogue-ch4-CP4-4-n2": {
+      "id": "dialogue-ch4-CP4-4-n2",
+      "file": "dialogue-ch4-CP4-4-n2.wav",
+      "speaker": "李明远",
+      "status": "generated",
+      "bytes": 217164,
+      "durationMs": 4500,
+      "voice": "Chinese (Mandarin)_Reliable_Executive",
+      "speed": 1.04,
+      "emotion": "calm",
+      "voiceModify": {
+        "pitch": -4,
+        "intensity": -2,
+        "timbre": -18
+      },
+      "fingerprint": "b7fc0ee395938ff24c589927596dac8711d5ef0e31f51a7b2b6b99518501ef52"
+    },
+    "dialogue-ch4-CP4-5-n1": {
+      "id": "dialogue-ch4-CP4-5-n1",
+      "file": "dialogue-ch4-CP4-5-n1.wav",
+      "speaker": "钱芳",
+      "status": "generated",
+      "bytes": 92002,
+      "durationMs": 1892,
+      "voice": "Chinese (Mandarin)_Warm_Girl",
+      "speed": 1.08,
+      "emotion": "fluent",
+      "voiceModify": {
+        "pitch": 2,
+        "intensity": 3,
+        "timbre": 5
+      },
+      "fingerprint": "c233f948f5ba44aa2a56dc2df40b721994513ff00ba1c843623f4bfc4a7fd4e0"
+    },
+    "dialogue-ch4-CP4-4-o2-1": {
+      "id": "dialogue-ch4-CP4-4-o2-1",
+      "file": "dialogue-ch4-CP4-4-o2-1.wav",
+      "speaker": "李明远",
+      "status": "generated",
+      "bytes": 101964,
+      "durationMs": 2100,
+      "voice": "Chinese (Mandarin)_Reliable_Executive",
+      "speed": 1.04,
+      "emotion": "calm",
+      "voiceModify": {
+        "pitch": -4,
+        "intensity": -2,
+        "timbre": -18
+      },
+      "fingerprint": "23e74f9d7d8278f2b415c2821eae480b10fdbf9449665ad1c6c47190b5d8121d"
+    },
+    "dialogue-ch4-CP4-5-n2": {
+      "id": "dialogue-ch4-CP4-5-n2",
+      "file": "dialogue-ch4-CP4-5-n2.wav",
+      "speaker": "钱芳",
+      "status": "generated",
+      "bytes": 188410,
+      "durationMs": 3900,
+      "voice": "Chinese (Mandarin)_Warm_Girl",
+      "speed": 1.08,
+      "emotion": "fluent",
+      "voiceModify": {
+        "pitch": 2,
+        "intensity": 3,
+        "timbre": 5
+      },
+      "fingerprint": "31c4a12ca2e1474f32338faa5c47d0553ec2d8afad51e8782381449e4a34eb4f"
+    },
+    "dialogue-ch4-CP4-5-n3": {
+      "id": "dialogue-ch4-CP4-5-n3",
+      "file": "dialogue-ch4-CP4-5-n3.wav",
+      "speaker": "钱芳",
+      "status": "generated",
+      "bytes": 220732,
+      "durationMs": 4574,
+      "voice": "Chinese (Mandarin)_Warm_Girl",
+      "speed": 1.08,
+      "emotion": "fluent",
+      "voiceModify": {
+        "pitch": 2,
+        "intensity": 3,
+        "timbre": 5
+      },
+      "fingerprint": "b1b15d1a31f14973c4e2421aeafcf4bf4f190d83faf76e11aa639d01fe9c39a7"
+    },
+    "dialogue-ch4-CP4-5-o1-1": {
+      "id": "dialogue-ch4-CP4-5-o1-1",
+      "file": "dialogue-ch4-CP4-5-o1-1.wav",
+      "speaker": "李明远",
+      "status": "generated",
+      "bytes": 106764,
+      "durationMs": 2200,
+      "voice": "Chinese (Mandarin)_Reliable_Executive",
+      "speed": 1.04,
+      "emotion": "calm",
+      "voiceModify": {
+        "pitch": -4,
+        "intensity": -2,
+        "timbre": -18
+      },
+      "fingerprint": "437634f9c8b4d3bba00227742d96e37399a0e5c832f2a28091057c697743dd34"
+    },
+    "dialogue-ch4-CP4-5-o3-1": {
+      "id": "dialogue-ch4-CP4-5-o3-1",
+      "file": "dialogue-ch4-CP4-5-o3-1.wav",
+      "speaker": "李明远",
+      "status": "generated",
+      "bytes": 82764,
+      "durationMs": 1700,
+      "voice": "Chinese (Mandarin)_Reliable_Executive",
+      "speed": 1.04,
+      "emotion": "calm",
+      "voiceModify": {
+        "pitch": -4,
+        "intensity": -2,
+        "timbre": -18
+      },
+      "fingerprint": "de04a387f4cfb866cbdcc767cf327e92fb755e180fc364b60cade9075832e087"
+    },
+    "dialogue-ch4-CP4-5-o2-1": {
+      "id": "dialogue-ch4-CP4-5-o2-1",
+      "file": "dialogue-ch4-CP4-5-o2-1.wav",
+      "speaker": "李明远",
+      "status": "generated",
+      "bytes": 82764,
+      "durationMs": 1700,
+      "voice": "Chinese (Mandarin)_Reliable_Executive",
+      "speed": 1.04,
+      "emotion": "calm",
+      "voiceModify": {
+        "pitch": -4,
+        "intensity": -2,
+        "timbre": -18
+      },
+      "fingerprint": "aa7d8ae6ee218201c001b5d30f1cd9588b8939d212e6ac0c0d380b7f1e3fdc88"
+    },
+    "dialogue-ch4-CP4-5B-n1": {
+      "id": "dialogue-ch4-CP4-5B-n1",
+      "file": "dialogue-ch4-CP4-5B-n1.wav",
+      "speaker": "王雅芝",
+      "status": "generated",
+      "bytes": 145164,
+      "durationMs": 3000,
+      "voice": "Chinese (Mandarin)_Wise_Women",
+      "speed": 1.02,
+      "emotion": "calm",
+      "voiceModify": {
+        "pitch": -2,
+        "intensity": -1,
+        "timbre": -8
+      },
+      "fingerprint": "d23259550981cb54623aa7490c657651a80bc63a8b56c0b87428dbce6455b839"
+    },
+    "dialogue-ch4-CP4-5B-n2": {
+      "id": "dialogue-ch4-CP4-5B-n2",
+      "file": "dialogue-ch4-CP4-5B-n2.wav",
+      "speaker": "王雅芝",
+      "status": "generated",
+      "bytes": 159564,
+      "durationMs": 3300,
+      "voice": "Chinese (Mandarin)_Wise_Women",
+      "speed": 1.02,
+      "emotion": "calm",
+      "voiceModify": {
+        "pitch": -2,
+        "intensity": -1,
+        "timbre": -8
+      },
+      "fingerprint": "1a0e202ca8ca55adcd74f4340e2d6dfedcc17d2c2d4dc0e9776fda2a0add824d"
+    },
+    "dialogue-ch4-CP4-5B-o2-1": {
+      "id": "dialogue-ch4-CP4-5B-o2-1",
+      "file": "dialogue-ch4-CP4-5B-o2-1.wav",
+      "speaker": "李明远",
+      "status": "generated",
+      "bytes": 97164,
+      "durationMs": 2000,
+      "voice": "Chinese (Mandarin)_Reliable_Executive",
+      "speed": 1.04,
+      "emotion": "calm",
+      "voiceModify": {
+        "pitch": -4,
+        "intensity": -2,
+        "timbre": -18
+      },
+      "fingerprint": "e53171eda63ca4c7ab19b69e3fe70f47921f919e0767834803bc48cb69203881"
+    },
+    "dialogue-ch4-CP4-5B-o1-1": {
+      "id": "dialogue-ch4-CP4-5B-o1-1",
+      "file": "dialogue-ch4-CP4-5B-o1-1.wav",
+      "speaker": "李明远",
+      "status": "generated",
+      "bytes": 116364,
+      "durationMs": 2400,
+      "voice": "Chinese (Mandarin)_Reliable_Executive",
+      "speed": 1.04,
+      "emotion": "calm",
+      "voiceModify": {
+        "pitch": -4,
+        "intensity": -2,
+        "timbre": -18
+      },
+      "fingerprint": "7eb3eb1e47cac39ffd898b47866227c5089e189c6eb1d6cc375f21815d47e384"
+    },
+    "dialogue-ch4-CP4-5B-o3-1": {
+      "id": "dialogue-ch4-CP4-5B-o3-1",
+      "file": "dialogue-ch4-CP4-5B-o3-1.wav",
+      "speaker": "李明远",
+      "status": "generated",
+      "bytes": 144386,
+      "durationMs": 2983,
+      "voice": "Chinese (Mandarin)_Reliable_Executive",
+      "speed": 1.04,
+      "emotion": "calm",
+      "voiceModify": {
+        "pitch": -4,
+        "intensity": -2,
+        "timbre": -18
+      },
+      "fingerprint": "e49b5a78a23e918277d682840111ce86cf8a42bf3e1ee60fc8ba33e0ef6ce14c"
+    },
+    "dialogue-ch4-CP4-6-n2": {
+      "id": "dialogue-ch4-CP4-6-n2",
+      "file": "dialogue-ch4-CP4-6-n2.wav",
+      "speaker": "刘总",
+      "status": "generated",
+      "bytes": 169164,
+      "durationMs": 3500,
+      "voice": "Chinese (Mandarin)_Humorous_Elder",
+      "speed": 1.02,
+      "emotion": "fluent",
+      "voiceModify": {
+        "pitch": 0,
+        "intensity": 2,
+        "timbre": 0
+      },
+      "fingerprint": "ce01e4e811cd18361a597db5f359cd36014e581c66d2937d2f168515b8255bb1"
+    },
+    "dialogue-ch4-CP4-6-n3": {
+      "id": "dialogue-ch4-CP4-6-n3",
+      "file": "dialogue-ch4-CP4-6-n3.wav",
+      "speaker": "钱芳",
+      "status": "generated",
+      "bytes": 144942,
+      "durationMs": 2995,
+      "voice": "Chinese (Mandarin)_Warm_Girl",
+      "speed": 1.08,
+      "emotion": "fluent",
+      "voiceModify": {
+        "pitch": 2,
+        "intensity": 3,
+        "timbre": 5
+      },
+      "fingerprint": "3660b62b0e7e5ffa7cf44164c48f8f7abdccc4efe3a8fd2da7a36f8b6ba6e851"
+    },
+    "dialogue-ch4-CP4-6-o1-1": {
+      "id": "dialogue-ch4-CP4-6-o1-1",
+      "file": "dialogue-ch4-CP4-6-o1-1.wav",
+      "speaker": "李明远",
+      "status": "generated",
+      "bytes": 111564,
+      "durationMs": 2300,
+      "voice": "Chinese (Mandarin)_Reliable_Executive",
+      "speed": 1.04,
+      "emotion": "calm",
+      "voiceModify": {
+        "pitch": -4,
+        "intensity": -2,
+        "timbre": -18
+      },
+      "fingerprint": "e695f06a2a131dbeba545c47bba274be0d487ce93343241c4d27893bcdbfe159"
+    },
+    "dialogue-ch4-CP4-6-n1": {
+      "id": "dialogue-ch4-CP4-6-n1",
+      "file": "dialogue-ch4-CP4-6-n1.wav",
+      "speaker": "张伟",
+      "status": "generated",
+      "bytes": 151630,
+      "durationMs": 3134,
+      "voice": "Chinese (Mandarin)_Radio_Host",
+      "speed": 1.06,
+      "emotion": "fluent",
+      "voiceModify": {
+        "pitch": 0,
+        "intensity": 4,
+        "timbre": 0
+      },
+      "fingerprint": "7dcfb293cdf76e305b67c129bab6eb63ea7fb04a0ea841e53aa1ebf9b2a0a67f"
+    },
+    "dialogue-ch4-CP4-6-o2-1": {
+      "id": "dialogue-ch4-CP4-6-o2-1",
+      "file": "dialogue-ch4-CP4-6-o2-1.wav",
+      "speaker": "李明远",
+      "status": "generated",
+      "bytes": 63564,
+      "durationMs": 1300,
+      "voice": "Chinese (Mandarin)_Reliable_Executive",
+      "speed": 1.04,
+      "emotion": "calm",
+      "voiceModify": {
+        "pitch": -4,
+        "intensity": -2,
+        "timbre": -18
+      },
+      "fingerprint": "a4b071caf62cb7df974d8de06b3e1a07c3c583245ad344222e847e312ec3c66a"
+    },
+    "dialogue-ch5-CP5-2-n1": {
+      "id": "dialogue-ch5-CP5-2-n1",
+      "file": "dialogue-ch5-CP5-2-n1.wav",
+      "speaker": "王雅芝",
+      "status": "generated",
+      "bytes": 149964,
+      "durationMs": 3100,
+      "voice": "Chinese (Mandarin)_Wise_Women",
+      "speed": 1.02,
+      "emotion": "calm",
+      "voiceModify": {
+        "pitch": -2,
+        "intensity": -1,
+        "timbre": -8
+      },
+      "fingerprint": "e5d365aa6084083962703baa1ea825f313dfa4917ff0fbd221b9433c2b977729"
+    },
+    "dialogue-ch5-CP5-2-o2-1": {
+      "id": "dialogue-ch5-CP5-2-o2-1",
+      "file": "dialogue-ch5-CP5-2-o2-1.wav",
+      "speaker": "李明远",
+      "status": "generated",
+      "bytes": 116364,
+      "durationMs": 2400,
+      "voice": "Chinese (Mandarin)_Reliable_Executive",
+      "speed": 1.04,
+      "emotion": "calm",
+      "voiceModify": {
+        "pitch": -4,
+        "intensity": -2,
+        "timbre": -18
+      },
+      "fingerprint": "c5a7769e3cd0775fe8c1c9759ba4bec2f654a617a7a0c71db2eaaac112b82fa2"
+    },
+    "dialogue-ch5-CP5-2-o3-1": {
+      "id": "dialogue-ch5-CP5-2-o3-1",
+      "file": "dialogue-ch5-CP5-2-o3-1.wav",
+      "speaker": "李明远",
+      "status": "generated",
+      "bytes": 149964,
+      "durationMs": 3100,
+      "voice": "Chinese (Mandarin)_Reliable_Executive",
+      "speed": 1.04,
+      "emotion": "calm",
+      "voiceModify": {
+        "pitch": -4,
+        "intensity": -2,
+        "timbre": -18
+      },
+      "fingerprint": "14baf0b7fe0b0e342b9b7fb056a5d50de0864ec632b3dba2084d53200c675522"
+    },
+    "dialogue-ch5-CP5-2B-n1": {
+      "id": "dialogue-ch5-CP5-2B-n1",
+      "file": "dialogue-ch5-CP5-2B-n1.wav",
+      "speaker": "王雅芝",
+      "status": "generated",
+      "bytes": 121164,
+      "durationMs": 2500,
+      "voice": "Chinese (Mandarin)_Wise_Women",
+      "speed": 1.02,
+      "emotion": "calm",
+      "voiceModify": {
+        "pitch": -2,
+        "intensity": -1,
+        "timbre": -8
+      },
+      "fingerprint": "f52e9eca353cd72122b98ac2bb5022562ea0fe502e4acfae9c36ef8ac88d962f"
+    },
+    "dialogue-ch5-CP5-2B-n2": {
+      "id": "dialogue-ch5-CP5-2B-n2",
+      "file": "dialogue-ch5-CP5-2B-n2.wav",
+      "speaker": "王雅芝",
+      "status": "generated",
+      "bytes": 533964,
+      "durationMs": 11100,
+      "voice": "Chinese (Mandarin)_Wise_Women",
+      "speed": 1.02,
+      "emotion": "calm",
+      "voiceModify": {
+        "pitch": -2,
+        "intensity": -1,
+        "timbre": -8
+      },
+      "fingerprint": "877b24c2ecfa35062d5ed647f7347613b7aaa96de5842cab0bd8a8076c6f9ee0"
+    },
+    "dialogue-ch5-CP5-2B-o2-1": {
+      "id": "dialogue-ch5-CP5-2B-o2-1",
+      "file": "dialogue-ch5-CP5-2B-o2-1.wav",
+      "speaker": "李明远",
+      "status": "generated",
+      "bytes": 217164,
+      "durationMs": 4500,
+      "voice": "Chinese (Mandarin)_Reliable_Executive",
+      "speed": 1.04,
+      "emotion": "calm",
+      "voiceModify": {
+        "pitch": -4,
+        "intensity": -2,
+        "timbre": -18
+      },
+      "fingerprint": "f5abde5122b72bd28df2151abbb911c1979701df52f9feb978405e3b56667db1"
+    },
+    "dialogue-ch5-CP5-2B-o3-1": {
+      "id": "dialogue-ch5-CP5-2B-o3-1",
+      "file": "dialogue-ch5-CP5-2B-o3-1.wav",
+      "speaker": "李明远",
+      "status": "generated",
+      "bytes": 68038,
+      "durationMs": 1393,
+      "voice": "Chinese (Mandarin)_Reliable_Executive",
+      "speed": 1.04,
+      "emotion": "calm",
+      "voiceModify": {
+        "pitch": -4,
+        "intensity": -2,
+        "timbre": -18
+      },
+      "fingerprint": "c9fa00350bd5ae6e753368eb89eaac0d71b152046ec69a0a2bd56cf2b33f2bb9"
+    },
+    "dialogue-ch5-CP5-3-n1": {
+      "id": "dialogue-ch5-CP5-3-n1",
+      "file": "dialogue-ch5-CP5-3-n1.wav",
+      "speaker": "周老",
+      "status": "generated",
+      "bytes": 269964,
+      "durationMs": 5600,
+      "voice": "Chinese (Mandarin)_Reliable_Executive",
+      "speed": 0.95,
+      "emotion": "calm",
+      "voiceModify": {
+        "pitch": -8,
+        "intensity": -6,
+        "timbre": -24
+      },
+      "fingerprint": "9f423d635c41118da7f7cdf0e266a6cfd09d7f8c3c012b2823544ad170153adf"
+    },
+    "dialogue-ch5-CP5-3-o1-1": {
+      "id": "dialogue-ch5-CP5-3-o1-1",
+      "file": "dialogue-ch5-CP5-3-o1-1.wav",
+      "speaker": "李明远",
+      "status": "generated",
+      "bytes": 169164,
+      "durationMs": 3500,
+      "voice": "Chinese (Mandarin)_Reliable_Executive",
+      "speed": 1.04,
+      "emotion": "calm",
+      "voiceModify": {
+        "pitch": -4,
+        "intensity": -2,
+        "timbre": -18
+      },
+      "fingerprint": "bc838fec91ca26c79afd5ba6d3901543fd56a680eec90160a85b83c7a40172ab"
+    },
+    "dialogue-ch5-CP5-3-o2-1": {
+      "id": "dialogue-ch5-CP5-3-o2-1",
+      "file": "dialogue-ch5-CP5-3-o2-1.wav",
+      "speaker": "李明远",
+      "status": "generated",
+      "bytes": 135564,
+      "durationMs": 2800,
+      "voice": "Chinese (Mandarin)_Reliable_Executive",
+      "speed": 1.04,
+      "emotion": "calm",
+      "voiceModify": {
+        "pitch": -4,
+        "intensity": -2,
+        "timbre": -18
+      },
+      "fingerprint": "d3aa4c35802d25bbadc9407189173cad65bd276841eeb2b15823821f5ad43963"
+    },
+    "dialogue-ch5-CP5-3-o3-1": {
+      "id": "dialogue-ch5-CP5-3-o3-1",
+      "file": "dialogue-ch5-CP5-3-o3-1.wav",
+      "speaker": "李明远",
+      "status": "generated",
+      "bytes": 58764,
+      "durationMs": 1200,
+      "voice": "Chinese (Mandarin)_Reliable_Executive",
+      "speed": 1.04,
+      "emotion": "calm",
+      "voiceModify": {
+        "pitch": -4,
+        "intensity": -2,
+        "timbre": -18
+      },
+      "fingerprint": "ec10850b7e258ef9b11ba32a53624486cbc978b6e82d3b77717883b4c91864e4"
+    },
+    "dialogue-ch5-CP5-4-n1": {
+      "id": "dialogue-ch5-CP5-4-n1",
+      "file": "dialogue-ch5-CP5-4-n1.wav",
+      "speaker": "钱芳",
+      "status": "generated",
+      "bytes": 107048,
+      "durationMs": 2205,
+      "voice": "Chinese (Mandarin)_Warm_Girl",
+      "speed": 1.08,
+      "emotion": "fluent",
+      "voiceModify": {
+        "pitch": 2,
+        "intensity": 3,
+        "timbre": 5
+      },
+      "fingerprint": "8f80aeb3a6dee02b7714e859e1b6dddb395d9f70b34ae9abd364781e67465037"
+    },
+    "dialogue-ch5-CP5-4-n2": {
+      "id": "dialogue-ch5-CP5-4-n2",
+      "file": "dialogue-ch5-CP5-4-n2.wav",
+      "speaker": "钱芳",
+      "status": "generated",
+      "bytes": 148844,
+      "durationMs": 3076,
+      "voice": "Chinese (Mandarin)_Warm_Girl",
+      "speed": 1.08,
+      "emotion": "fluent",
+      "voiceModify": {
+        "pitch": 2,
+        "intensity": 3,
+        "timbre": 5
+      },
+      "fingerprint": "61a4d0a93957b1a23a9018736194071658fa6729e08f2933cfebd48bfff76e37"
+    },
+    "dialogue-ch5-CP5-3-n2": {
+      "id": "dialogue-ch5-CP5-3-n2",
+      "file": "dialogue-ch5-CP5-3-n2.wav",
+      "speaker": "周老",
+      "status": "generated",
+      "bytes": 351564,
+      "durationMs": 7300,
+      "voice": "Chinese (Mandarin)_Reliable_Executive",
+      "speed": 0.95,
+      "emotion": "calm",
+      "voiceModify": {
+        "pitch": -8,
+        "intensity": -6,
+        "timbre": -24
+      },
+      "fingerprint": "8c98cc35368e1a26819515090824b2597ec213cb1a72c7e5131be8aac0d9f6b6"
+    },
+    "dialogue-ch5-CP5-4-n3": {
+      "id": "dialogue-ch5-CP5-4-n3",
+      "file": "dialogue-ch5-CP5-4-n3.wav",
+      "speaker": "钱芳",
+      "status": "generated",
+      "bytes": 95902,
+      "durationMs": 1973,
+      "voice": "Chinese (Mandarin)_Warm_Girl",
+      "speed": 1.08,
+      "emotion": "fluent",
+      "voiceModify": {
+        "pitch": 2,
+        "intensity": 3,
+        "timbre": 5
+      },
+      "fingerprint": "33cb869a6814b3ee3300a50afafe7221e2ada7d226cb23ed58845e425daba74e"
+    },
+    "dialogue-ch5-CP5-4-o1-1": {
+      "id": "dialogue-ch5-CP5-4-o1-1",
+      "file": "dialogue-ch5-CP5-4-o1-1.wav",
+      "speaker": "李明远",
+      "status": "generated",
+      "bytes": 130764,
+      "durationMs": 2700,
+      "voice": "Chinese (Mandarin)_Reliable_Executive",
+      "speed": 1.04,
+      "emotion": "calm",
+      "voiceModify": {
+        "pitch": -4,
+        "intensity": -2,
+        "timbre": -18
+      },
+      "fingerprint": "17e22314468f31ed69d00876c4c1e1d9d85af85dafcae5d76d70655a16bb1fca"
+    },
+    "dialogue-ch5-CP5-4-o2-1": {
+      "id": "dialogue-ch5-CP5-4-o2-1",
+      "file": "dialogue-ch5-CP5-4-o2-1.wav",
+      "speaker": "李明远",
+      "status": "generated",
+      "bytes": 135564,
+      "durationMs": 2800,
+      "voice": "Chinese (Mandarin)_Reliable_Executive",
+      "speed": 1.04,
+      "emotion": "calm",
+      "voiceModify": {
+        "pitch": -4,
+        "intensity": -2,
+        "timbre": -18
+      },
+      "fingerprint": "83e9367558831b69e8461f1c776a737a2dd055948a1dcdaff24a61eff81e84e7"
+    },
+    "dialogue-ch5-CP5-4B-n1": {
+      "id": "dialogue-ch5-CP5-4B-n1",
+      "file": "dialogue-ch5-CP5-4B-n1.wav",
+      "speaker": "陈组长",
+      "status": "generated",
+      "bytes": 289164,
+      "durationMs": 6000,
+      "voice": "Chinese (Mandarin)_Reliable_Executive",
+      "speed": 0.95,
+      "emotion": "calm",
+      "voiceModify": {
+        "pitch": -8,
+        "intensity": -6,
+        "timbre": -24
+      },
+      "fingerprint": "47bac8d94c845e831014a54d61da8bc21875440dc30928bab383592f047fc22d"
+    },
+    "dialogue-ch5-CP5-4B-n2": {
+      "id": "dialogue-ch5-CP5-4B-n2",
+      "file": "dialogue-ch5-CP5-4B-n2.wav",
+      "speaker": "陈组长",
+      "status": "generated",
+      "bytes": 130764,
+      "durationMs": 2700,
+      "voice": "Chinese (Mandarin)_Reliable_Executive",
+      "speed": 0.95,
+      "emotion": "calm",
+      "voiceModify": {
+        "pitch": -8,
+        "intensity": -6,
+        "timbre": -24
+      },
+      "fingerprint": "03919c0fadef8a8f3606e2e394b893ed8f5c497c00ae067cb42ca41ccbe90176"
+    },
+    "dialogue-ch5-CP5-5-n1": {
+      "id": "dialogue-ch5-CP5-5-n1",
+      "file": "dialogue-ch5-CP5-5-n1.wav",
+      "speaker": "张伟",
+      "status": "generated",
+      "bytes": 207358,
+      "durationMs": 4295,
+      "voice": "Chinese (Mandarin)_Radio_Host",
+      "speed": 1.06,
+      "emotion": "fluent",
+      "voiceModify": {
+        "pitch": 0,
+        "intensity": 4,
+        "timbre": 0
+      },
+      "fingerprint": "265c6bc22906ce7f2954a0633d8f3473238d2caece041086312884a33859e77c"
+    },
+    "dialogue-ch5-CP5-5-n2": {
+      "id": "dialogue-ch5-CP5-5-n2",
+      "file": "dialogue-ch5-CP5-5-n2.wav",
+      "speaker": "刘总",
+      "status": "generated",
+      "bytes": 141600,
+      "durationMs": 2925,
+      "voice": "Chinese (Mandarin)_Humorous_Elder",
+      "speed": 1.02,
+      "emotion": "fluent",
+      "voiceModify": {
+        "pitch": 0,
+        "intensity": 2,
+        "timbre": 0
+      },
+      "fingerprint": "fb42b2a1c794caf6f7431e96036542c26a15f74fb28929110e229179ce3687ca"
+    },
+    "dialogue-ch5-CP5-5-n3": {
+      "id": "dialogue-ch5-CP5-5-n3",
+      "file": "dialogue-ch5-CP5-5-n3.wav",
+      "speaker": "钱芳",
+      "status": "generated",
+      "bytes": 112620,
+      "durationMs": 2321,
+      "voice": "Chinese (Mandarin)_Warm_Girl",
+      "speed": 1.08,
+      "emotion": "fluent",
+      "voiceModify": {
+        "pitch": 2,
+        "intensity": 3,
+        "timbre": 5
+      },
+      "fingerprint": "6688623777212ad0e77e75cb154ca56da6817ad3fb442bb0871097111643215f"
+    },
+    "dialogue-ch5-CP5-6-n2": {
+      "id": "dialogue-ch5-CP5-6-n2",
+      "file": "dialogue-ch5-CP5-6-n2.wav",
+      "speaker": "李明远",
+      "status": "generated",
+      "bytes": 145164,
+      "durationMs": 3000,
+      "voice": "Chinese (Mandarin)_Reliable_Executive",
+      "speed": 1.04,
+      "emotion": "calm",
+      "voiceModify": {
+        "pitch": -4,
+        "intensity": -2,
+        "timbre": -18
+      },
+      "fingerprint": "85050817a82e6f62869751409caf70f85990b1f96a68210f3e42e7fb0e461438"
+    },
+    "dialogue-ch5-CP5-6-o1-1": {
+      "id": "dialogue-ch5-CP5-6-o1-1",
+      "file": "dialogue-ch5-CP5-6-o1-1.wav",
+      "speaker": "李明远",
+      "status": "generated",
+      "bytes": 183564,
+      "durationMs": 3800,
+      "voice": "Chinese (Mandarin)_Reliable_Executive",
+      "speed": 1.04,
+      "emotion": "calm",
+      "voiceModify": {
+        "pitch": -4,
+        "intensity": -2,
+        "timbre": -18
+      },
+      "fingerprint": "a87bd2aa3519caaac17faa9ffd3f240497b5327c42e14c54cfc310e60b697368"
+    },
+    "dialogue-ch5-CP5-6-o2-1": {
+      "id": "dialogue-ch5-CP5-6-o2-1",
+      "file": "dialogue-ch5-CP5-6-o2-1.wav",
+      "speaker": "李明远",
+      "status": "generated",
+      "bytes": 183564,
+      "durationMs": 3800,
+      "voice": "Chinese (Mandarin)_Reliable_Executive",
+      "speed": 1.04,
+      "emotion": "calm",
+      "voiceModify": {
+        "pitch": -4,
+        "intensity": -2,
+        "timbre": -18
+      },
+      "fingerprint": "552cd71a9b63adea7b17d3427f398fd58755846a52069f64a576cbeb356a0507"
+    },
+    "dialogue-ch5-CP5-6-n1": {
+      "id": "dialogue-ch5-CP5-6-n1",
+      "file": "dialogue-ch5-CP5-6-n1.wav",
+      "speaker": "李明远",
+      "status": "generated",
+      "bytes": 274764,
+      "durationMs": 5700,
+      "voice": "Chinese (Mandarin)_Reliable_Executive",
+      "speed": 1.04,
+      "emotion": "calm",
+      "voiceModify": {
+        "pitch": -4,
+        "intensity": -2,
+        "timbre": -18
+      },
+      "fingerprint": "fc6f6a97a000f18ecd9eb65aae752d92464e1649e111f7950d20ea75dc86fda1"
+    },
+    "dialogue-ch5-CP5-6-o3-1": {
+      "id": "dialogue-ch5-CP5-6-o3-1",
+      "file": "dialogue-ch5-CP5-6-o3-1.wav",
+      "speaker": "李明远",
+      "status": "generated",
+      "bytes": 202764,
+      "durationMs": 4200,
+      "voice": "Chinese (Mandarin)_Reliable_Executive",
+      "speed": 1.04,
+      "emotion": "calm",
+      "voiceModify": {
+        "pitch": -4,
+        "intensity": -2,
+        "timbre": -18
+      },
+      "fingerprint": "3d808032b177caecfc08b7102a858fde9272dd3ce8a7f80f3ec6fda0699555bc"
+    },
+    "dialogue-inner-IV-ZW-CP1-3": {
+      "id": "dialogue-inner-IV-ZW-CP1-3",
+      "file": "dialogue-inner-IV-ZW-CP1-3.wav",
+      "speaker": "张伟",
+      "status": "generated",
+      "bytes": 642592,
+      "durationMs": 13363,
+      "voice": "Chinese (Mandarin)_Radio_Host",
+      "speed": 1.06,
+      "emotion": "fluent",
+      "voiceModify": {
+        "pitch": 0,
+        "intensity": 4,
+        "timbre": 0
+      },
+      "fingerprint": "d68f79dfbdd71d9a274e5bf6a7a4a99265b1581dfc4fe43bf3b86826a9e4d9b4"
+    },
+    "dialogue-inner-IV-ZW-CP2-2A": {
+      "id": "dialogue-inner-IV-ZW-CP2-2A",
+      "file": "dialogue-inner-IV-ZW-CP2-2A.wav",
+      "speaker": "张伟",
+      "status": "generated",
+      "bytes": 383458,
+      "durationMs": 7964,
+      "voice": "Chinese (Mandarin)_Radio_Host",
+      "speed": 1.06,
+      "emotion": "fluent",
+      "voiceModify": {
+        "pitch": 0,
+        "intensity": 4,
+        "timbre": 0
+      },
+      "fingerprint": "a64d45c88781eea9da82d177aed64667cfc6152c86549a52003507f51162f09d"
+    },
+    "dialogue-inner-IV-ZW-CP4-1A": {
+      "id": "dialogue-inner-IV-ZW-CP4-1A",
+      "file": "dialogue-inner-IV-ZW-CP4-1A.wav",
+      "speaker": "张伟",
+      "status": "generated",
+      "bytes": 418010,
+      "durationMs": 8684,
+      "voice": "Chinese (Mandarin)_Radio_Host",
+      "speed": 1.06,
+      "emotion": "fluent",
+      "voiceModify": {
+        "pitch": 0,
+        "intensity": 4,
+        "timbre": 0
+      },
+      "fingerprint": "6c030240b6fb5446daf2efb97d2a7291914c49a535f5a3fee6b0da2c2991b288"
+    },
+    "dialogue-inner-IV-ZW-CP5-5": {
+      "id": "dialogue-inner-IV-ZW-CP5-5",
+      "file": "dialogue-inner-IV-ZW-CP5-5.wav",
+      "speaker": "张伟",
+      "status": "generated",
+      "bytes": 319928,
+      "durationMs": 6640,
+      "voice": "Chinese (Mandarin)_Radio_Host",
+      "speed": 1.06,
+      "emotion": "fluent",
+      "voiceModify": {
+        "pitch": 0,
+        "intensity": 4,
+        "timbre": 0
+      },
+      "fingerprint": "50c9c83c8d48d92daa21fa1dd1d83d910beac7af7dce85a661b511de11d1d264"
+    },
+    "dialogue-inner-IV-WYZ-CP1-2": {
+      "id": "dialogue-inner-IV-WYZ-CP1-2",
+      "file": "dialogue-inner-IV-WYZ-CP1-2.wav",
+      "speaker": "王雅芝",
+      "status": "generated",
+      "bytes": 476364,
+      "durationMs": 9900,
+      "voice": "Chinese (Mandarin)_Wise_Women",
+      "speed": 1.02,
+      "emotion": "calm",
+      "voiceModify": {
+        "pitch": -2,
+        "intensity": -1,
+        "timbre": -8
+      },
+      "fingerprint": "abc8bddb02df873bf4a3663505dbf24f9283d03b2f478cf07ca7e6ffe0d2c5b6"
+    },
+    "dialogue-inner-IV-WYZ-CP2-6": {
+      "id": "dialogue-inner-IV-WYZ-CP2-6",
+      "file": "dialogue-inner-IV-WYZ-CP2-6.wav",
+      "speaker": "王雅芝",
+      "status": "generated",
+      "bytes": 313164,
+      "durationMs": 6500,
+      "voice": "Chinese (Mandarin)_Wise_Women",
+      "speed": 1.02,
+      "emotion": "calm",
+      "voiceModify": {
+        "pitch": -2,
+        "intensity": -1,
+        "timbre": -8
+      },
+      "fingerprint": "9c98fec15e8bdc8a034261ba4d2d6df300bd14d8a40f7e964781e6a47fcbee67"
+    },
+    "dialogue-inner-IV-WYZ-CP5-2": {
+      "id": "dialogue-inner-IV-WYZ-CP5-2",
+      "file": "dialogue-inner-IV-WYZ-CP5-2.wav",
+      "speaker": "王雅芝",
+      "status": "generated",
+      "bytes": 365964,
+      "durationMs": 7600,
+      "voice": "Chinese (Mandarin)_Wise_Women",
+      "speed": 1.02,
+      "emotion": "calm",
+      "voiceModify": {
+        "pitch": -2,
+        "intensity": -1,
+        "timbre": -8
+      },
+      "fingerprint": "e0f642ba7366624790b694fe1a7760ed782e551d3c9172ca2d4b2baf968c38b5"
+    },
+    "dialogue-inner-IV-QF-CP4-5": {
+      "id": "dialogue-inner-IV-QF-CP4-5",
+      "file": "dialogue-inner-IV-QF-CP4-5.wav",
+      "speaker": "钱芳",
+      "status": "generated",
+      "bytes": 347792,
+      "durationMs": 7221,
+      "voice": "Chinese (Mandarin)_Warm_Girl",
+      "speed": 1.08,
+      "emotion": "fluent",
+      "voiceModify": {
+        "pitch": 2,
+        "intensity": 3,
+        "timbre": 5
+      },
+      "fingerprint": "871de214ab3e936545b6969d80807d4d03af0164a9f813c484c7b55a8bbdeec9"
+    },
+    "dialogue-inner-IV-QF-CP3-3": {
+      "id": "dialogue-inner-IV-QF-CP3-3",
+      "file": "dialogue-inner-IV-QF-CP3-3.wav",
+      "speaker": "钱芳",
+      "status": "generated",
+      "bytes": 347792,
+      "durationMs": 7221,
+      "voice": "Chinese (Mandarin)_Warm_Girl",
+      "speed": 1.08,
+      "emotion": "fluent",
+      "voiceModify": {
+        "pitch": 2,
+        "intensity": 3,
+        "timbre": 5
+      },
+      "fingerprint": "3e6e309643f50ecab1f3c1c9bce07ddbf2a4d7210d444ccf8267b9b6540ae185"
+    },
+    "dialogue-inner-IV-QF-CP5-4": {
+      "id": "dialogue-inner-IV-QF-CP5-4",
+      "file": "dialogue-inner-IV-QF-CP5-4.wav",
+      "speaker": "钱芳",
+      "status": "generated",
+      "bytes": 272002,
+      "durationMs": 5642,
+      "voice": "Chinese (Mandarin)_Warm_Girl",
+      "speed": 1.08,
+      "emotion": "fluent",
+      "voiceModify": {
+        "pitch": 2,
+        "intensity": 3,
+        "timbre": 5
+      },
+      "fingerprint": "ccaa6e2dd5b6430d234cb4a162ce3051e5d7e0079891412d9daa23455e4ef39d"
+    },
+    "dialogue-inner-IV-LZ-CP2-4": {
+      "id": "dialogue-inner-IV-LZ-CP2-4",
+      "file": "dialogue-inner-IV-LZ-CP2-4.wav",
+      "speaker": "刘总",
+      "status": "generated",
+      "bytes": 334418,
+      "durationMs": 6942,
+      "voice": "Chinese (Mandarin)_Humorous_Elder",
+      "speed": 1.02,
+      "emotion": "fluent",
+      "voiceModify": {
+        "pitch": 0,
+        "intensity": 2,
+        "timbre": 0
+      },
+      "fingerprint": "2a92ee962bd4814c4b5ad726e8d174729ddb734562d1689976bb9ea5cf91f982"
+    },
+    "dialogue-inner-IV-LZ-CP5-5": {
+      "id": "dialogue-inner-IV-LZ-CP5-5",
+      "file": "dialogue-inner-IV-LZ-CP5-5.wav",
+      "speaker": "刘总",
+      "status": "generated",
+      "bytes": 406306,
+      "durationMs": 8440,
+      "voice": "Chinese (Mandarin)_Humorous_Elder",
+      "speed": 1.02,
+      "emotion": "fluent",
+      "voiceModify": {
+        "pitch": 0,
+        "intensity": 2,
+        "timbre": 0
+      },
+      "fingerprint": "1ac229e798bc9e7ab36d297704f96d849162a3f46648b77aace262fb7abe6ea9"
+    },
+    "dialogue-inner-IV-WYZ-CP5-2B": {
+      "id": "dialogue-inner-IV-WYZ-CP5-2B",
+      "file": "dialogue-inner-IV-WYZ-CP5-2B.wav",
+      "speaker": "王雅芝",
+      "status": "generated",
+      "bytes": 485964,
+      "durationMs": 10100,
+      "voice": "Chinese (Mandarin)_Wise_Women",
+      "speed": 1.02,
+      "emotion": "calm",
+      "voiceModify": {
+        "pitch": -2,
+        "intensity": -1,
+        "timbre": -8
+      },
+      "fingerprint": "2e6f56266b34fe965e27a9b268ba9502d8aaaa541ded9ed07163e22fae79d5d8"
+    },
+    "dialogue-inner-IV-CZZ-CP5-1": {
+      "id": "dialogue-inner-IV-CZZ-CP5-1",
+      "file": "dialogue-inner-IV-CZZ-CP5-1.wav",
+      "speaker": "陈组长",
+      "status": "generated",
+      "bytes": 500364,
+      "durationMs": 10400,
+      "voice": "Chinese (Mandarin)_Reliable_Executive",
+      "speed": 0.95,
+      "emotion": "calm",
+      "voiceModify": {
+        "pitch": -8,
+        "intensity": -6,
+        "timbre": -24
+      },
+      "fingerprint": "e53622b2d844b230d823405dcbf9f40bccd91376c6708b36802f2432a65ba0ca"
+    },
+    "dialogue-inner-IV-CZZ-ENDING": {
+      "id": "dialogue-inner-IV-CZZ-ENDING",
+      "file": "dialogue-inner-IV-CZZ-ENDING.wav",
+      "speaker": "陈组长",
+      "status": "generated",
+      "bytes": 481164,
+      "durationMs": 10000,
+      "voice": "Chinese (Mandarin)_Reliable_Executive",
+      "speed": 0.95,
+      "emotion": "calm",
+      "voiceModify": {
+        "pitch": -8,
+        "intensity": -6,
+        "timbre": -24
+      },
+      "fingerprint": "7adad27a682121513819c15a59aa0b3d0ba4d1db41946af23d5daf7051c72e68"
+    },
+    "dialogue-ch2-CP2-2B-afterAccept-A-1": {
+      "id": "dialogue-ch2-CP2-2B-afterAccept-A-1",
+      "file": "dialogue-ch2-CP2-2B-afterAccept-A-1.wav",
+      "speaker": "李明远",
+      "status": "generated",
+      "bytes": 101964,
+      "durationMs": 2100,
+      "voice": "Chinese (Mandarin)_Reliable_Executive",
+      "speed": 1.04,
+      "emotion": "calm",
+      "voiceModify": {
+        "pitch": -4,
+        "intensity": -2,
+        "timbre": -18
+      },
+      "fingerprint": "0227cb395362e6a7c8dd2d9ba434cc8ca533eb1b2be84d643a6bc60529f90a0c"
+    },
+    "dialogue-ch2-CP2-2B-afterAccept-B-1": {
+      "id": "dialogue-ch2-CP2-2B-afterAccept-B-1",
+      "file": "dialogue-ch2-CP2-2B-afterAccept-B-1.wav",
+      "speaker": "李明远",
+      "status": "generated",
+      "bytes": 130764,
+      "durationMs": 2700,
+      "voice": "Chinese (Mandarin)_Reliable_Executive",
+      "speed": 1.04,
+      "emotion": "calm",
+      "voiceModify": {
+        "pitch": -4,
+        "intensity": -2,
+        "timbre": -18
+      },
+      "fingerprint": "7749bd18731e3aa76e8437579ee05c8bb3b8b6633ab93a17814cf68eeb3d0f1d"
+    },
+    "dialogue-ch4-CP4-1A-cleanLine-B-1": {
+      "id": "dialogue-ch4-CP4-1A-cleanLine-B-1",
+      "file": "dialogue-ch4-CP4-1A-cleanLine-B-1.wav",
+      "speaker": "李明远",
+      "status": "generated",
+      "bytes": 130764,
+      "durationMs": 2700,
+      "voice": "Chinese (Mandarin)_Reliable_Executive",
+      "speed": 1.04,
+      "emotion": "calm",
+      "voiceModify": {
+        "pitch": -4,
+        "intensity": -2,
+        "timbre": -18
+      },
+      "fingerprint": "e2505246ff81c3fbfe7eee3fccd8e888763f8a34ad147860991d8058bcf5df24"
+    },
+    "dialogue-ch4-CP4-1A-cleanLine-C-1": {
+      "id": "dialogue-ch4-CP4-1A-cleanLine-C-1",
+      "file": "dialogue-ch4-CP4-1A-cleanLine-C-1.wav",
+      "speaker": "李明远",
+      "status": "generated",
+      "bytes": 217164,
+      "durationMs": 4500,
+      "voice": "Chinese (Mandarin)_Reliable_Executive",
+      "speed": 1.04,
+      "emotion": "calm",
+      "voiceModify": {
+        "pitch": -4,
+        "intensity": -2,
+        "timbre": -18
+      },
+      "fingerprint": "37552d0182399ef596bc443e18dd6f2c6d50c3b63dad31a79b9cfac52e53cd78"
+    },
+    "dialogue-ch4-CP4-2B-afterRefuse-A-1": {
+      "id": "dialogue-ch4-CP4-2B-afterRefuse-A-1",
+      "file": "dialogue-ch4-CP4-2B-afterRefuse-A-1.wav",
+      "speaker": "李明远",
+      "status": "generated",
+      "bytes": 92364,
+      "durationMs": 1900,
+      "voice": "Chinese (Mandarin)_Reliable_Executive",
+      "speed": 1.04,
+      "emotion": "calm",
+      "voiceModify": {
+        "pitch": -4,
+        "intensity": -2,
+        "timbre": -18
+      },
+      "fingerprint": "c00d38bd4795acf3a5ad7ead234dd0a4d4aac1a6910f3aaaec406d79ec094108"
+    },
+    "dialogue-ch4-CP4-2B-afterRefuse-B-1": {
+      "id": "dialogue-ch4-CP4-2B-afterRefuse-B-1",
+      "file": "dialogue-ch4-CP4-2B-afterRefuse-B-1.wav",
+      "speaker": "李明远",
+      "status": "generated",
+      "bytes": 116364,
+      "durationMs": 2400,
+      "voice": "Chinese (Mandarin)_Reliable_Executive",
+      "speed": 1.04,
+      "emotion": "calm",
+      "voiceModify": {
+        "pitch": -4,
+        "intensity": -2,
+        "timbre": -18
+      },
+      "fingerprint": "abb84b82179057808d2e10d25fc6c5f31d73eb7487c7979853a94ab3f365602d"
+    },
+    "dialogue-ch5-CP5-1-pathA-A-1": {
+      "id": "dialogue-ch5-CP5-1-pathA-A-1",
+      "file": "dialogue-ch5-CP5-1-pathA-A-1.wav",
+      "speaker": "李明远",
+      "status": "generated",
+      "bytes": 44364,
+      "durationMs": 900,
+      "voice": "Chinese (Mandarin)_Reliable_Executive",
+      "speed": 1.04,
+      "emotion": "calm",
+      "voiceModify": {
+        "pitch": -4,
+        "intensity": -2,
+        "timbre": -18
+      },
+      "fingerprint": "53620db1cb1371ce734f7a0c96ed991f9c168e0dbf4e013b16840f2126863a88"
+    },
+    "dialogue-ch5-CP5-1-pathA-B-1": {
+      "id": "dialogue-ch5-CP5-1-pathA-B-1",
+      "file": "dialogue-ch5-CP5-1-pathA-B-1.wav",
+      "speaker": "李明远",
+      "status": "generated",
+      "bytes": 58008,
+      "durationMs": 1184,
+      "voice": "Chinese (Mandarin)_Reliable_Executive",
+      "speed": 1.04,
+      "emotion": "calm",
+      "voiceModify": {
+        "pitch": -4,
+        "intensity": -2,
+        "timbre": -18
+      },
+      "fingerprint": "28890e7be89c2182450ab2742b04d54b69a780f35c1b144d8db8b42668349bb3"
+    },
+    "dialogue-ch4-CP4-1A-nested-1-65": {
+      "id": "dialogue-ch4-CP4-1A-nested-1-65",
+      "file": "dialogue-ch4-CP4-1A-nested-1-65.wav",
+      "speaker": "李明远",
+      "status": "generated",
+      "bytes": 169164,
+      "durationMs": 3500,
+      "voice": "Chinese (Mandarin)_Reliable_Executive",
+      "speed": 1.04,
+      "emotion": "calm",
+      "voiceModify": {
+        "pitch": -4,
+        "intensity": -2,
+        "timbre": -18
+      },
+      "fingerprint": "5d43f940f2a4108c792ef0afa702aa55005b772237777e0074e522caf38c273e"
+    },
+    "dialogue-ch4-CP4-1A-nested-1-66": {
+      "id": "dialogue-ch4-CP4-1A-nested-1-66",
+      "file": "dialogue-ch4-CP4-1A-nested-1-66.wav",
+      "speaker": "李明远",
+      "status": "generated",
+      "bytes": 149964,
+      "durationMs": 3100,
+      "voice": "Chinese (Mandarin)_Reliable_Executive",
+      "speed": 1.04,
+      "emotion": "calm",
+      "voiceModify": {
+        "pitch": -4,
+        "intensity": -2,
+        "timbre": -18
+      },
+      "fingerprint": "db9fdbc77af2f0b79844893efb7f5f400091e815e4dcbabe43a41e39ec9c91d3"
+    },
+    "dialogue-ch4-CP4-1A-nested-1-67": {
+      "id": "dialogue-ch4-CP4-1A-nested-1-67",
+      "file": "dialogue-ch4-CP4-1A-nested-1-67.wav",
+      "speaker": "李明远",
+      "status": "generated",
+      "bytes": 140364,
+      "durationMs": 2900,
+      "voice": "Chinese (Mandarin)_Reliable_Executive",
+      "speed": 1.04,
+      "emotion": "calm",
+      "voiceModify": {
+        "pitch": -4,
+        "intensity": -2,
+        "timbre": -18
+      },
+      "fingerprint": "4a9af390edd530d602dc04187b97e9f6f03203e7481244bb2854f35eae00cc42"
+    }
+  },
+  "generatedAt": "2026-09-23T17:24:37.593Z"
+}

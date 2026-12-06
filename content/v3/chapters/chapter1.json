@@ -1,0 +1,290 @@
+{
+  "version": "v3.0",
+  "chapter": 1,
+  "title": "第一章·节前·日常",
+  "summary": "没有送礼，没有陷阱，只有看似平常的工作日常。每个选择都能说服自己，但每个选择都在悄悄改变后面的路。埋下规则e（面子锁定）、规则g（从众锁定）、组织关注度、妻子怀疑度四个伏笔。",
+  "choicePoints": [
+    {
+      "id": "CP1-1",
+      "title": "老周的报销单",
+      "narration": "九月中旬，节前一周。办公室里弥漫着节日的松弛感。\n老周凑过来：『明远，我那个报销单交到财务一周了，还没下来，你帮我问问进度？』\n他递过来一张单子，是正常流程的报销单，审批签字齐全，就是财务还没付款。\n你扫了一眼，金额不大，八百块，办公用品采购。",
+      "detail": "你注意到：这就是正常工作互助，帮同事催一下进度，没什么问题。",
+      "options": [
+        {
+          "id": "A",
+          "type": "green",
+          "text": "『行，我帮你问问财务。』",
+          "innerThought": "同事之间帮个忙很正常，就是催一下进度。",
+          "effect": {
+            "integrity": 0
+          }
+        },
+        {
+          "id": "B",
+          "type": "green",
+          "text": "『我帮你问问，但你回头也催一下。』",
+          "innerThought": "帮忙可以，但别全推给我。",
+          "effect": {
+            "integrity": 1
+          }
+        },
+        {
+          "id": "C",
+          "type": "yellow",
+          "text": "『我最近也忙，你找小赵吧。』",
+          "innerThought": "多一事不如少一事，反正也不是什么大事。",
+          "effect": {
+            "integrity": 0
+          }
+        }
+      ],
+      "consequence": {
+        "hint": "第一章只立『好说话』人设，真正的『帮忙→人情债』从第二章中秋开始",
+        "lockingImpact": "选择A → 老周记住你『好说话』（影响后续章节）"
+      },
+      "regulationRefs": [
+        "R-DS-144"
+      ]
+    },
+    {
+      "id": "CP1-2",
+      "title": "妻子的电话",
+      "narration": "下班路上，王雅芝打来电话：\n『今天接孩子，听王老师说她老公提了副处，单位还分了大房子。』\n她顿了顿：『我不是攀比啊……就是孩子大了，咱家客厅坐都坐不下几个人。』\n你握着方向盘，前面是红灯。",
+      "detail": "你知道她不是在抱怨，是在期待。",
+      "options": [
+        {
+          "id": "A",
+          "type": "green",
+          "text": "『靠自己，该有的会有的。』",
+          "innerThought": "话虽这么说，但你知道她失望。",
+          "effect": {
+            "integrity": 2
+          }
+        },
+        {
+          "id": "B",
+          "type": "yellow",
+          "text": "『嗯……我知道了。』",
+          "innerThought": "你心里不是滋味。副处……你也不是没机会，只是不想走那些路。",
+          "effect": {
+            "integrity": -1,
+            "relations": {
+              "wifeExpectation": 1
+            }
+          }
+        },
+        {
+          "id": "C",
+          "type": "orange",
+          "text": "『节后我想想办法。』",
+          "innerThought": "话一出口你就后悔了。什么叫『想办法』？你也不知道。",
+          "effect": {
+            "integrity": -2,
+            "relations": {
+              "wifeExpectation": 1
+            }
+          }
+        }
+      ],
+      "consequence": {
+        "hint": "妻子线第一环：你的态度决定了她后面是支持你，还是怀疑你",
+        "lockingImpact": "选择B/C → 妻子期待度+1（妻子线前两环记『期待』而非怀疑；期待落空将影响CP5-2B摊牌剧情）"
+      },
+      "regulationRefs": [
+        "R-DS-84"
+      ]
+    },
+    {
+      "id": "CP1-3",
+      "title": "张伟的『请教』",
+      "narration": "晚上，张伟发来微信：『明远，在忙吗？有个事想请教你。』\n他发来一份文件：《XX区智慧城市项目技术方案（内部讨论稿）》。\n『我一朋友公司想参与投标，让我帮忙看看方向。你是项目负责人，帮我看看有没有什么问题？就是看看，不用改。』\n你点开文件，封面右上角印着『内部资料·注意保密』。",
+      "detail": "你注意到：这是内部讨论稿，不是公开征求意见稿。按《纪律处分条例》第86条，党员干部为管理服务对象的投标行为提供专业指导，构成插手干预。",
+      "options": [
+        {
+          "id": "A",
+          "type": "yellow",
+          "text": "『我帮你看看方向，具体就不改了。』",
+          "innerThought": "就是看看文件，又不涉及机密，朋友之间帮个忙很正常。",
+          "effect": {
+            "integrity": -2,
+            "relations": {
+              "zhangweiTrust": 2
+            }
+          }
+        },
+        {
+          "id": "B",
+          "type": "green",
+          "text": "『这是内部讨论稿，我不能看，让他走正规渠道。』",
+          "innerThought": "内部文件不能外传，这是原则问题。",
+          "effect": {
+            "integrity": 2,
+            "relations": {
+              "zhangweiTrust": 0
+            }
+          }
+        },
+        {
+          "id": "C",
+          "type": "orange",
+          "text": "『行，我仔细看一遍，给你标注一下重点。』",
+          "innerThought": "反正就是看看，又不会真怎么样，还能帮朋友一个忙。",
+          "effect": {
+            "integrity": -3,
+            "setFlags": [
+              "leak"
+            ],
+            "relations": {
+              "zhangweiTrust": 3
+            }
+          }
+        }
+      ],
+      "consequence": {
+        "hint": "第四章伏笔：张伟会说『上次你帮我看的方向，我朋友说很准』",
+        "lockingImpact": "选择A/C → 规则e（面子锁定），CP2-2B无法『直接拒绝』"
+      },
+      "regulationRefs": [
+        "R-DS-141"
+      ]
+    },
+    {
+      "id": "CP1-4",
+      "title": "领导的『顺便』",
+      "narration": "快下班了，副部长叫住你：『明远，明天合作方那边有个会，你代表部门出席一下。』\n你接过来，是一份会议通知。封面上印着合作方的名字——正好是张伟朋友的那家公司。\n副部长已经转身走了，似乎这就是个再普通不过的工作安排。",
+      "detail": "你注意到：这是正常工作安排，代表部门出席会议，没什么问题。",
+      "options": [
+        {
+          "id": "A",
+          "type": "green",
+          "text": "『好的领导。』",
+          "innerThought": "领导安排的，就是工作内容。",
+          "effect": {
+            "integrity": 0
+          }
+        },
+        {
+          "id": "B",
+          "type": "green",
+          "text": "『领导，需要我准备什么材料吗？』",
+          "innerThought": "既然是代表部门，还是准备一下比较好。",
+          "effect": {
+            "integrity": 1
+          }
+        },
+        {
+          "id": "C",
+          "type": "yellow",
+          "text": "『好的。』（路上你翻了翻会议资料，记住了里面的对接人信息）",
+          "innerThought": "反正都要去，提前了解一下对接人，工作更顺畅。",
+          "effect": {
+            "integrity": 0,
+            "relations": {
+              "orgAttention": 1
+            }
+          }
+        }
+      ],
+      "consequence": {
+        "hint": "第五章伏笔：这次会议，成为『私下接触投标方』的证据",
+        "lockingImpact": "选择C → 组织关注度+1（影响第五章约谈路径）"
+      },
+      "regulationRefs": [
+        "R-DS-144"
+      ]
+    },
+    {
+      "id": "CP1-2B",
+      "title": "妻子看到会议资料",
+      "narration": "晚上回家，王雅芝正在收拾客厅，目光落在你带回来的会议资料上。\n她擦着手走过来，语气平常：『这是什么？你们项目的会议资料怎么带回家了？』\n你换鞋的动作顿了一下。",
+      "detail": "她不是在质问，只是好奇。但你知道，这份资料不该出现在家里。",
+      "options": [
+        {
+          "id": "A",
+          "type": "green",
+          "text": "如实说明：『明天要代表部门出席会议，这是会议资料。』",
+          "innerThought": "说清楚比较好，免得她多想。",
+          "effect": {
+            "integrity": 2,
+            "relations": {
+              "wifeSuspicion": -1
+            }
+          }
+        },
+        {
+          "id": "B",
+          "type": "yellow",
+          "text": "『就一份普通资料，工作上的事。』",
+          "innerThought": "她也不懂这些，说了反而让她担心。",
+          "effect": {
+            "integrity": -1,
+            "relations": {
+              "wifeSuspicion": 1
+            }
+          }
+        },
+        {
+          "id": "C",
+          "type": "orange",
+          "text": "『你别动这个，很重要的文件。』",
+          "innerThought": "她翻这个干什么？工作上的事她别掺和。",
+          "effect": {
+            "integrity": -2,
+            "relations": {
+              "wifeSuspicion": 2
+            }
+          }
+        }
+      ],
+      "consequence": {
+        "hint": "妻子线深化：你的态度决定了她后面是信任你，还是怀疑你",
+        "lockingImpact": "选择C → 妻子怀疑度+2（CP5-2B摊牌时更激烈）"
+      },
+      "regulationRefs": [
+        "R-DS-84"
+      ]
+    },
+    {
+      "id": "CP1-5",
+      "title": "周末前的平静",
+      "narration": "周五下午，办公室里已经没什么人了。\n老周临走前拍拍你肩膀：『明远，节日快乐啊！』\n张伟发来微信：『文件看了吗？我朋友催了。』\n副部长在群里发了个通知：『节后第一周，项目组例会，大家准备一下。』\n你收拾着桌面，准备下班回家。\n窗外，夕阳正好。",
+      "detail": "这是节前最后一个工作日。一切看起来都那么平常。",
+      "options": [
+        {
+          "id": "A",
+          "type": "green",
+          "text": "回复张伟：『看了，方向没问题，让他按公开流程准备。』",
+          "innerThought": "该说的说了，其他的与我无关。",
+          "effect": {
+            "integrity": 2
+          }
+        },
+        {
+          "id": "B",
+          "type": "yellow",
+          "text": "回复张伟：『看了，有些细节可以再打磨一下。』",
+          "innerThought": "再帮他说几句好话，朋友之间，应该的。",
+          "effect": {
+            "integrity": -1,
+            "relations": {
+              "zhangweiTrust": 1
+            }
+          }
+        },
+        {
+          "id": "C",
+          "type": "yellow",
+          "text": "不回复，先回家过节。",
+          "innerThought": "放假了，工作的事节后再说。",
+          "effect": {
+            "integrity": 0
+          }
+        }
+      ],
+      "consequence": {
+        "hint": "第一章收束：这个周末看似平静，但某些东西已经开始运转",
+        "lockingImpact": "选择B → 张伟信任+1（他更确信『李明远好说话』）"
+      }
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+# 构建产物（每次 npm run build 重新生成，不入库）
+dist/
+dist-offline/
+publish/
+.build-verify/
+
+# 运行期与测试数据库（首启由 database/init.sql 自动初始化）
+database/*.db
+database/*.db-*
+
+# 测试产物
+test-results/
+tests/coverage-report/
+
+# 依赖
+node_modules/
+
+# 原始未压缩美术素材与离线打包成品（体积较大，不入库）
+assets-src/
+release/*.zip
+output/
+
+# 线上导出与本地临时文件
+线上数据导出-*/
+image2-test.json
+*.genie
+《双节·关口》v*审核*
+
+# 构建缓存 / Vite 临时文件
+*.tsbuildinfo
+vite.config.ts.timestamp-*.mjs
+
+# 环境变量文件
+.env
+.env.*
+!.env.example
+
+# 智能体工作目录
+.workbuddy/
+
+# 编辑器 / OS 残留
+.DS_Store
+Thumbs.db
+*.log
+__pycache__/

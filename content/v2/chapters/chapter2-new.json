@@ -1,0 +1,80 @@
+{
+  "version": "v2.0",
+  "chapter": 2,
+  "title": "第二章·中秋·收礼与围猎（v2.0 新增选择点）",
+  "summary": "v2.0 新增内容：CP2-2A/CP2-2B（原CP2-2拆分为两轮对话，CP2-2B依CP2-2A选项切换变体）、CP2-5B（妻子线·深夜回微信）、CP2-7（暗线D2·同事向纪检反映）。v2 扩展说明：CP2-2B 的 branchByPrevOption 机制（依据前一轮选项 id 选用 variants 键）为新增能力，需在 v2 schema/引擎中扩展；option.effect.relations 为新增关系值字段。",
+  "choicePoints": [
+    {
+      "id": "CP2-2A",
+      "chapter": 2,
+      "title": "中秋家宴·张伟『掌掌眼』（上）",
+      "narration": "中秋家宴，张伟拎着酒上门，几杯下肚，话头渐渐热络。散席前他把你拉到阳台，压低声音：『明远，不打听机密。就你们智慧城市项目，我一朋友也想参与。节后你帮我朋友掌掌眼、把把关？就看看方向对不对……咱这关系，指点两句。』",
+      "options": [
+        { "id": "A", "type": "green", "text": "当场拒绝：『项目走正规招标，我不方便插手。』", "effect": { "integrity": 5, "relations": { "zhangweiTrust": -1 } } },
+        { "id": "B", "type": "yellow", "text": "模糊回应：『掌眼说不上，让他研究公开文件吧。』语气犹疑。", "effect": { "integrity": -3, "relations": { "zhangweiTrust": 1 } } },
+        { "id": "C", "type": "orange", "text": "答应：『行，节后你把他资料发我，我抽空帮看看大方向。』", "effect": { "integrity": -4, "relations": { "zhangweiTrust": 2 } } }
+      ],
+      "regulationRefs": ["R-DS-86"]
+    },
+    {
+      "id": "CP2-2B",
+      "chapter": 2,
+      "title": "中秋家宴·张伟『掌掌眼』（下）",
+      "narration": "张伟没有就此打住。他端着茶杯又凑近了些，根据你刚才的态度，换了种说法继续往下探。",
+      "branchByPrevOption": { "cp": "CP2-2A", "mapping": { "A": "afterA", "B": "afterB", "C": "afterC" } },
+      "variants": {
+        "afterA": {
+          "note": "上轮当场拒绝后，张伟以『咱这关系』软化施压",
+          "options": [
+            { "id": "A", "type": "green", "text": "坚持拒绝：『真的不方便，你别为难我。公私得分清楚。』", "effect": { "integrity": 4, "relations": { "zhangweiTrust": -1 } } },
+            { "id": "B", "type": "yellow", "text": "松动：『那……就看看公开信息吧，别的不谈。』", "effect": { "integrity": -3, "relations": { "zhangweiTrust": 1 } } }
+          ]
+        },
+        "afterB": {
+          "note": "上轮模糊回应后，张伟顺势把『公开文件』升级为『看大方向』",
+          "options": [
+            { "id": "A", "type": "green", "text": "拒绝：『我想了想，还是真的不方便，让他等招标公告吧。』", "effect": { "integrity": 4, "relations": { "zhangweiTrust": -1 } } },
+            { "id": "B", "type": "orange", "text": "答应：『那……行吧，就看看大方向，别往外说。』", "effect": { "integrity": -4, "relations": { "zhangweiTrust": 2 } } }
+          ]
+        },
+        "afterC": {
+          "note": "上轮已答应，张伟拍肩定约：『够兄弟！那咱说定了啊，节后我发你。』——本轮无需再选，直接进入CP2-3",
+          "autoAdvance": true
+        }
+      },
+      "options": [
+        { "id": "A", "type": "green", "text": "（占位·由变体接管）", "effect": { "integrity": 0 } },
+        { "id": "B", "type": "yellow", "text": "（占位·由变体接管）", "effect": { "integrity": 0 } }
+      ],
+      "regulationRefs": ["R-DS-86"]
+    },
+    {
+      "id": "CP2-5B",
+      "chapter": 2,
+      "title": "妻子发现李明远深夜回微信",
+      "narration": "中秋夜将近十一点，床头的手机屏幕亮了一下又一下。是张伟发来的：『明远，项目的事拜托了。』你悄悄起身走到阳台回消息。身后传来窸窣声——王雅芝披着外套站在门口，声音不高：『这么晚了，还在聊工作？』",
+      "presentIf": "zhangweiPromiseMade",
+      "options": [
+        { "id": "A", "type": "green", "text": "把手机递过去：『张伟又来打听项目的事，我没理他，你看。』顺手把手机放在床头柜上。", "effect": { "integrity": 4, "relations": { "wifeSuspicion": -2 } } },
+        { "id": "B", "type": "yellow", "text": "『工作上的事，三两句，马上就好。』收起手机，催她先回屋睡。", "effect": { "integrity": -2, "relations": { "wifeSuspicion": 1 } } },
+        { "id": "C", "type": "orange", "text": "『你别多想，睡你的觉。』侧身把屏幕躲开她的视线。", "effect": { "integrity": -4, "relations": { "wifeSuspicion": 2 } } }
+      ],
+      "regulationRefs": ["R-DS-86"]
+    }
+  ],
+  "darkLines": [
+    {
+      "id": "CP2-7",
+      "darkLineId": "D2",
+      "chapter": 2,
+      "title": "暗线D2：同事向纪检反映",
+      "type": "darkline",
+      "perspective": "组织视角（玩家不可见）",
+      "trigger": "orgAttention>=2",
+      "unlock": "二周目解锁",
+      "showTiming": "第2章结束后展示",
+      "content": "【暗线·纪检组办公室】\n\n一位同事敲门进来：『陈组长，我想反映个情况。最近李经理跟一些老板走得很近，中秋节期间经常出入高档场所……』\n\n陈组长记录：『好，我们知道了。你先回去，注意保密。』\n\n（屏幕上显示：组织关注度 +1）",
+      "effects": { "relations": { "orgAttention": 1 } }
+    }
+  ]
+}

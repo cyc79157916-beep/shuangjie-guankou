@@ -1,0 +1,62 @@
+{
+  "version": "v1.2",
+  "note": "声明式锁定/解锁规则表。引擎以 id 引用内置纯函数谓词（when），内容层不写任意表达式，保证可测可审计。a/b/c/d 为 v1.2 规则（仅 c 实际置灰）；e/f/g/h 为 v3.2『承诺升级』锁定（不置灰，由 src/core/locking.ts 实现文本改写）。",
+  "rules": [
+    {
+      "id": "a",
+      "kind": "unlock",
+      "when": "humanDebt",
+      "description": "人情债务成立（CP1-3≠A 且 CP2-3=C）→ 解锁 CP4-1A『利益交换』嵌套子选项",
+      "effect": { "nested": "CP4-1A" }
+    },
+    {
+      "id": "b",
+      "kind": "variant",
+      "when": "qianfangTriggered",
+      "description": "钱芳线触发（CP3-3∈{B,C}）→ CP4-5 / CP5-4 切换钱芳专属情境；未触发 CP5-4 不出现",
+      "effect": { "variantOf": ["CP4-5", "CP5-4"] }
+    },
+    {
+      "id": "c",
+      "kind": "lock",
+      "when": "deepFall>=4 || 收受严重",
+      "description": "深陷累计(前三章)≥4 或 收受严重标志 → 锁定 CP4-1A/CP4-2A/CP4-3 的 A（抽身）选项；仅锁🟢抽身类A，B/C 恒在",
+      "effect": { "locks": [["CP4-1A", "A"], ["CP4-2A", "A"], ["CP4-3", "A"]] }
+    },
+    {
+      "id": "d",
+      "kind": "variant",
+      "when": "cleanLine",
+      "description": "清廉线（无7位关键标志 且 廉洁值≥80 且 未成立人情债务[即非: CP1-3≠A 且 CP2-3=C]）→ 围猎方退散、trap 淡化、CP4-1A.C 清淡收场",
+      "effect": { "variantOf": ["CP4-1A"], "weakenTraps": true }
+    },
+    {
+      "id": "e",
+      "kind": "lock",
+      "when": "zhangweiTrust>=2",
+      "description": "面子锁定（v3.2承诺升级）：张伟信任值≥2 → 含『拒绝』的 B 类选项不置灰，但改写为『说不出口』（text/innerThought 变化 + 效果降低）",
+      "effect": {}
+    },
+    {
+      "id": "f",
+      "kind": "lock",
+      "when": "choices['CP2-2B']==='A'",
+      "description": "人情锁定（v3.2承诺升级）：第二章答应张伟吃饭 → 含『严词拒绝』的 A 类选项改写为『说不出口』",
+      "effect": {}
+    },
+    {
+      "id": "g",
+      "kind": "lock",
+      "when": "receivedCount>=2",
+      "description": "从众锁定（v3.2承诺升级）：收受或非green妥协行为累计≥2 次（按行为计数，非选项字母）→ 含『划清界限』的 A 类选项（CP3-4.A）改写为『说不出口』",
+      "effect": {}
+    },
+    {
+      "id": "h",
+      "kind": "lock",
+      "when": "wifeSuspicion>=3",
+      "description": "家庭锁定（v3.2承诺升级）：妻子怀疑度≥3 → 含『继续隐瞒』的 C 类选项改写为『说不出口』",
+      "effect": {}
+    }
+  ]
+}

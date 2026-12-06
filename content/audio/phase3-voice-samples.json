@@ -1,0 +1,115 @@
+{
+  "version": "phase3-2026-09-23",
+  "status": "4名角色样段已重做，待用户听感确认",
+  "generatedAt": "2026-09-23T11:44:47.429Z",
+  "samples": [
+    {
+      "id": "sample-li-mingyuan",
+      "speakerId": "li-mingyuan",
+      "speaker": "李明远",
+      "file": "phase3-li-mingyuan.wav",
+      "status": "generated",
+      "bytes": 138812,
+      "durationMs": 2867,
+      "voice": "Chinese (Mandarin)_Reliable_Executive",
+      "speed": 1.04,
+      "emotion": "calm",
+      "voiceModify": {
+        "pitch": -4,
+        "intensity": -2,
+        "timbre": -18
+      },
+      "text": "这是工作上的事，我会按规矩办。"
+    },
+    {
+      "id": "sample-zhang-wei",
+      "speakerId": "zhang-wei",
+      "speaker": "张伟",
+      "file": "phase3-zhang-wei.wav",
+      "status": "generated",
+      "bytes": 167234,
+      "durationMs": 3459,
+      "voice": "Chinese (Mandarin)_Radio_Host",
+      "speed": 1.06,
+      "emotion": "fluent",
+      "voiceModify": {
+        "pitch": 0,
+        "intensity": 4,
+        "timbre": 0
+      },
+      "text": "哥，都是老朋友，帮我看看方向，不算什么。"
+    },
+    {
+      "id": "sample-wang-yazhi",
+      "speakerId": "wang-yazhi",
+      "speaker": "王雅芝",
+      "file": "phase3-wang-yazhi.wav",
+      "status": "generated",
+      "bytes": 183564,
+      "durationMs": 3800,
+      "voice": "Chinese (Mandarin)_Wise_Women",
+      "speed": 1.02,
+      "emotion": "calm",
+      "voiceModify": {
+        "pitch": -2,
+        "intensity": -1,
+        "timbre": -8
+      },
+      "text": "明远，这些东西到底是从哪里来的？"
+    },
+    {
+      "id": "sample-qian-fang",
+      "speakerId": "qian-fang",
+      "speaker": "钱芳",
+      "file": "phase3-qian-fang.wav",
+      "status": "generated",
+      "bytes": 129896,
+      "durationMs": 2681,
+      "voice": "Chinese (Mandarin)_Warm_Girl",
+      "speed": 1.08,
+      "emotion": "fluent",
+      "voiceModify": {
+        "pitch": 2,
+        "intensity": 3,
+        "timbre": 5
+      },
+      "text": "李哥，以后有活动还请您多支持。"
+    },
+    {
+      "id": "sample-liu-zong",
+      "speakerId": "liu-zong",
+      "speaker": "刘总",
+      "file": "phase3-liu-zong.wav",
+      "status": "generated",
+      "bytes": 159432,
+      "durationMs": 3297,
+      "voice": "Chinese (Mandarin)_Reliable_Executive",
+      "speed": 1.02,
+      "emotion": "fluent",
+      "voiceModify": {
+        "pitch": -2,
+        "intensity": 2,
+        "timbre": -4
+      },
+      "text": "孩子的红包，拿着，这是长辈的一点心意。"
+    },
+    {
+      "id": "sample-chen-group-leader",
+      "speakerId": "chen-group-leader",
+      "speaker": "陈组长",
+      "file": "phase3-chen-group-leader.wav",
+      "status": "generated",
+      "bytes": 188364,
+      "durationMs": 3900,
+      "voice": "Chinese (Mandarin)_Reliable_Executive",
+      "speed": 0.95,
+      "emotion": "calm",
+      "voiceModify": {
+        "pitch": -8,
+        "intensity": -6,
+        "timbre": -24
+      },
+      "text": "请明天上午到纪检组，有些情况需要了解。"
+    }
+  ]
+}

@@ -1,0 +1,235 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "https://shuangjie-guanqian.local/schema/chapter.schema.json",
+  "title": "Chapter（章节/选择点内容）",
+  "description": "《双节·关口》单章内容 Schema。覆盖：选项可用性(available 由运行时派生；lockedBy/alwaysAvailable 声明式)、标志位(setFlags)、锁定规则引用(lockedBy/nestedWhen/variantWhen)、廉洁值增量(effect.integrity)、子选择点嵌套(nested)、结局/法规判定引用(endingRef/regulationRefs)。",
+  "type": "object",
+  "required": ["version", "chapter", "title", "choicePoints"],
+  "additionalProperties": false,
+  "properties": {
+    "version": { "type": "string", "description": "内容版本，如 v1.2" },
+    "chapter": { "type": "integer", "minimum": 1, "maximum": 5, "description": "章节序号 1~5" },
+    "title": { "type": "string", "description": "章节标题" },
+    "summary": { "type": "string", "description": "章节摘要" },
+    "endingRef": { "type": "string", "description": "结局判定引用（指向 endings 中的 E1~E6；本 spike 预留，未实现 EndingJudge）" },
+    "choicePoints": {
+      "type": "array",
+      "description": "本章选择点有序列表",
+      "items": { "$ref": "#/definitions/choicePoint" }
+    }
+  },
+  "definitions": {
+    "flagKey": {
+      "type": "string",
+      "description": "7 个关键标志位（收受严重 receivedSevere 由 receivedCount>=4 派生，不在此枚举）",
+      "enum": ["drunkDriving", "gambling", "collusion", "leak", "lifeStyle", "defyInspect"]
+    },
+    "relationKey": {
+      "type": "string",
+      "description": "关系值键名（v2.0/v3.2：zhangweiTrust/wifeSuspicion/wifeExpectation/qianfangEntangle/orgAttention）",
+      "enum": ["zhangweiTrust", "wifeSuspicion", "wifeExpectation", "qianfangEntangle", "orgAttention"]
+    },
+    "optionEffect": {
+      "type": "object",
+      "description": "选项效果：廉洁值增量 + 标志位置位 + 收受计数 + 关系值变化",
+      "additionalProperties": false,
+      "properties": {
+        "integrity": { "type": "integer", "description": "廉洁值增量（正为克制，负为妥协/深陷）" },
+        "setFlags": {
+          "type": "array",
+          "description": "置位的 7 位关键标志",
+          "items": { "$ref": "#/definitions/flagKey" }
+        },
+        "received": {
+          "type": "boolean",
+          "description": "是否计入『收受礼品/礼金次数』（累计>=4 派生 receivedSevere 标志，触发规则 c）"
+        },
+        "relations": {
+          "type": "object",
+          "description": "关系值变化（v2.0新增）：影响 NPC 行为与暗线触发，各值 0-10 截断",
+          "additionalProperties": false,
+          "properties": {
+            "zhangweiTrust": { "type": "integer" },
+            "wifeSuspicion": { "type": "integer" },
+            "wifeExpectation": { "type": "integer" },
+            "qianfangEntangle": { "type": "integer" },
+            "orgAttention": { "type": "integer" }
+          }
+        }
+      }
+    },
+    "option": {
+      "type": "object",
+      "required": ["id", "type", "text"],
+      "additionalProperties": false,
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^[A-Za-z0-9\\u4e00-\\u9fa5]+$",
+          "description": "选项 id（如 A / 子A / 子B）。运行时可用性由 lockedBy/alwaysAvailable 与规则推导"
+        },
+        "type": {
+          "type": "string",
+          "enum": ["green", "yellow", "orange"],
+          "description": "green=🟢克制·需自律；yellow=🟡轻妥协·看似无害；orange=🟠深陷·温水更深（orange 计入 deepFallCount 供规则 c）"
+        },
+        "text": { "type": "string", "description": "选项文本" },
+        "innerThought": {
+          "type": "string",
+          "description": "内心独白（v3.0新增）：玩家做选择时『能说服自己』的自我辩护逻辑，纯展示"
+        },
+        "consequence": {
+          "type": "string",
+          "description": "选项级后果说明（v3.0新增，字符串形式），如酒驾当场触发提示。纯展示/审核留痕"
+        },
+        "effect": { "$ref": "#/definitions/optionEffect" },
+        "alwaysAvailable": {
+          "type": "boolean",
+          "description": "硬编码永不被锁定（如 CP4-4.A 叫代驾）。优先级高于 lockedBy"
+        },
+        "lockedBy": {
+          "type": "array",
+          "description": "声明式：被哪些锁定规则命中。规则 c 实际置灰抽身类 A；e-h 为 v3.2『承诺升级』锁定，不置灰，改写为『说不出口』",
+          "items": { "type": "string", "enum": ["a", "b", "c", "d", "e", "f", "g", "h"] }
+        },
+        "regulationRefs": {
+          "type": "array",
+          "description": "关联的法规 id（指向 regulations.json，用于『法规对照』审计留痕）",
+          "items": { "type": "string" }
+        }
+      }
+    },
+    "stageMonologueEntry": {
+      "type": "object",
+      "description": "单档独白：min=触发阈值（廉洁值≥min 时显示该档），text=第一人称内心独白文本",
+      "additionalProperties": false,
+      "required": ["min", "text"],
+      "properties": {
+        "min": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 100,
+          "description": "廉洁值阈值：当前廉洁值≥min 时展示该档文本（取 min≤当前值 的最高档）"
+        },
+        "text": {
+          "type": "string",
+          "description": "独白文本（第一人称·李明远，纯展示，不剧透结局）"
+        }
+      }
+    },
+    "choicePoint": {
+      "type": "object",
+      "required": ["id", "title", "narration", "options"],
+      "additionalProperties": false,
+      "properties": {
+        "id": { "type": "string", "description": "选择点 id，如 CP4-1" },
+        "chapter": { "type": "integer", "minimum": 1, "maximum": 5 },
+        "title": { "type": "string", "description": "选择点标题" },
+        "narration": { "type": "string", "description": "叙事/旁白文本" },
+        "detail": {
+          "type": "string",
+          "description": "提示层文本（v3.0新增）：『你注意到……』式细节提示，纯展示"
+        },
+        "consequence": {
+          "type": "object",
+          "description": "选择点后果说明（v3.0新增）：hint=伏笔后置说明；lockingImpact=锁定影响。纯展示/审核留痕",
+          "additionalProperties": false,
+          "properties": {
+            "hint": { "type": "string" },
+            "lockingImpact": { "type": "string" }
+          }
+        },
+        "options": {
+          "type": "array",
+          "description": "基础选项（至少 2 个，保证无死局下限）",
+          "items": { "$ref": "#/definitions/option" },
+          "minItems": 2
+        },
+        "nestedWhen": {
+          "type": "object",
+          "description": "规则 a：满足规则且本点选 after 中某选项后，注入 nested 子选项",
+          "additionalProperties": false,
+          "required": ["rule", "after"],
+          "properties": {
+            "rule": { "type": "string", "enum": ["a"], "description": "仅规则 a 使用嵌套注入" },
+            "after": {
+              "type": "array",
+              "description": "触发注入的父选项 id 列表，如 [\"B\",\"C\"]",
+              "items": { "type": "string" }
+            }
+          }
+        },
+        "nested": {
+          "type": "array",
+          "description": "规则 a 注入的嵌套子选项（如『利益交换』）",
+          "items": { "$ref": "#/definitions/option" }
+        },
+        "variantWhen": {
+          "type": "array",
+          "description": "规则 b/d：当指定规则激活时，切换为 variants[use] 的选项集",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["rule", "use"],
+            "properties": {
+              "rule": { "type": "string", "enum": ["a", "b", "c", "d"] },
+              "use": { "type": "string", "description": "variants 中的键名，如 qianfang / clean" }
+            }
+          }
+        },
+        "variants": {
+          "type": "object",
+          "description": "变体选项集（规则 b/d 切换用）。键为 use 名",
+          "additionalProperties": {
+            "type": "object",
+            "additionalProperties": false,
+            "properties": {
+              "note": { "type": "string", "description": "变体说明" },
+              "options": {
+                "type": "array",
+                "description": "该变体下的选项（v3.2：允许单选项漏斗变体，如 CP4-1B.afterAccept 刻意只留一个选项体现承诺升级）",
+                "items": { "$ref": "#/definitions/option" },
+                "minItems": 1
+              }
+            }
+          }
+        },
+        "skipIf": {
+          "type": "string",
+          "description": "谓词 id：为真时整点跳过（如 CP5-2 receivedCount==0）。本 spike 仅声明，未全量建模"
+        },
+        "presentIf": {
+          "type": "string",
+          "description": "谓词 id：为假时整点不出现（如 CP5-4 qianfangTriggered）。本 spike 仅声明，未全量建模"
+        },
+        "branch": {
+          "type": "object",
+          "description": "分支：依谓词 when 判定走 variants[use]（真）或 variants[else]（假）。Sprint 2 S2.1 实现",
+          "additionalProperties": false,
+          "required": ["when", "use", "else"],
+          "properties": {
+            "when": { "type": "string", "description": "谓词 id，如 integrityGe50AndNoFlags" },
+            "use": { "type": "string", "description": "谓词为真时使用的 variants 键名" },
+            "else": { "type": "string", "description": "谓词为假时使用的 variants 键名" }
+          }
+        },
+        "regulationRefs": {
+          "type": "array",
+          "description": "选择点级法规引用",
+          "items": { "type": "string" }
+        },
+        "stageMonologue": {
+          "type": "object",
+          "description": "P1-3 阶段内心独白（设计 §5.2）：按当前廉洁值分三档展示的第一人称内心警钟，纯展示，零数值/标志写入",
+          "additionalProperties": false,
+          "required": ["clean", "flawed", "risk"],
+          "properties": {
+            "clean": { "$ref": "#/definitions/stageMonologueEntry" },
+            "flawed": { "$ref": "#/definitions/stageMonologueEntry" },
+            "risk": { "$ref": "#/definitions/stageMonologueEntry" }
+          }
+        }
+      }
+    }
+  }
+}

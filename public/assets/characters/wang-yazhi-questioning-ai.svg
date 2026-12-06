@@ -1,0 +1,111 @@
+<svg width="512" height="512" viewBox="0 0 512 512" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="96" y1="68" x2="416" y2="448" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#DDD9CC"/>
+      <stop offset="1" stop-color="#C9C6BA"/>
+    </linearGradient>
+    <linearGradient id="jacket" x1="256" y1="337" x2="256" y2="515" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#727F7C"/>
+      <stop offset="1" stop-color="#566461"/>
+    </linearGradient>
+    <linearGradient id="blouse" x1="256" y1="352" x2="256" y2="492" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#E5E1D5"/>
+      <stop offset="1" stop-color="#CFCFC6"/>
+    </linearGradient>
+    <linearGradient id="skin" x1="224" y1="150" x2="286" y2="355" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#E7C5AA"/>
+      <stop offset="0.58" stop-color="#D9AF92"/>
+      <stop offset="1" stop-color="#C9967C"/>
+    </linearGradient>
+    <linearGradient id="hair" x1="175" y1="116" x2="328" y2="342" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#464843"/>
+      <stop offset="0.55" stop-color="#303633"/>
+      <stop offset="1" stop-color="#252C2A"/>
+    </linearGradient>
+    <clipPath id="circleClip">
+      <circle cx="256" cy="256" r="220"/>
+    </clipPath>
+    <filter id="softShadow" x="-30%" y="-30%" width="160%" height="180%">
+      <feDropShadow dx="0" dy="8" stdDeviation="8" flood-color="#4D514D" flood-opacity="0.18"/>
+    </filter>
+  </defs>
+
+  <rect width="512" height="512" fill="#F2F0E9"/>
+  <circle cx="256" cy="256" r="224" fill="#B6B5AB" opacity="0.35"/>
+  <circle cx="256" cy="256" r="220" fill="url(#bg)"/>
+
+  <g clip-path="url(#circleClip)">
+    <path d="M54 420C112 382 161 367 213 361L299 361C354 367 408 386 458 423L483 522H27Z" fill="#4D5957" opacity="0.16"/>
+
+    <g filter="url(#softShadow)">
+      <path d="M117 512C120 428 147 382 203 360C219 353 236 349 256 349C276 349 294 353 310 360C366 382 393 428 396 512Z" fill="url(#jacket)"/>
+      <path d="M193 365C211 355 231 350 256 350C281 350 301 355 319 365L298 512H214Z" fill="url(#blouse)"/>
+      <path d="M202 365L239 407L214 442L174 381C183 374 192 369 202 365Z" fill="#64716E"/>
+      <path d="M310 365L273 407L298 442L338 381C329 374 320 369 310 365Z" fill="#64716E"/>
+      <path d="M239 407L256 393L273 407L263 512H249Z" fill="#B9B9B0" opacity="0.65"/>
+      <path d="M226 321H286V372C278 385 268 393 256 393C244 393 234 385 226 372Z" fill="#C9987C"/>
+      <path d="M229 340C246 350 268 350 283 339V366C267 378 245 378 229 366Z" fill="#B9836D" opacity="0.45"/>
+
+      <path d="M168 219C164 171 181 128 215 107C244 88 286 91 315 111C347 134 358 174 350 226L344 306C340 340 322 357 294 366L213 364C184 354 169 332 167 298Z" fill="url(#hair)"/>
+
+      <path d="M188 213C189 162 214 128 255 124C298 122 325 155 326 211L321 275C318 315 291 344 256 344C221 344 194 315 191 275Z" fill="url(#skin)"/>
+
+      <path d="M193 218C180 211 171 222 175 242C178 260 186 273 197 269Z" fill="#D2A487"/>
+      <path d="M319 218C332 211 341 222 337 242C334 260 326 273 315 269Z" fill="#CF9E82"/>
+      <path d="M181 230C186 227 191 235 192 249C185 248 181 241 181 230Z" fill="#B77E68" opacity="0.55"/>
+      <path d="M331 230C326 227 321 235 320 249C327 248 331 241 331 230Z" fill="#B77E68" opacity="0.55"/>
+
+      <path d="M188 211C184 162 205 120 246 108C285 96 324 118 338 153C317 145 292 132 277 116C261 136 230 152 199 154C198 179 194 198 188 211Z" fill="url(#hair)"/>
+      <path d="M198 156C206 127 229 108 258 106C235 118 224 135 219 157C212 180 204 199 191 215C192 191 193 172 198 156Z" fill="#3A3E3B"/>
+      <path d="M278 116C297 131 318 143 338 153C342 173 339 196 326 218C328 177 313 144 278 116Z" fill="#262D2B"/>
+      <path d="M175 202C170 250 177 311 206 337C190 334 178 325 169 312C157 294 155 265 159 239C161 224 166 211 175 202Z" fill="#343A38"/>
+      <path d="M337 199C344 247 337 309 307 338C324 334 337 324 345 310C356 290 357 260 352 235C349 219 344 207 337 199Z" fill="#29302E"/>
+      <path d="M176 293C182 320 192 337 213 350L197 352C179 340 169 321 166 299Z" fill="#242B29"/>
+      <path d="M336 291C330 319 319 338 298 350L316 351C334 338 343 319 346 296Z" fill="#242B29"/>
+
+      <path d="M207 207C221 196 238 195 247 203C235 202 221 205 209 212Z" fill="#52443E"/>
+      <path d="M305 207C291 196 274 195 265 203C277 202 291 205 303 212Z" fill="#52443E"/>
+      <path d="M206 206C219 190 239 190 250 200" fill="none" stroke="#4A403B" stroke-width="5" stroke-linecap="round"/>
+      <path d="M306 206C293 190 273 190 262 200" fill="none" stroke="#4A403B" stroke-width="5" stroke-linecap="round"/>
+
+      <path d="M205 226C217 216 235 216 246 227C235 237 217 237 205 226Z" fill="#F1E9DD"/>
+      <path d="M266 227C277 216 295 216 307 226C295 237 277 237 266 227Z" fill="#F1E9DD"/>
+      <ellipse cx="228" cy="226" rx="7" ry="8" fill="#4D4A42"/>
+      <ellipse cx="284" cy="226" rx="7" ry="8" fill="#4D4A42"/>
+      <circle cx="228" cy="226" r="3.5" fill="#222927"/>
+      <circle cx="284" cy="226" r="3.5" fill="#222927"/>
+      <circle cx="230" cy="223" r="1.4" fill="#F5F1E9"/>
+      <circle cx="286" cy="223" r="1.4" fill="#F5F1E9"/>
+      <path d="M205 226C216 215 235 215 246 227" fill="none" stroke="#5B4942" stroke-width="3" stroke-linecap="round"/>
+      <path d="M266 227C277 215 296 215 307 226" fill="none" stroke="#5B4942" stroke-width="3" stroke-linecap="round"/>
+      <path d="M206 233C217 239 234 239 244 232" fill="none" stroke="#A97867" stroke-width="1.5" opacity="0.55"/>
+      <path d="M268 232C278 239 295 239 306 233" fill="none" stroke="#A97867" stroke-width="1.5" opacity="0.55"/>
+
+      <path d="M199 216C202 212 205 210 210 208" fill="none" stroke="#B58270" stroke-width="1.4" stroke-linecap="round"/>
+      <path d="M200 221C203 218 206 216 210 215" fill="none" stroke="#B58270" stroke-width="1.2" stroke-linecap="round"/>
+      <path d="M313 216C310 212 307 210 302 208" fill="none" stroke="#B58270" stroke-width="1.4" stroke-linecap="round"/>
+      <path d="M312 221C309 218 306 216 302 215" fill="none" stroke="#B58270" stroke-width="1.2" stroke-linecap="round"/>
+
+      <path d="M254 229C252 247 247 263 246 272C249 277 256 279 263 275" fill="none" stroke="#B77F69" stroke-width="2.2" stroke-linecap="round"/>
+      <path d="M250 280C254 282 260 282 264 279" fill="none" stroke="#BC8872" stroke-width="1.4" stroke-linecap="round"/>
+      <path d="M236 290C247 286 266 286 277 291C267 295 247 295 236 290Z" fill="#A8605B"/>
+      <path d="M236 290C247 289 266 289 277 291" fill="none" stroke="#754C49" stroke-width="2.4" stroke-linecap="round"/>
+      <path d="M240 297C249 300 264 300 273 297" fill="none" stroke="#B27B70" stroke-width="1.2" opacity="0.65"/>
+
+      <path d="M213 252C207 258 204 265 205 272" fill="none" stroke="#BF8B76" stroke-width="1.5" opacity="0.5"/>
+      <path d="M299 252C305 258 308 265 307 272" fill="none" stroke="#BF8B76" stroke-width="1.5" opacity="0.5"/>
+      <path d="M216 307C224 322 238 330 256 331C274 330 288 322 296 307" fill="none" stroke="#BC8872" stroke-width="1.4" opacity="0.42"/>
+
+      <path d="M194 169C203 148 219 133 239 125" fill="none" stroke="#62635D" stroke-width="3" stroke-linecap="round" opacity="0.38"/>
+      <path d="M184 183C188 158 202 137 222 123" fill="none" stroke="#6B6A63" stroke-width="2" stroke-linecap="round" opacity="0.3"/>
+      <path d="M309 131C324 148 331 166 332 191" fill="none" stroke="#696963" stroke-width="2.5" stroke-linecap="round" opacity="0.3"/>
+
+      <path d="M152 512C154 455 168 416 195 388" fill="none" stroke="#87918E" stroke-width="3" opacity="0.45"/>
+      <path d="M360 512C358 455 344 416 317 388" fill="none" stroke="#414E4C" stroke-width="3" opacity="0.45"/>
+      <path d="M214 442L203 512" fill="none" stroke="#4C5957" stroke-width="2" opacity="0.55"/>
+      <path d="M298 442L309 512" fill="none" stroke="#455250" stroke-width="2" opacity="0.55"/>
+    </g>
+  </g>
+
+  <circle cx="256" cy="256" r="220" fill="none" stroke="#A7A79F" stroke-width="2"/>
+</svg>
